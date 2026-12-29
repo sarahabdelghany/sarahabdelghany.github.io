@@ -1,0 +1,51 @@
+---
+title: "Bayesian spatial models of cities"
+---
+
+# Bayesian spatial models of cities
+
+::: lede
+Two studies from my doctoral coursework at KAUST. Each fits a Bayesian spatial model to open city data and reports how sure the model is, not only what it predicts.
+:::
+
+## Night-time heat across Zurich
+
+```{=html}
+<dl class="facts">
+  <div><dt>Data</dt><dd>71 low-cost sensor stations, summer 2020; cadastral land cover, building and vegetation heights, terrain</dd></div>
+  <div><dt>Model</dt><dd>Bayesian geostatistical model (SPDE-INLA), predictions on a 50 m grid</dd></div>
+  <div><dt>Accuracy</dt><dd>RMSE 0.58 K in five-fold spatial block cross-validation</dd></div>
+</dl>
+```
+
+Official weather stations are too sparse to show how heat varies inside a city. This study uses Zurich's municipal sensor network to map how much warmer each part of the city stays at night than a reference station outside it.
+
+More building cover is associated with warmer nights; more garden cover and taller vegetation with cooler ones. After land cover and terrain are accounted for, a neighbourhood-scale pattern about 1.5 km across remains, which a standard land-use regression would miss. Joint excursion sets mark the areas that exceed 1 K and 2 K with 95% joint probability: 17% and 5% of the city.
+
+::: pending
+An interactive map of predicted night-time heat, its uncertainty and the heat-risk zones will be added here.
+:::
+
+## Mixed land use and street assaults in Chicago
+
+```{=html}
+<dl class="facts">
+  <div><dt>Data</dt><dd>12,945 street assaults in 2023; land-use inventory, census population and poverty</dd></div>
+  <div><dt>Model</dt><dd>Log-Gaussian Cox process on a 1,000 ft grid (INLA)</dd></div>
+  <div><dt>Checks</dt><dd>Two other grid sizes, daytime population, street robbery</dd></div>
+</dl>
+```
+
+Does living density make commercial streets safer, through more eyes on the street, or less safe, by bringing more people together? In Chicago in 2023, assault intensity rose with commercial land at every density, and rose faster where more people live: a rate ratio of 1.32 in sparse cells, 1.42 at average density and 1.54 in dense ones. The result held across grid sizes but weakened when daytime workers were counted, and did not appear for robbery.
+
+### Interactive dashboard
+
+Coefficient plots, the two spatial effects and the maps of expected assaults, each with its uncertainty. The dashboard is large and takes a few seconds to load. [Open it in a full window](../dashboards/chicago-street-assaults.html).
+
+```{=html}
+<iframe class="embed" src="../dashboards/chicago-street-assaults.html" title="Interactive dashboard: mixed land use and street assaults in Chicago" loading="lazy"></iframe>
+```
+
+Code: [Zurich night-time heat](https://github.com/sarahabdelghany/bayesian-spatial-models/tree/main/zurich-night-heat) and [Chicago street assaults](https://github.com/sarahabdelghany/bayesian-spatial-models/tree/main/chicago-street-assaults) on GitHub.
+
+[Back to research](index.qmd){.back}

@@ -1,0 +1,46 @@
+---
+title: "Job accessibility and long commutes"
+---
+
+# Job accessibility and long commutes
+
+::: lede
+In a region with many job centres, does it matter more to live near jobs or to be well connected to all of them? This study compares the two for commutes longer than 45 minutes in the Chicago region.
+:::
+
+```{=html}
+<dl class="facts">
+  <div><dt>When</dt><dd>2026, doctoral coursework at KAUST</dd></div>
+  <div><dt>Area</dt><dd>Seven-county Chicago metropolitan region, by census tract</dd></div>
+  <div><dt>Data</dt><dd>American Community Survey commute times; LODES jobs and workers; OpenStreetMap networks</dd></div>
+  <div><dt>Model</dt><dd>Bayesian spatial logistic regression (BYM2, INLA)</dd></div>
+</dl>
+```
+
+## Approach
+
+I measured job accessibility as the number of jobs reachable within a time limit, at two scales: within a 15-minute walk (local) and within a 28-minute drive (regional). Travel times were computed on the OpenStreetMap street network between population-weighted and job-weighted tract centres. Jobs-housing balance, the ratio of jobs to working residents in a tract, stands for land-use compactness.
+
+::: pair
+![Jobs reachable within a 15-minute walk. Local access is concentrated in a few central tracts.](../assets/img/commute-local.jpg){fig-alt="Map of Chicago region census tracts shaded by jobs reachable on foot, almost all low except the centre"}
+
+![Jobs reachable within a 28-minute drive. Regional access is spread far more evenly.](../assets/img/commute-regional.jpg){fig-alt="Map of Chicago region census tracts shaded by jobs reachable by car, high across the central and inner suburban tracts"}
+:::
+
+## Findings
+
+Of the three measures, only jobs-housing balance was credibly associated with fewer long commutes: an odds ratio of 0.88 for each standard deviation. Local and regional accessibility could not be told apart from no effect. Local access is also very unevenly spread, with a Gini coefficient of 0.80 against 0.33 for regional access.
+
+![Posterior distributions of the three coefficients. Only jobs-housing balance has a 95% credible interval that excludes zero.](../assets/img/commute-posteriors.jpg){fig-alt="Three posterior density curves; the jobs-housing balance curve lies entirely below zero"}
+
+![Jobs-housing balance by tract. Most tracts are housing-rich; jobs-rich tracts are outlined.](../assets/img/commute-jobs-housing.jpg){fig-alt="Map of census tracts classed as housing-rich, balanced or jobs-rich" width=70%}
+
+## Limits
+
+The spatial random effect may absorb part of the effect of local accessibility, which is itself highly clustered. The study treats this as a hypothesis, not a finding.
+
+## Code
+
+The R script is on GitHub: [chicago-job-accessibility](https://github.com/sarahabdelghany/bayesian-spatial-models/tree/main/chicago-job-accessibility).
+
+[Back to research](index.qmd){.back}

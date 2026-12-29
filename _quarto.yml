@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets
+    - dashboards
+
+website:
+  title: "Sarah Mika'il Abdelghany"
+  description: "Geospatial researcher in urban accessibility, land-use optimisation and spatial statistics."
+  navbar:
+    title: "Sarah Mika'il Abdelghany"
+    collapse-below: md
+    right:
+      - text: Research
+        href: research/index.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Collaborations
+        href: collaborations.qmd
+  page-footer:
+    left: "© 2026 Sarah Mika'il Abdelghany. All rights reserved."
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    css: assets/fonts/fonts.css
+    toc: false
+    link-external-newwindow: true
+    smooth-scroll: false
+    anchor-sections: false
+    page-layout: full
+    title-block-style: none
+    lang: en-GB

@@ -1,0 +1,55 @@
+---
+title: "Sarah Mika'il Abdelghany"
+pagetitle: "Sarah Mika'il Abdelghany: geospatial researcher"
+---
+
+```{=html}
+<section class="hero">
+  <div>
+    <h1>I turn planning ideas into measures a city can compute, and build the models that put them to work.</h1>
+    <p class="about">I am a geospatial researcher trained as an urban planner, and a PhD student at King Abdullah University of Science and Technology (KAUST). My work covers accessibility and transit analysis, land-use optimisation with evolutionary algorithms, and Bayesian spatial statistics. Before KAUST I taught GIS and urban design at Alexandria University for seven years and worked on planning projects with UNDP, GIZ and Alexandria Governorate.</p>
+    <ul class="links">
+      <li><a href="https://scholar.google.com/citations?hl=en&user=HlzPQDEAAAAJ">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0003-1304-6860">ORCID</a></li>
+      <li><a href="https://www.linkedin.com/in/sarah-mika-il-abdelghany-82b780157/">LinkedIn</a></li>
+      <li><a href="https://github.com/sarahabdelghany">GitHub</a></li>
+      <li><a href="mailto:sarah.abdelghany@kaust.edu.sa">Email</a></li>
+    </ul>
+  </div>
+  <figure>
+    <img src="assets/portrait.jpg" alt="Sarah Mika'il Abdelghany writing notes at a conference table">
+    <figcaption>Thuwal, Saudi Arabia, and Alexandria, Egypt</figcaption>
+  </figure>
+</section>
+```
+
+## Research
+
+```{=html}
+<ul class="contents">
+  <li><span class="when">2021 to 2024</span><div>
+    <a class="title" href="research/thesis.html">Measuring and optimising spatial sustainability</a>
+    <p>A decision-support tool that turns planning standards into constraints and searches real city maps for better land-use plans.</p>
+    <p class="how">MSc thesis. Multi-objective evolutionary optimisation, GIS</p></div></li>
+  <li><span class="when">2025 to 2026</span><div>
+    <a class="title" href="research/cocities.html">From thesis to practice: a land-use efficiency tool for national planning</a>
+    <p>Part of the thesis, rebuilt as a working tool for Egypt's General Organization for Physical Planning and applied to three cities.</p>
+    <p class="how">CO-CITIES, a UNDP project. ArcGIS Pro toolbox</p></div></li>
+  <li><span class="when">2025</span><div>
+    <a class="title" href="research/heritage.html">Walking and public-transport access to urban heritage</a>
+    <p>Which of Alexandria's 294 heritage sites can a visitor reach on foot from a bus or tram stop, and what would close the gaps.</p>
+    <p class="how">Published article. Network analysis, walkability index</p></div></li>
+  <li><span class="when">2026</span><div>
+    <a class="title" href="research/bayesian.html">Bayesian spatial models of cities</a>
+    <p>Night-time heat across Zurich from 71 low-cost sensors, and how land use and density shape street assaults in Chicago.</p>
+    <p class="how">Doctoral coursework at KAUST. R-INLA</p></div></li>
+  <li><span class="when">2026</span><div>
+    <a class="title" href="research/commutes.html">Job accessibility and long commutes</a>
+    <p>Whether nearby jobs or regional reach better explains who commutes more than 45 minutes in the Chicago region.</p>
+    <p class="how">Doctoral coursework at KAUST. Network travel times, Bayesian spatial regression</p></div></li>
+  <li><span class="when">2023 to present</span><div>
+    <a class="title" href="research/bus.html">Bus network optimisation for a university campus</a>
+    <p>Where stops should sit and how routes should link them, using GIS solvers and network efficiency measures.</p>
+    <p class="how">Cortex Innovations. GTFS, location-allocation, vehicle routing</p></div></li>
+</ul>
+```

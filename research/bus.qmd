@@ -1,0 +1,32 @@
+---
+title: "Bus network optimisation for a university campus"
+---
+
+# Bus network optimisation for a university campus
+
+::: lede
+A campus bus system redesigned with standard GIS solvers: where the stops should be, which route serves each, and how the result compares with the network that runs today.
+:::
+
+```{=html}
+<dl class="facts">
+  <div><dt>When</dt><dd>2023 to present</dd></div>
+  <div><dt>Where</dt><dd>KAUST campus, Saudi Arabia; Cortex Innovations, Cities-OS platform</dd></div>
+  <div><dt>With</dt><dd>Azza A. Faiad and Shehab Ahmed</dd></div>
+  <div><dt>Status</dt><dd>Unpublished manuscript</dd></div>
+</dl>
+```
+
+## Approach
+
+The design problem is to maximise weighted network efficiency through three aims: more potential riders, shorter travel time and a shorter average path through the network. I built GTFS feeds for the existing system from its published route maps, then linked graph-based network measures to two ArcGIS Pro solvers. Location-allocation places stops to cover the most passengers; vehicle routing then assigns stops to routes and minimises travel time.
+
+## My part
+
+Formulating the optimisation problem and the efficiency measures, building the GTFS feeds, and designing the workflow that links the network measures to the GIS solvers.
+
+::: pending
+An interactive map of the existing and proposed stops and routes, with their efficiency scores, will be added here.
+:::
+
+[Back to research](index.qmd){.back}

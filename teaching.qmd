@@ -1,0 +1,35 @@
+---
+title: "Teaching"
+---
+
+# Teaching
+
+::: lede
+I have taught at Alexandria University since 2019, first as a demonstrator and from 2024 as an assistant lecturer in the Department of Architectural Engineering. I am on study leave while at KAUST.
+:::
+
+## GIS and spatial analysis
+
+- ARC 486 Geographic Information Systems, undergraduate.
+- Tools and methods in spatial analysis, a postgraduate module within URD 711 Specialized Studies in Urban Design. I developed and delivered the module as part of the Erasmus+ project [MLUMSE](https://mlumse.eu/).
+- Raster analysis and suitability analysis, postgraduate modules within URD 718 Application of GIS and Remote Sensing. I developed and delivered them as part of the Erasmus+ project [SEED4NA](http://seed4na.eu/).
+- Student fieldwork building district-level GIS databases of Alexandria with ArcGIS Field Maps, ArcGIS Online and StoryMaps.
+
+## Urban planning and design
+
+- ARC 353 Urban Design.
+- ARC 236 History of City and Site Planning.
+- ARC 337 History of Urban Planning and Housing.
+- Architectural design studios for second and third year, and ARC 224 Execution Design for graduation projects.
+
+## Supervision
+
+About ten execution-design graduation projects a year over six years, and five urban planning graduation projects in one academic year.
+
+## Workshops organised
+
+- Integrating Mobile LiDAR and 360° Imaging, with Assoc. Prof. Loris Redovniković, University of Zagreb, Faculty of Geodesy. April 2026.
+- Participatory Knowledge and Inclusion in Envisioning the Built Space. April 2025.
+- Reimagining Alexandria's Waterfront: Urban Design Tools and Methods. August 2024.
+- Navigation Systems in Cities: A Workshop for Young City Changers. September 2023.
+- Noise Mapping and Crowdsourcing for Cities: The Case of Alexandria and Zagreb. March 2023.

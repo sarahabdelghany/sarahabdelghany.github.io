@@ -1,0 +1,219 @@
+[
+  {
+    "objectID": "collaborations.html#universities",
+    "href": "collaborations.html#universities",
+    "title": "Collaborations",
+    "section": "Universities",
+    "text": "Universities\n\n  King Abdullah University of Science and TechnologyPhD student, KAUST Fellowship. 2026 to present\n  Alexandria UniversityBSc, MSc; demonstrator and assistant lecturer. 2014 to present\n  University of Zagreb, Faculty of GeodesyVisiting graduate student (Erasmus+), 2024; joint workshops, 2023 and 2026\n  University of KasselSpace syntax workshop, Urban Acupuncture project funded by DAAD. 2024\n  ENSA Paris-Val de Seine and ENSA Paris-MalaquaisMentor in the Alexandria and Paris academic exchange. 2023"
+  },
+  {
+    "objectID": "collaborations.html#agencies-and-partners",
+    "href": "collaborations.html#agencies-and-partners",
+    "title": "Collaborations",
+    "section": "Agencies and partners",
+    "text": "Agencies and partners\n\n  UNDPCO-CITIES project: land-use efficiency toolbox and city reports. 2025 to 2026\n  General Organization for Physical Planning, EgyptClient agency for the CO-CITIES toolbox. 2025 to 2026\n  GIZCUBID programme: participatory planning for Local Area Development Plans. 2025 to 2026\n  Alexandria GovernorateDistrict action plans, geospatial database of detailed plans, GIS training. 2022 to 2026\n  Cortex InnovationsUrban planning researcher, part-time. 2023 to present\n  International Association for the Study of Traditional EnvironmentsOrganiser and host of the IASTE 2025 conference, Alexandria\n  Information Technology InstituteGIS track, training-of-trainers programme, 108 hours. 2022"
+  },
+  {
+    "objectID": "collaborations.html#funded-projects",
+    "href": "collaborations.html#funded-projects",
+    "title": "Collaborations",
+    "section": "Funded projects",
+    "text": "Funded projects\n\n  MLUMSEErasmus+ Capacity Building in Higher Education. Stakeholder survey across Egypt, Morocco and Jordan; curriculum development. 2025 to 2026\n  SEED4NAErasmus+ Capacity Building in Higher Education. Postgraduate modules on spatial data and Earth observation. 2022 to 2023\n  UC-URBAN LABResearch project funded by STDF, Egypt. Open geospatial databases, workshops, heritage access study. 2022 to present"
+  },
+  {
+    "objectID": "publications.html#peer-reviewed",
+    "href": "publications.html#peer-reviewed",
+    "title": "Publications",
+    "section": "Peer-reviewed",
+    "text": "Peer-reviewed\n\n  Othman, E., Abdelghany, S., and Farghaly, T. (2025). Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt.\n    Journal of Contemporary Urban Affairs, 9(1), 227–255. doi:10.25034/ijcua.2025.v9n1-12. About this study\n  Faiad, A. A., Abdel-Ghany, S. M., Ayachi, M., and Ahmed, S. (2023). City Scale Digital Twins for Mobility Emissions Evaluation.\n    2023 International Wireless Communications and Mobile Computing Conference (IWCMC), 1166–1171. doi:10.1109/IWCMC58020.2023.10182944\n  Abdelghany, S. M., Ayad, H. M., and Elcherif, I. A. (2022). Sustainable Multi-objective Optimisation in Land-use Planning based on Non-dominated Sorting Genetic Algorithm NSGA-II: A Case Study in Alexandria, Egypt.\n    REAL CORP 2022, Vienna. About this study"
+  },
+  {
+    "objectID": "publications.html#manuscript",
+    "href": "publications.html#manuscript",
+    "title": "Publications",
+    "section": "Manuscript",
+    "text": "Manuscript\n\n  GIS-based Solutions for Bus Network Efficiency Optimization: A Simulation Approach, with A. A. Faiad and S. Ahmed.\n    Unpublished manuscript. About this study"
+  },
+  {
+    "objectID": "publications.html#talks",
+    "href": "publications.html#talks",
+    "title": "Publications",
+    "section": "Talks",
+    "text": "Talks\n\n  Heritage access study, co-presented online at ICCAUA 2026, Istanbul. Best Presentation Award.\n    May 2026. Recording\n  Multi-objective land-use optimisation for Alexandria.\n    IDS3GEO, 7th International Doctoral Seminar on Geodesy, Geoinformatics and Geospace, Zagreb, June 2024\n  Sustainable multi-objective optimisation in land-use planning.\n    REAL CORP, Vienna, November 2022\n\nFull records: Google Scholar and ORCID."
+  },
+  {
+    "objectID": "research/bayesian.html#night-time-heat-across-zurich",
+    "href": "research/bayesian.html#night-time-heat-across-zurich",
+    "title": "Bayesian spatial models of cities",
+    "section": "Night-time heat across Zurich",
+    "text": "Night-time heat across Zurich\n\n  Data71 low-cost sensor stations, summer 2020; cadastral land cover, building and vegetation heights, terrain\n  ModelBayesian geostatistical model (SPDE-INLA), predictions on a 50 m grid\n  AccuracyRMSE 0.58 K in five-fold spatial block cross-validation\n\nOfficial weather stations are too sparse to show how heat varies inside a city. This study uses Zurich’s municipal sensor network to map how much warmer each part of the city stays at night than a reference station outside it.\nMore building cover is associated with warmer nights; more garden cover and taller vegetation with cooler ones. After land cover and terrain are accounted for, a neighbourhood-scale pattern about 1.5 km across remains, which a standard land-use regression would miss. Joint excursion sets mark the areas that exceed 1 K and 2 K with 95% joint probability: 17% and 5% of the city.\n\nAn interactive map of predicted night-time heat, its uncertainty and the heat-risk zones will be added here."
+  },
+  {
+    "objectID": "research/bayesian.html#mixed-land-use-and-street-assaults-in-chicago",
+    "href": "research/bayesian.html#mixed-land-use-and-street-assaults-in-chicago",
+    "title": "Bayesian spatial models of cities",
+    "section": "Mixed land use and street assaults in Chicago",
+    "text": "Mixed land use and street assaults in Chicago\n\n  Data12,945 street assaults in 2023; land-use inventory, census population and poverty\n  ModelLog-Gaussian Cox process on a 1,000 ft grid (INLA)\n  ChecksTwo other grid sizes, daytime population, street robbery\n\nDoes living density make commercial streets safer, through more eyes on the street, or less safe, by bringing more people together? In Chicago in 2023, assault intensity rose with commercial land at every density, and rose faster where more people live: a rate ratio of 1.32 in sparse cells, 1.42 at average density and 1.54 in dense ones. The result held across grid sizes but weakened when daytime workers were counted, and did not appear for robbery.\n\nInteractive dashboard\nCoefficient plots, the two spatial effects and the maps of expected assaults, each with its uncertainty. The dashboard is large and takes a few seconds to load. Open it in a full window.\n\nCode: Zurich night-time heat and Chicago street assaults on GitHub.\nBack to research"
+  },
+  {
+    "objectID": "research/heritage.html#approach",
+    "href": "research/heritage.html#approach",
+    "title": "Walking and public-transport access to urban heritage",
+    "section": "Approach",
+    "text": "Approach\nWe compiled a geodatabase of 294 heritage assets together with the bus and tram network, building on inventories and walking tours produced by Egyptian civil-society organisations. Each asset was scored against five national heritage-value criteria.\nAccess was analysed for two modes. For public transport, we drew 400 m walking catchments, about five minutes on foot, around every bus and tram stop. For walking, we routed between sites by shortest walking time and rated streets with a six-parameter walkability index built from field audits."
+  },
+  {
+    "objectID": "research/heritage.html#findings",
+    "href": "research/heritage.html#findings",
+    "title": "Walking and public-transport access to urban heritage",
+    "section": "Findings",
+    "text": "Findings\nHeritage clusters strongly in the historic downtown, but 83 high-value assets lie beyond a five-minute walk of any stop. Two bus-route extensions and one new tram stop would reduce the unserved sites to 8.5%. Existing heritage tours were re-sequenced and new ones designed so that visitors spend less time walking between sites."
+  },
+  {
+    "objectID": "research/heritage.html#my-part",
+    "href": "research/heritage.html#my-part",
+    "title": "Walking and public-transport access to urban heritage",
+    "section": "My part",
+    "text": "My part\nHalf of the geodatabase, the walkability index and the network analysis."
+  },
+  {
+    "objectID": "research/heritage.html#explore",
+    "href": "research/heritage.html#explore",
+    "title": "Walking and public-transport access to urban heritage",
+    "section": "Explore",
+    "text": "Explore\n\nThe study has an ArcGIS dashboard and a StoryMap with the sites, routes and transport options. Public links to both will be added to this page.\n\nBack to research"
+  },
+  {
+    "objectID": "research/bus.html#approach",
+    "href": "research/bus.html#approach",
+    "title": "Bus network optimisation for a university campus",
+    "section": "Approach",
+    "text": "Approach\nThe design problem is to maximise weighted network efficiency through three aims: more potential riders, shorter travel time and a shorter average path through the network. I built GTFS feeds for the existing system from its published route maps, then linked graph-based network measures to two ArcGIS Pro solvers. Location-allocation places stops to cover the most passengers; vehicle routing then assigns stops to routes and minimises travel time."
+  },
+  {
+    "objectID": "research/bus.html#my-part",
+    "href": "research/bus.html#my-part",
+    "title": "Bus network optimisation for a university campus",
+    "section": "My part",
+    "text": "My part\nFormulating the optimisation problem and the efficiency measures, building the GTFS feeds, and designing the workflow that links the network measures to the GIS solvers.\n\nAn interactive map of the existing and proposed stops and routes, with their efficiency scores, will be added here.\n\nBack to research"
+  },
+  {
+    "objectID": "research/cocities.html#what-i-built",
+    "href": "research/cocities.html#what-i-built",
+    "title": "From thesis to practice: a land-use efficiency tool for national planning",
+    "section": "What I built",
+    "text": "What I built\nAn ArcGIS Pro toolbox that evaluates how efficiently a city uses its land and analyses its vacant land. It combines standard geoprocessing tools with custom script tools, so that an analysis that once took a specialist can be repeated by the agency’s own staff."
+  },
+  {
+    "objectID": "research/cocities.html#where-it-was-used",
+    "href": "research/cocities.html#where-it-was-used",
+    "title": "From thesis to practice: a land-use efficiency tool for national planning",
+    "section": "Where it was used",
+    "text": "Where it was used\nThe toolbox was applied to three demonstration cities in Egypt. For each, I wrote the report delivered to GOPP."
+  },
+  {
+    "objectID": "research/cocities.html#how-it-follows-from-the-thesis",
+    "href": "research/cocities.html#how-it-follows-from-the-thesis",
+    "title": "From thesis to practice: a land-use efficiency tool for national planning",
+    "section": "How it follows from the thesis",
+    "text": "How it follows from the thesis\nThe thesis showed that planning standards can be turned into measures and computed on real city data. This project carries that step into practice: the measures run inside the software a planning agency already uses.\n\nMore detail will follow here: the three cities, the indicators the toolbox computes, and example outputs.\n\nBack to research"
+  },
+  {
+    "objectID": "research/thesis.html#what-the-thesis-contributes",
+    "href": "research/thesis.html#what-the-thesis-contributes",
+    "title": "Measuring and optimising spatial sustainability",
+    "section": "What the thesis contributes",
+    "text": "What the thesis contributes\n\nA measure that works on the city as it is\nSpatial sustainability is described in the New Urban Agenda as a fourth pillar of sustainability, yet planners have had no single way to measure it. The thesis proposes one. It combines accessibility, urban compactness and land-use suitability, and it is computed from the status-quo data of a city, so an existing neighbourhood can be scored before anything is redesigned.\n\n\nPlanning rules written as numbers\nOfficial planning standards, bylaws and national policy are translated into quantitative metrics and into constraints on the optimisation: which land uses may change into which, and the smallest and largest area each class may take. The whole chain, from GIS layers to optimised plans, runs as one automated workflow.\n\n\nReal maps, not synthetic grids\nLand-use optimisation is often tested on invented grids. Here the model works on the real parcels of two neighbourhoods in Alexandria, one brownfield and one greenfield."
+  },
+  {
+    "objectID": "research/thesis.html#what-it-found",
+    "href": "research/thesis.html#what-it-found",
+    "title": "Measuring and optimising spatial sustainability",
+    "section": "What it found",
+    "text": "What it found\nThe search returned 15 Pareto-optimal plans for the brownfield neighbourhood and 8 for the greenfield one. In the brownfield case, accessibility improved by 76.1% to 98.9% over the existing plan. In the greenfield case, the optimised plans outperformed a conventionally prepared development plan on accessibility and compactness. The same tool can score a development plan that someone else has proposed."
+  },
+  {
+    "objectID": "research/thesis.html#explore-the-results",
+    "href": "research/thesis.html#explore-the-results",
+    "title": "Measuring and optimising spatial sustainability",
+    "section": "Explore the results",
+    "text": "Explore the results\n\nThe interactive explorer is in preparation. It will let you pick a plan on the Pareto front, see its land-use map beside the existing plan, and read which planning rules acted as constraints."
+  },
+  {
+    "objectID": "research/thesis.html#code-and-credits",
+    "href": "research/thesis.html#code-and-credits",
+    "title": "Measuring and optimising spatial sustainability",
+    "section": "Code and credits",
+    "text": "Code and credits\nThe objective functions and constraints were implemented in Python with a software engineer. Planning standards and base data: General Organization for Physical Planning (GOPP), Egypt. The code is not publicly released. All rights reserved; it can be shown on request.\nBack to research"
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "Research\n\nSix studies on one question: how to measure what planning promises, and how to use those measures in models that planners can run.\n\n\n  2021 to 2024\n    Measuring and optimising spatial sustainability\n    A decision-support tool that turns planning standards into constraints and searches real city maps for better land-use plans.\n    MSc thesis. Multi-objective evolutionary optimisation, GIS\n  2025 to 2026\n    From thesis to practice: a land-use efficiency tool for national planning\n    Part of the thesis, rebuilt as a working tool for Egypt's General Organization for Physical Planning and applied to three cities.\n    CO-CITIES, a UNDP project. ArcGIS Pro toolbox\n  2025\n    Walking and public-transport access to urban heritage\n    Which of Alexandria's 294 heritage sites can a visitor reach on foot from a bus or tram stop, and what would close the gaps.\n    Published article. Network analysis, walkability index\n  2026\n    Bayesian spatial models of cities\n    Night-time heat across Zurich from 71 low-cost sensors, and how land use and density shape street assaults in Chicago.\n    Doctoral coursework at KAUST. R-INLA\n  2026\n    Job accessibility and long commutes\n    Whether nearby jobs or regional reach better explains who commutes more than 45 minutes in the Chicago region.\n    Doctoral coursework at KAUST. Network travel times, Bayesian spatial regression\n  2023 to present\n    Bus network optimisation for a university campus\n    Where stops should sit and how routes should link them, using GIS solvers and network efficiency measures.\n    Cortex Innovations. GTFS, location-allocation, vehicle routing"
+  },
+  {
+    "objectID": "research/commutes.html#approach",
+    "href": "research/commutes.html#approach",
+    "title": "Job accessibility and long commutes",
+    "section": "Approach",
+    "text": "Approach\nI measured job accessibility as the number of jobs reachable within a time limit, at two scales: within a 15-minute walk (local) and within a 28-minute drive (regional). Travel times were computed on the OpenStreetMap street network between population-weighted and job-weighted tract centres. Jobs-housing balance, the ratio of jobs to working residents in a tract, stands for land-use compactness.\n\n\n\n\nJobs reachable within a 15-minute walk. Local access is concentrated in a few central tracts.\n\n\n\n\n\nJobs reachable within a 28-minute drive. Regional access is spread far more evenly."
+  },
+  {
+    "objectID": "research/commutes.html#findings",
+    "href": "research/commutes.html#findings",
+    "title": "Job accessibility and long commutes",
+    "section": "Findings",
+    "text": "Findings\nOf the three measures, only jobs-housing balance was credibly associated with fewer long commutes: an odds ratio of 0.88 for each standard deviation. Local and regional accessibility could not be told apart from no effect. Local access is also very unevenly spread, with a Gini coefficient of 0.80 against 0.33 for regional access.\n\n\n\nPosterior distributions of the three coefficients. Only jobs-housing balance has a 95% credible interval that excludes zero.\n\n\n\n\n\nJobs-housing balance by tract. Most tracts are housing-rich; jobs-rich tracts are outlined."
+  },
+  {
+    "objectID": "research/commutes.html#limits",
+    "href": "research/commutes.html#limits",
+    "title": "Job accessibility and long commutes",
+    "section": "Limits",
+    "text": "Limits\nThe spatial random effect may absorb part of the effect of local accessibility, which is itself highly clustered. The study treats this as a hypothesis, not a finding."
+  },
+  {
+    "objectID": "research/commutes.html#code",
+    "href": "research/commutes.html#code",
+    "title": "Job accessibility and long commutes",
+    "section": "Code",
+    "text": "Code\nThe R script is on GitHub: chicago-job-accessibility.\nBack to research"
+  },
+  {
+    "objectID": "teaching.html#gis-and-spatial-analysis",
+    "href": "teaching.html#gis-and-spatial-analysis",
+    "title": "Teaching",
+    "section": "GIS and spatial analysis",
+    "text": "GIS and spatial analysis\n\nARC 486 Geographic Information Systems, undergraduate.\nTools and methods in spatial analysis, a postgraduate module within URD 711 Specialized Studies in Urban Design. I developed and delivered the module as part of the Erasmus+ project MLUMSE.\nRaster analysis and suitability analysis, postgraduate modules within URD 718 Application of GIS and Remote Sensing. I developed and delivered them as part of the Erasmus+ project SEED4NA.\nStudent fieldwork building district-level GIS databases of Alexandria with ArcGIS Field Maps, ArcGIS Online and StoryMaps."
+  },
+  {
+    "objectID": "teaching.html#urban-planning-and-design",
+    "href": "teaching.html#urban-planning-and-design",
+    "title": "Teaching",
+    "section": "Urban planning and design",
+    "text": "Urban planning and design\n\nARC 353 Urban Design.\nARC 236 History of City and Site Planning.\nARC 337 History of Urban Planning and Housing.\nArchitectural design studios for second and third year, and ARC 224 Execution Design for graduation projects."
+  },
+  {
+    "objectID": "teaching.html#supervision",
+    "href": "teaching.html#supervision",
+    "title": "Teaching",
+    "section": "Supervision",
+    "text": "Supervision\nAbout ten execution-design graduation projects a year over six years, and five urban planning graduation projects in one academic year."
+  },
+  {
+    "objectID": "teaching.html#workshops-organised",
+    "href": "teaching.html#workshops-organised",
+    "title": "Teaching",
+    "section": "Workshops organised",
+    "text": "Workshops organised\n\nIntegrating Mobile LiDAR and 360° Imaging, with Assoc. Prof. Loris Redovniković, University of Zagreb, Faculty of Geodesy. April 2026.\nParticipatory Knowledge and Inclusion in Envisioning the Built Space. April 2025.\nReimagining Alexandria’s Waterfront: Urban Design Tools and Methods. August 2024.\nNavigation Systems in Cities: A Workshop for Young City Changers. September 2023.\nNoise Mapping and Crowdsourcing for Cities: The Case of Alexandria and Zagreb. March 2023."
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Sarah Mika’il Abdelghany",
+    "section": "Research",
+    "text": "Research\n\n  2021 to 2024\n    Measuring and optimising spatial sustainability\n    A decision-support tool that turns planning standards into constraints and searches real city maps for better land-use plans.\n    MSc thesis. Multi-objective evolutionary optimisation, GIS\n  2025 to 2026\n    From thesis to practice: a land-use efficiency tool for national planning\n    Part of the thesis, rebuilt as a working tool for Egypt's General Organization for Physical Planning and applied to three cities.\n    CO-CITIES, a UNDP project. ArcGIS Pro toolbox\n  2025\n    Walking and public-transport access to urban heritage\n    Which of Alexandria's 294 heritage sites can a visitor reach on foot from a bus or tram stop, and what would close the gaps.\n    Published article. Network analysis, walkability index\n  2026\n    Bayesian spatial models of cities\n    Night-time heat across Zurich from 71 low-cost sensors, and how land use and density shape street assaults in Chicago.\n    Doctoral coursework at KAUST. R-INLA\n  2026\n    Job accessibility and long commutes\n    Whether nearby jobs or regional reach better explains who commutes more than 45 minutes in the Chicago region.\n    Doctoral coursework at KAUST. Network travel times, Bayesian spatial regression\n  2023 to present\n    Bus network optimisation for a university campus\n    Where stops should sit and how routes should link them, using GIS solvers and network efficiency measures.\n    Cortex Innovations. GTFS, location-allocation, vehicle routing"
+  }
+]

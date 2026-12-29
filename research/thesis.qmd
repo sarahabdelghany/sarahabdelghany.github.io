@@ -1,0 +1,49 @@
+---
+title: "Measuring and optimising spatial sustainability"
+---
+
+# Measuring and optimising spatial sustainability
+
+::: lede
+My MSc thesis asks whether the standards planners already work to can be written as numbers, and whether an algorithm can then find land-use plans that meet them better than current practice.
+:::
+
+```{=html}
+<dl class="facts">
+  <div><dt>When</dt><dd>2021 to 2024</dd></div>
+  <div><dt>Where</dt><dd>Alexandria University, Faculty of Engineering</dd></div>
+  <div><dt>Supervisors</dt><dd>Prof. Hany M. Ayad, Dr. Ingy ElCherif</dd></div>
+  <div><dt>Methods</dt><dd>NSGA-II within the CoMOLA model, GIS</dd></div>
+  <div><dt>Shared at</dt><dd>REAL CORP 2022, Vienna; IDS3GEO 2024, Zagreb</dd></div>
+</dl>
+```
+
+## What the thesis contributes
+
+### A measure that works on the city as it is
+
+Spatial sustainability is described in the New Urban Agenda as a fourth pillar of sustainability, yet planners have had no single way to measure it. The thesis proposes one. It combines accessibility, urban compactness and land-use suitability, and it is computed from the status-quo data of a city, so an existing neighbourhood can be scored before anything is redesigned.
+
+### Planning rules written as numbers
+
+Official planning standards, bylaws and national policy are translated into quantitative metrics and into constraints on the optimisation: which land uses may change into which, and the smallest and largest area each class may take. The whole chain, from GIS layers to optimised plans, runs as one automated workflow.
+
+### Real maps, not synthetic grids
+
+Land-use optimisation is often tested on invented grids. Here the model works on the real parcels of two neighbourhoods in Alexandria, one brownfield and one greenfield.
+
+## What it found
+
+The search returned 15 Pareto-optimal plans for the brownfield neighbourhood and 8 for the greenfield one. In the brownfield case, accessibility improved by 76.1% to 98.9% over the existing plan. In the greenfield case, the optimised plans outperformed a conventionally prepared development plan on accessibility and compactness. The same tool can score a development plan that someone else has proposed.
+
+## Explore the results
+
+::: pending
+The interactive explorer is in preparation. It will let you pick a plan on the Pareto front, see its land-use map beside the existing plan, and read which planning rules acted as constraints.
+:::
+
+## Code and credits
+
+The objective functions and constraints were implemented in Python with a software engineer. Planning standards and base data: General Organization for Physical Planning (GOPP), Egypt. The code is not publicly released. All rights reserved; it can be shown on request.
+
+[Back to research](index.qmd){.back}
