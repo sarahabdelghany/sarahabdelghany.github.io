@@ -1,10 +1,10 @@
 ---
-title: "Walking And Public-Transport Access To Urban Heritage, Alexandria"
+title: "Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt"
 ---
 
 [← Research Experience](../index.qmd#research){.back}
 
-# Walking And Public-Transport Access To Urban Heritage, Alexandria
+# Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt
 
 ::: meta
 Alexandria University, UC-URBAN LAB, with E. Othman and T. Farghaly · 2025

@@ -54,52 +54,67 @@ main > h2:first-child, .main-col > h2:first-child { margin-top: 0; }
 .hero .links { list-style: none; display: flex; flex-wrap: wrap; gap: 0.2rem 1.2rem; margin: 0; padding: 0; font-size: 0.9rem; font-weight: 600; }
 @media (max-width: 640px) { .hero { display: block; } .hero img { float: left; width: 92px; margin: 0.15rem 0.9rem 0.4rem 0; } .hero h1 { font-size: 1.45rem; } .hero .lead { clear: both; font-size: 1.05rem; padding-top: 0.3rem; } }
 
-// Home: the research journey
-.journey .sub { color: var(--ink-soft); margin: -0.2rem 0 0.8rem; }
-.stages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.9rem; position: relative; }
-.stage { all: unset; box-sizing: border-box; cursor: pointer; display: block; position: relative; text-align: left; opacity: 0.5; transition: opacity 0.35s ease; }
-.stage.done { opacity: 0.8; }
-.stage.on { opacity: 1; }
-.stage:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.stage svg { display: block; width: 100%; height: auto; background: #fafbfb; border: 1px solid var(--rule); transition: border-color 0.35s ease; }
-.stage.on svg { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-.stage:not(:last-child)::after { content: ""; position: absolute; right: -0.9rem; top: 35%; width: 0.9rem; border-top: 1px solid var(--ink-soft); }
-.stage .verb { display: block; font-family: var(--serif); font-size: 1.12rem; font-weight: 600; line-height: 1.2; margin-top: 0.45rem; }
-.stage.on .verb { color: var(--accent); }
-.stage .field { display: block; font-size: 0.78rem; line-height: 1.25; color: var(--ink-soft); }
-.stage .st path { fill: none; stroke: #9aa5b1; stroke-width: 1.2; stroke-linecap: round; }
-.stage .st .av { stroke: #1c2430; stroke-width: 1.8; }
-.stage .bl > * { stroke: #c3cad2; stroke-width: 0.6; }
-.stage .b0 { fill: #eef0f2; } .stage .b1 { fill: #e3efe8; } .stage .b2 { fill: #a9cdb9; } .stage .b3 { fill: #d5dae0; }
-.stage .ring { fill: rgba(31, 107, 79, 0.10); stroke: #1f6b4f; stroke-width: 0.8; stroke-dasharray: 2 2; }
-.stage .ring.in { fill: rgba(31, 107, 79, 0.16); stroke: none; }
-.stage .route { fill: none; stroke: #1f6b4f; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
-.stage .stop { fill: #fff; stroke: #1c2430; stroke-width: 1.4; }
-.stage .unc { fill: none; stroke: #1f6b4f; stroke-width: 0.9; stroke-dasharray: 3 3; }
-.stage .f1 { fill: rgba(31, 107, 79, 0.12); } .stage .f2 { fill: rgba(31, 107, 79, 0.24); } .stage .f3 { fill: rgba(31, 107, 79, 0.55); }
-.stage .a1 { fill: #1f6b4f; } .stage .a2 { fill: #1c2430; }
-.panel { margin: 0.9rem 0 0; padding: 0.75rem 0.95rem; border-left: 3px solid var(--accent); background: #f4f8f6; min-height: 7.2rem; }
-.panel p { margin: 0; }
-.panel .step { font-weight: 700; font-size: 0.86rem; color: var(--accent); margin-bottom: 0.2rem; }
-.panel .text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.42; max-width: 78ch; }
-.panel .work { font-size: 0.86rem; color: var(--ink-soft); margin-top: 0.35rem; }
-@media (max-width: 640px) {
-  .stages { gap: 0.4rem; } .stage:not(:last-child)::after { display: none; }
-  .stage .verb { font-size: 0.72rem; } .stage .field { display: none; } .panel { min-height: 10.5rem; }
-}
-@media (prefers-reduced-motion: reduce) { .stage, .stage svg { transition: none; } }
+// Home: the research profile, one figure that grows through five stages
+.grow { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 1.8rem; align-items: center; margin-top: 0.4rem; }
+.fig { display: block; width: 100%; height: auto; }
+.fig .sea path { fill: none; stroke: #c8d2da; stroke-width: 1; }
+.fig .blk { fill: var(--p); transition: fill 0.9s ease; animation: rise 0.6s both; animation-delay: calc(var(--k) * 22ms); }
+@keyframes rise { from { opacity: 0; } to { opacity: 1; } }
+.fig:not([data-stage="0"]) .blk { fill: var(--a); }
+.fig[data-stage="2"] .blk.chg, .fig[data-stage="3"] .blk.chg, .fig[data-stage="4"] .blk.chg { fill: #3f8f6a; }
+.fig .parcels path { fill: none; stroke: #fff; stroke-width: 1; }
+.fig .carve { fill: none; stroke: #fff; stroke-width: 13; }
+.fig .tram { fill: none; stroke: #1c2430; stroke-width: 1.4; stroke-dasharray: 7 3; }
+.fig .shore { fill: none; stroke: #8e9aa6; stroke-width: 1.2; }
+.fig .l-meas, .fig .l-opt, .fig .l-inf, .fig .l-sim, .fig .rings { opacity: 0; transition: opacity 0.8s ease; }
+.fig:not([data-stage="0"]) .l-meas, .fig[data-stage="1"] .rings { opacity: 1; }
+.fig[data-stage="2"] .rings, .fig[data-stage="3"] .rings, .fig[data-stage="4"] .rings { opacity: 0.3; }
+.fig[data-stage="2"] .l-opt, .fig[data-stage="3"] .l-opt, .fig[data-stage="4"] .l-opt { opacity: 1; }
+.fig[data-stage="3"] .l-inf { opacity: 1; }
+.fig[data-stage="4"] .l-inf { opacity: 0.45; }
+.fig[data-stage="4"] .l-sim { opacity: 1; }
+.fig .rings circle { fill: none; stroke: #1f6b4f; stroke-width: 1; stroke-dasharray: 3 3; }
+.fig .route { fill: none; stroke: #1c2430; stroke-width: 2.4; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.3s ease 0.3s; }
+.fig:not([data-stage="0"]) .route { stroke-dashoffset: 0; }
+.fig .home { fill: #1c2430; }
+.fig .stop { fill: #fff; stroke: #1c2430; stroke-width: 1.6; }
+.fig .chgo { fill: none; stroke: #1c2430; stroke-width: 1.5; }
+.fig[data-stage="2"] .chgo { animation: mark 1.6s ease-in-out infinite alternate; }
+@keyframes mark { from { stroke-opacity: 1; } to { stroke-opacity: 0.25; } }
+.fig .pareto .axis { fill: none; stroke: #8e9aa6; stroke-width: 1; }
+.fig .pareto .sol { fill: #fff; stroke: #1c2430; stroke-width: 1.1; }
+.fig .pareto .pick { fill: #1f6b4f; }
+.fig .iso { fill: none; stroke: #1c2430; stroke-width: 1; }
+.fig .iso.unc { stroke-dasharray: 4 4; }
+.fig .peak { fill: none; stroke: #1c2430; stroke-width: 1.3; }
+.fig .ag { fill: #1c2430; stroke: #fff; stroke-width: 0.9; }
+.fig .ag.g { fill: #fff; stroke: #1c2430; stroke-width: 1.3; }
+.fig .tramcar { fill: #1c2430; }
+.steps { position: relative; padding-left: 1.3rem; }
+.steps::before { content: ""; position: absolute; left: 4px; top: 0.9rem; bottom: 0.9rem; width: 2px;
+  background: linear-gradient(to bottom, var(--accent) 0, var(--accent) calc(var(--n) * 25%), var(--rule) calc(var(--n) * 25%), var(--rule) 100%); }
+.step { all: unset; box-sizing: border-box; display: block; width: 100%; cursor: pointer; position: relative; padding: 0.27rem 0; opacity: 0.45; transition: opacity 0.3s ease; }
+.step::before { content: ""; position: absolute; left: -1.3rem; top: 0.72rem; width: 10px; height: 10px; border-radius: 50%; background: #fff; border: 2px solid var(--rule); box-sizing: border-box; transition: background-color 0.3s ease, border-color 0.3s ease; }
+.step.done, .step.on { opacity: 1; }
+.step.done::before, .step.on::before { background: var(--accent); border-color: var(--accent); }
+.step.on::before { box-shadow: 0 0 0 4px rgba(31, 107, 79, 0.18); }
+.step:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.step .verb { font-family: var(--serif); font-size: 1.18rem; font-weight: 600; margin-right: 0.55rem; }
+.step.on .verb { color: var(--accent); }
+.step .field { font-size: 0.82rem; color: var(--ink-soft); }
+.side .text { font-family: var(--serif); font-size: 1.06rem; line-height: 1.42; margin: 0.8rem 0 0; min-height: 9.2em; }
+@media (max-width: 760px) { .grow { grid-template-columns: 1fr; gap: 0.8rem; } .side .text { min-height: 8.6em; } }
+@media (prefers-reduced-motion: reduce) { .fig .blk { animation: none; } .fig *, .step, .step::before { transition: none !important; } .fig[data-stage="2"] .chgo { animation: none; } }
 
 // Home: research list
-.work-list .item { padding: 0.55rem 0 0.55rem 0.8rem; border-left: 3px solid transparent; border-bottom: 1px solid var(--rule); transition: border-color 0.3s ease, background-color 0.3s ease; }
+.work-list .item { padding: 0.55rem 0; border-bottom: 1px solid var(--rule); }
 .work-list .item:last-child { border-bottom: 0; }
-.work-list .item.lit { border-left-color: var(--accent); background: #f4f8f6; }
 .work-list .head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .work-list .title { font-weight: 700; margin: 0; }
 .work-list .title a { color: var(--ink); text-decoration: none; font-weight: 700; }
 .work-list .title a:hover { color: var(--accent); text-decoration: underline; }
 .work-list .date { color: var(--ink-soft); font-size: 0.86rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .work-list .desc { margin: 0.1rem 0 0; color: var(--ink-soft); }
-.work-list .tag { display: inline-block; font-size: 0.74rem; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); padding: 0 0.35rem; margin-right: 0.5rem; line-height: 1.45; vertical-align: 0.08em; }
 @media (max-width: 560px) { .work-list .head { flex-direction: column; gap: 0; } }
 
 // Entries, laid out like the CV: title and date on one line, institution under it

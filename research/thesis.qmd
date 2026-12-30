@@ -1,18 +1,16 @@
 ---
-title: "MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning"
+title: "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability"
 ---
 
 [← Research Experience](../index.qmd#research){.back}
 
-# MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning
+# MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability
 
 ::: meta
 Alexandria University, Faculty of Engineering · 2021 – 2024 · Supervisors: Prof. Hany M. Ayad, Dr. Ingy ElCherif
 :::
 
 [Role, Methods And Tools:]{.lbl} sole researcher, responsible for the conceptual framework, model formulation and experiment design; composite indicator of spatial sustainability (accessibility, urban compactness, land-use suitability); planning standards and bylaws expressed as optimisation constraints; multi-objective evolutionary optimisation (NSGA-II, CoMOLA) on real city maps, with sensitivity analysis; ArcGIS Pro; implementation with a software engineer.
-
-Thesis title: "Adopting Land-use Optimisation Models to achieve Spatial Sustainability".
 
 ## Contribution
 

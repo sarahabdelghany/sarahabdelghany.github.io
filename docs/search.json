@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Sarah Mika’il Abdelghany",
     "section": "",
-    "text": "Sarah Mika'il Abdelghany\n    PhD Student, Environmental Science And Engineering, King Abdullah University of Science and Technology (KAUST)\n    Assistant Lecturer (On Study Leave), Alexandria University, Faculty of Engineering\n    Urban planner and geospatial researcher in land-use and transport planning, developing decision-support models that bring computational methods into standard planning practice, so that plans rest on measurable evidence and are prepared and evaluated more efficiently.\n    \n      Email\n      Google Scholar\n      ORCID\n      LinkedIn\n      GitHub\n    \n  \n\n\n\n  Research Profile\n  One neighbourhood, read five ways: how the scope of the research developed.\n  PlanUrban planning and designMeasureSpatial and network analysisOptimiseMulti-objective optimisationInferBayesian spatial statisticsSimulateAgent-based simulation\n  \n    \n    \n    \n  \n\n\n\n  Research Experience\n  \n    MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning2021 – 2024\n      OptimiseA decision-support model that writes planning standards as constraints and searches real city maps for better land-use plans. Alexandria University.\n    CO-CITIES: Interurban Synergies Between Existing And New Egyptian CitiesAug 2025 – Jul 2026\n      OptimisePart of the thesis method rebuilt as a land-use efficiency toolbox in ArcGIS Pro and applied to three cities. UNDP and the General Organization for Physical Planning.\n    Bayesian Spatial Modelling Of Urban SystemsAug – Dec 2026\n      InferThree self-designed studies: nocturnal urban heat in Zurich, land use and street violence in Chicago, job accessibility and commuting in Chicago. KAUST. Interactive dashboard · Code\n    Walking And Public-Transport Access To Urban Heritage, Alexandria2025\n      MeasureWalking catchments and shortest walking-time routes between heritage sites and transit stops, with a walkability index from field audits. Alexandria University, UC-URBAN LAB. Article\n    Urban Planning Researcher (Part-Time), Cortex InnovationsFeb 2023 – present\n      MeasureBus network optimisation for the KAUST campus: network efficiency metrics, stop siting and vehicle routing with GIS solvers."
+    "text": "Sarah Mika'il Abdelghany\n    PhD Student, Environmental Science And Engineering, King Abdullah University of Science and Technology (KAUST)\n    Assistant Lecturer, Alexandria University, Faculty of Engineering\n    Urban planner and geospatial researcher in land-use and transport planning, developing decision-support models that bring computational methods into standard planning practice.\n    \n      Email\n      Google Scholar\n      ORCID\n      LinkedIn\n      GitHub\n    \n  \n\n\n\n  Research Profile\n  \n    \n    \n      PlanUrban planning and designMeasureSpatial and network analysisOptimiseMulti-objective optimisationInferBayesian spatial statisticsSimulateAgent-based simulation\n      \n    \n  \n\n\n\n  Research Experience\n  MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability2021 – 2024A decision-support model that writes planning standards as constraints and searches real city maps for better land-use plans. Alexandria University.CO-CITIES: Interurban Synergies Between Existing And New Egyptian CitiesAug 2025 – Jul 2026Part of the thesis method rebuilt as a land-use efficiency toolbox in ArcGIS Pro and applied to three cities. UNDP and the General Organization for Physical Planning.Bayesian Spatial Modelling Of Urban SystemsAug – Dec 2026Three self-designed studies: nocturnal urban heat in Zurich, land use and street violence in Chicago, job accessibility and commuting in Chicago. KAUST. Interactive dashboard · CodeAdopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt2025Walking catchments and shortest walking-time routes between heritage sites and transit stops, with a walkability index from field audits. Alexandria University, UC-URBAN LAB. ArticleUrban Planning Researcher (Part-Time), Cortex InnovationsFeb 2023 – presentBus network optimisation for the KAUST campus: network efficiency metrics, stop siting and vehicle routing with GIS solvers."
   },
   {
     "objectID": "teaching.html#teaching-and-supervision",
@@ -114,56 +114,56 @@
   {
     "objectID": "research/thesis.html",
     "href": "research/thesis.html",
-    "title": "MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning",
+    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
     "section": "",
     "text": "← Research Experience"
   },
   {
     "objectID": "research/thesis.html#contribution",
     "href": "research/thesis.html#contribution",
-    "title": "MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning",
+    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
     "section": "Contribution",
     "text": "Contribution\n\nA comprehensive measure of spatial sustainability. The New Urban Agenda names spatial sustainability as a fourth pillar of sustainability. The thesis defines a single measure for it that combines accessibility, urban compactness and land-use suitability, and that is computed from the existing data of a city.\nPlanning rules as model constraints. Official planning standards, bylaws and national policy are translated into quantitative metrics and into constraints on the optimisation: which land uses may change into which, and the smallest and largest area each class may take.\nReal maps. The model works on the parcels of two neighbourhoods in Alexandria, one brownfield and one greenfield, and the chain from GIS layers to optimised plans runs as one automated workflow."
   },
   {
     "objectID": "research/thesis.html#outputs",
     "href": "research/thesis.html#outputs",
-    "title": "MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning",
+    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
     "section": "Outputs",
     "text": "Outputs\n\nAbdelghany, S. M., Ayad, H. M., & Elcherif, I. A. (2022). Sustainable Multi-objective Optimisation in Land-use Planning based on Non-dominated Sorting Genetic Algorithm NSGA-II: A Case Study in Alexandria, Egypt. REAL CORP 2022, Vienna.\nOral presentation of the MSc research, IDS3GEO, 7th International Doctoral Seminar on Geodesy, Geoinformatics and Geospace, Zagreb, June 2024.\nApplied in practice in CO-CITIES, a UNDP project with the General Organization for Physical Planning."
   },
   {
     "objectID": "research/thesis.html#interactive-results",
     "href": "research/thesis.html#interactive-results",
-    "title": "MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning",
+    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
     "section": "Interactive Results",
     "text": "Interactive Results\n\nAn interactive explorer of the optimised plans of the brownfield case study is in preparation."
   },
   {
     "objectID": "research/thesis.html#code-and-credits",
     "href": "research/thesis.html#code-and-credits",
-    "title": "MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning",
+    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
     "section": "Code And Credits",
     "text": "Code And Credits\nThe objective functions and constraints were implemented in Python with a software engineer. Planning standards and base data: General Organization for Physical Planning (GOPP), Egypt. The code is not publicly released. All rights reserved; it can be shown on request."
   },
   {
     "objectID": "research/heritage.html",
     "href": "research/heritage.html",
-    "title": "Walking And Public-Transport Access To Urban Heritage, Alexandria",
+    "title": "Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt",
     "section": "",
     "text": "← Research Experience"
   },
   {
     "objectID": "research/heritage.html#approach",
     "href": "research/heritage.html#approach",
-    "title": "Walking And Public-Transport Access To Urban Heritage, Alexandria",
+    "title": "Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt",
     "section": "Approach",
     "text": "Approach\nA geodatabase of 294 heritage assets was compiled together with the bus and tram network, building on inventories and walking tours produced by Egyptian civil-society organisations. Each asset was scored against five national heritage-value criteria. Access was analysed for two modes: 400 m walking catchments around every bus and tram stop, and shortest walking-time routes between sites, with streets rated by a six-parameter walkability index built from field audits."
   },
   {
     "objectID": "research/heritage.html#outputs",
     "href": "research/heritage.html#outputs",
-    "title": "Walking And Public-Transport Access To Urban Heritage, Alexandria",
+    "title": "Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt",
     "section": "Outputs",
     "text": "Outputs\n\nOthman, E., Abdelghany, S., & Farghaly, T. (2025). Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt. Journal of Contemporary Urban Affairs, 9(1), 227–255. doi:10.25034/ijcua.2025.v9n1-12\nICCAUA 2026, Istanbul (online), May 2026: co-presented. Best Presentation Award. Recording\n\n\nThe study has an ArcGIS dashboard and a StoryMap. Public links to both will be added here."
   },
