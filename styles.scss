@@ -184,3 +184,17 @@ main li { margin: 0 0 0.15rem; }
 .b-credit { grid-column: 1 / -1; font-size: 0.8rem; color: var(--ink-soft); margin: 0; }
 @media (max-width: 760px) { .b-in { grid-template-columns: 1fr; } }
 .b-table tbody th, .b-table thead th:first-child { text-align: left !important; }
+
+// Small pop-up inside a list (sample workshop)
+.pop { display: inline-block; position: relative; vertical-align: baseline; }
+.pop summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.84rem; font-weight: 600; color: var(--accent); border: 1px solid var(--accent); padding: 0 0.45rem; line-height: 1.5; }
+.pop summary::-webkit-details-marker { display: none; }
+.pop[open] summary { background: var(--accent); color: #fff; }
+.pop .die { width: 0.85rem; height: 0.85rem; }
+.pop .die rect { fill: none; stroke: currentColor; stroke-width: 1.4; }
+.pop .die circle { fill: currentColor; }
+.pop summary:hover .die { transform: rotate(18deg); transition: transform 0.2s ease; }
+.pop-in { position: absolute; z-index: 5; left: 0; top: calc(100% + 0.35rem); width: min(30rem, 82vw); background: #fff; border: 1px solid var(--accent); box-shadow: 0 6px 18px rgba(28, 36, 48, 0.12); padding: 0.65rem 0.8rem; font-size: 0.9rem; }
+.pop-in p { margin: 0 0 0.4rem; }
+.pop-in p:last-child { margin: 0; }
+@media (max-width: 640px) { .pop-in { position: static; width: auto; margin-top: 0.35rem; box-shadow: none; } .pop { display: block; margin-top: 0.2rem; } }
