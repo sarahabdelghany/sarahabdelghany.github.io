@@ -37,7 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-962fc97361b843b39b9242d712b7020e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-012ffd1880cdad065adf8ae41c612b89.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -139,13 +139,15 @@ ul.task-list li input[type="checkbox"] {
 <p>UNDP and the General Organization for Physical Planning (GOPP). Implementing partner team · Aug 2025 – Jul 2026</p>
 </div>
 <p><span class="lbl">Role, Methods And Tools:</span> developer of a land-use efficiency toolbox built on the thesis method and author of the technical reports; land-use efficiency evaluation and vacant-land analysis for three demonstration cities; ArcGIS Pro geoprocessing and custom script tools.</p>
-<section id="the-toolbox" class="level2">
-<h2 data-anchor-id="the-toolbox">The Toolbox</h2>
-<p>An ArcGIS Pro toolbox that evaluates how efficiently a city uses its land and analyses its vacant land. It combines standard geoprocessing tools with custom script tools, so that the agency’s own planners can repeat the analysis.</p>
-</section>
-<section id="application" class="level2">
-<h2 data-anchor-id="application">Application</h2>
-<p>The toolbox was applied to three demonstration cities in Egypt, with a technical report for each delivered to GOPP.</p>
+<section id="method-overview" class="level2">
+<h2 data-anchor-id="method-overview">Method Overview</h2>
+<p>The toolbox runs inside ArcGIS Pro in four steps.</p>
+<div class="flow strip">
+  <div class="fcol"><div class="fbox"><b>City Overview</b>Land-use areas and ratios summarised from the city's geodatabase.</div></div>
+  <div class="fcol"><div class="fbox"><b>Coverage And Proximity</b>How well residential areas are served by, and how close they are to, each type of amenity.</div></div>
+  <div class="fcol"><div class="fbox"><b>Parcel Criteria</b>Each vacant parcel described by its own properties and by its proximity to roads, transport and services.</div></div>
+  <div class="fcol"><div class="fbox"><b>Multi-Criteria Scoring</b>The criteria are weighted into one score that ranks vacant land for development.</div></div>
+</div>
 </section>
 <section id="relation-to-the-thesis" class="level2">
 <h2 data-anchor-id="relation-to-the-thesis">Relation To The Thesis</h2>

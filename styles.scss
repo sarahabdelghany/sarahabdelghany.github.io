@@ -224,11 +224,11 @@ main li { margin: 0 0 0.15rem; }
 .ex-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 0.8rem; }
 .ex-maps figure { margin: 0; }
 .ex-maps figcaption { font-size: 0.86rem; font-weight: 700; margin-bottom: 0.25rem; }
-.mapbox { position: relative; overflow: hidden; aspect-ratio: 1.42 / 1; border: 1px solid var(--rule); background: #f3f4f5; }
-.maprot { position: absolute; transform: rotate(30deg); transform-origin: 50% 50%; background: #f3f4f5; }
-.maprot .cell { cursor: crosshair; }
-.maprot .leaflet-tile-pane { filter: grayscale(1) contrast(0.92); opacity: 0.9; }
-.mapbox .north { position: absolute; right: 0.5rem; top: 0.45rem; width: 1.5rem; height: 1.5rem; transform: rotate(30deg); pointer-events: none; z-index: 500; }
+.mapbox { position: relative; border: 1px solid var(--rule); background: #f5f6f7; }
+.mapbox svg { display: block; width: 100%; height: auto; }
+.mapbox .cells polygon { stroke: #a9b1ba; stroke-width: 0.6; vector-effect: non-scaling-stroke; stroke-linejoin: round; cursor: crosshair; }
+.mapbox .cells polygon.chg { stroke: #1c2430; stroke-width: 1.5; }
+.mapbox .north { position: absolute; right: 0.5rem; top: 0.45rem; width: 1.5rem; height: 1.5rem; transform: rotate(30deg); pointer-events: none; }
 .mapbox .north::before { content: ""; position: absolute; left: 50%; top: 0.05rem; margin-left: -0.3rem; border: 0.3rem solid transparent; border-bottom: 0.95rem solid #1c2430; border-top: 0; }
 .mapbox .north::after { content: "N"; position: absolute; left: 0; right: 0; bottom: -0.25rem; text-align: center; font-size: 0.6rem; font-weight: 700; color: #1c2430; }
 .ex-attr { font-size: 0.74rem; color: var(--ink-soft); margin: 0 0 0.5rem !important; }
@@ -244,4 +244,19 @@ main li { margin: 0 0 0.15rem; }
 .ex-std tr.within td:last-child { color: var(--ink-soft); }
 .ex-note { font-size: 0.8rem; color: var(--ink-soft); margin: 0.5rem 0 0 !important; border-top: 1px solid var(--rule); padding-top: 0.5rem; }
 @media (max-width: 760px) { .ex-top, .ex-maps { grid-template-columns: 1fr; } .ex-legend { grid-template-columns: 1fr; } }
-.maprot.leaflet-container { background: #f3f4f5; }
+
+// Flow diagrams (method overviews)
+.fl { border: 1px solid var(--rule); padding: 0.7rem 0.85rem 0.85rem; margin: 0.5rem 0 1rem; }
+.fl-note { font-size: 0.9rem; color: var(--ink-soft); margin: 0 0 0.4rem !important; }
+.fl-var { display: flex; gap: 0.25rem; margin-bottom: 0.5rem; min-height: 1.5rem; }
+.flow { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 1.7rem; align-items: center; }
+.fcol { position: relative; display: flex; flex-direction: column; gap: 0.35rem; }
+.fcol:not(:last-child)::after { content: ""; position: absolute; right: -1.25rem; top: 50%; width: 0.55rem; height: 0.55rem; border-top: 2px solid var(--accent); border-right: 2px solid var(--accent); transform: translateY(-20%) rotate(45deg); }
+.fhead { font-size: 0.76rem; font-weight: 700; color: var(--ink-soft); margin: 0 !important; }
+.fbox { font-size: 0.86rem; line-height: 1.3; padding: 0.32rem 0.5rem; background: #f1f3f5; border-left: 3px solid #c5ccd4; }
+.fcol.core .fbox { background: #e3efe8; border-left-color: var(--accent); }
+.fcol.out .fbox { background: var(--accent); border-left-color: var(--accent); color: #fff; font-weight: 700; }
+.flow.strip .fbox { background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--accent); padding: 0.5rem 0.65rem; }
+.flow.strip .fbox b { display: block; margin-bottom: 0.15rem; }
+.flow.strip { align-items: stretch; } .flow.strip .fcol { justify-content: stretch; } .flow.strip .fbox { height: 100%; }
+@media (max-width: 760px) { .flow { grid-auto-flow: row; gap: 1.5rem; } .fcol:not(:last-child)::after { right: auto; left: 50%; top: auto; bottom: -1.05rem; transform: rotate(135deg); } }

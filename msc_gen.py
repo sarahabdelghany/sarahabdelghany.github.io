@@ -57,6 +57,29 @@ csx,csy=(min(sx)+max(sx))/2,(min(sy)+max(sy))/2
 ctr=utm2ll(cx0+csx*math.cos(TH)-csy*math.sin(TH), cy0+csx*math.sin(TH)+csy*math.cos(TH))
 GEO=dict(nw=utm2ll(XLL,YLL+NR*CS),ne=utm2ll(XLL+NC*CS,YLL+NR*CS),sw=utm2ll(XLL,YLL),se=utm2ll(XLL+NC*CS,YLL),nr=NR,nc=NC,ctr=ctr,w=round(max(sx)-min(sx)),h=round(max(sy)-min(sy)),rot=30)
 print("rotated extent m:",GEO["w"],GEO["h"],"centre",ctr)
+import random
+random.seed(11)
+PAD=110; VX0=csx-GEO["w"]/2-PAD; VY0=-csy-GEO["h"]/2-PAD; VW=GEO["w"]+2*PAD; VH=GEO["h"]+2*PAD
+GEO["vb"]=[round(VX0),round(VY0),round(VW),round(VH)]
+def coast(x): return VY0+0.13*VH+26*math.sin((x-VX0)/VW*5.2)+14*math.sin((x-VX0)/VW*11+1)
+cpts=[(VX0+VW*t/40, coast(VX0+VW*t/40)) for t in range(41)]
+cpath="M"+" L".join(f"{x:.0f},{y:.0f}" for x,y in cpts)
+bgp=[f'<rect x="{VX0:.0f}" y="{VY0:.0f}" width="{VW:.0f}" height="{VH:.0f}" fill="#f5f6f7"/>']
+y=VY0+0.13*VH-50
+while y<VY0+VH:
+    hgt=random.uniform(70,105); x=VX0-random.uniform(0,60)
+    while x<VX0+VW:
+        wid=random.uniform(90,170)
+        if y+6>coast(x+wid/2)+16: bgp.append(f'<rect x="{x+7:.0f}" y="{y+7:.0f}" width="{wid-14:.0f}" height="{hgt-14:.0f}" rx="5" fill="{random.choice(["#eceef1","#eceef1","#e7eaed","#eff1f3"])}"/>')
+        x+=wid
+    y+=hgt
+bgp.append(f'<path d="{cpath} L{VX0+VW:.0f},{VY0:.0f} L{VX0:.0f},{VY0:.0f} Z" fill="#e3ecf0"/>')
+bgp.append(f'<path d="{cpath}" fill="none" stroke="#ffffff" stroke-width="16"/><path d="{cpath}" fill="none" stroke="#b9c3cc" stroke-width="1.6"/>')
+for wx,wy in ((0.12,0.045),(0.38,0.07),(0.63,0.035),(0.86,0.075)):
+    bgp.append(f'<path d="M{VX0+VW*wx:.0f},{VY0+VH*wy:.0f} q22,-10 44,0 t44,0" fill="none" stroke="#c4d2da" stroke-width="2"/>')
+ty0,ty1=VY0+VH*0.74,VY0+VH*0.52
+bgp.append(f'<path d="M{VX0:.0f},{ty0:.0f} C{VX0+VW*0.3:.0f},{ty0-10:.0f} {VX0+VW*0.6:.0f},{ty1+60:.0f} {VX0+VW:.0f},{ty1:.0f}" fill="none" stroke="#ffffff" stroke-width="13"/><path d="M{VX0:.0f},{ty0:.0f} C{VX0+VW*0.3:.0f},{ty0-10:.0f} {VX0+VW*0.6:.0f},{ty1+60:.0f} {VX0+VW:.0f},{ty1:.0f}" fill="none" stroke="#9aa3ad" stroke-width="2.2" stroke-dasharray="14 8"/>')
+BG='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="ex-bg">'+''.join(bgp)+'</g></defs></svg>'
 used=sorted(set(bvec)|{v for p in P for v in p["v"]})
 DATA=dict(geo=GEO,cells=cells,base=bvec,plans=P,names={k:NAMES[k] for k in used},col={k:COL[k] for k in used},std={k:list(v) for k,v in STD.items()},
           groups=[[n,[c for c in cs if c in used]] for n,cs in GROUPS])
@@ -72,6 +95,7 @@ FW=''.join([
  col("Land-use Suitability","Suitability analysis",[("Land unit area","Area ranges from planning regulations"),("Distance to infrastructure","Highways, railways and high-voltage lines"),("Distance to pollution","Distance to pollution sources"),
      ("Overall","Suitability score based on planning regulations")])])
 
+FLOWHTML=open("flow_fragment.html",encoding="utf-8").read()
 B='[← Research Experience](../index.qmd#research){.back}'
 page=f'''---
 title: "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability"
@@ -101,11 +125,18 @@ Three objectives, each built from sub-objectives with their own measurement.
 <div class="fw">{FW}</div>
 ```
 
+## How Each Part Is Computed
+
+```{{=html}}
+{FLOWHTML}
+```
+
 ## Optimised Plans, Brownfield Case Study
 
 The optimisation with area constraints returned 15 Pareto-optimal plans. Select a plan to see its land-use map beside the existing one, its three objective values, and how far it departs from the area standards.
 
 ```{{=html}}
+{BG}
 <div class="ex" id="ex">
   <div class="ex-top">
     <div class="ex-chart">
@@ -120,50 +151,38 @@ The optimisation with area constraints returned 15 Pareto-optimal plans. Select 
     </div>
   </div>
   <div class="ex-maps">
-    <figure><figcaption>Existing land use (model input)</figcaption><div class="mapbox" role="img" aria-label="Existing land-use map"><div class="maprot" id="ex-m0"></div><span class="north" aria-hidden="true"></span></div></figure>
-    <figure><figcaption id="ex-cap">Plan</figcaption><div class="mapbox" role="img" aria-label="Land-use map of the selected plan; changed cells have a dark outline"><div class="maprot" id="ex-m1"></div><span class="north" aria-hidden="true"></span></div></figure>
+    <figure><figcaption>Existing land use (model input)</figcaption><div class="mapbox"><svg id="ex-m0" role="img" aria-label="Existing land-use map"></svg><span class="north" aria-hidden="true"></span></div></figure>
+    <figure><figcaption id="ex-cap">Plan</figcaption><div class="mapbox"><svg id="ex-m1" role="img" aria-label="Land-use map of the selected plan; changed cells have a dark outline"></svg><span class="north" aria-hidden="true"></span></div></figure>
   </div>
   <p class="ex-hint" id="ex-tip">Point at a cell to read its land use. Cells whose use changes have a dark outline in the plan.</p>
-  <p class="ex-attr">North is turned 30° to the right. Base map © OpenStreetMap contributors © CARTO.</p>
+  <p class="ex-attr">North is turned 30° to the right. The background is a schematic drawing, not a real base map.</p>
   <details class="ex-more"><summary>Land-use legend</summary><div class="ex-legend" id="ex-legend"></div></details>
   <details class="ex-more"><summary>Area standards for the selected plan</summary>
     <table class="b-table ex-std"><thead><tr><th scope="col">Land use</th><th scope="col">Standard, m²</th><th scope="col">Plan, m²</th><th scope="col">Status</th></tr></thead><tbody id="ex-std"></tbody></table></details>
   <p class="ex-note">Grid of 25 m cells; 1,278 cells in 404 patches. No plan meets every area standard, so each is reported with its surplus and deficiency, the summed percentages by which land uses exceed their maximum or fall short of their minimum area. Totals follow the thesis, which assesses 15 land uses. Shortlisted plans carry the names the thesis gives them.</p>
 </div>
-<link rel="stylesheet" href="../assets/leaflet/leaflet.css">
-<script src="../assets/leaflet/leaflet.js"></script>
 <script>
 (function () {{
   var D = {json.dumps(DATA,separators=(",",":"))};
   var NS = "http://www.w3.org/2000/svg", sel = 2;
   function el(n, a, p) {{ var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }}
   function fmt(x) {{ return Math.round(x).toLocaleString("en-GB"); }}
-  // maps: two fixed Leaflet views, turned 30 degrees, with one polygon per 25 m cell
-  var G = D.geo, tip = document.getElementById("ex-tip"), defTip = tip.textContent, maps = [], lay = [[], []];
-  function ll(r, c) {{ var u = c / G.nc, v = r / G.nr;
-    return [(1 - v) * ((1 - u) * G.nw[0] + u * G.ne[0]) + v * ((1 - u) * G.sw[0] + u * G.se[0]), (1 - v) * ((1 - u) * G.nw[1] + u * G.ne[1]) + v * ((1 - u) * G.sw[1] + u * G.se[1])]; }}
-  function over(i) {{ var b = D.base[i], n = D.plans[sel].v[i];
+  // maps: SVG, turned 30 degrees clockwise, over a schematic background
+  var G = D.geo, th = G.rot * Math.PI / 180, tip = document.getElementById("ex-tip"), defTip = tip.textContent, lay = [[], []];
+  function pt(r, c) {{ var dx = (c - G.nc / 2) * 25, dy = (G.nr / 2 - r) * 25;
+    return (dx * Math.cos(th) + dy * Math.sin(th)).toFixed(1) + "," + (dx * Math.sin(th) - dy * Math.cos(th)).toFixed(1); }}
+  function over(e) {{ var i = e.target.dataset && e.target.dataset.i; if (i === undefined) return; var b = D.base[i], n = D.plans[sel].v[i];
     tip.textContent = b === n ? "Unchanged: " + D.names[b] : "Existing: " + D.names[b] + "  →  Plan: " + D.names[n]; }}
   ["ex-m0", "ex-m1"].forEach(function (id, m) {{
-    var map = L.map(id, {{ zoomControl: false, attributionControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false, zoomSnap: 0, renderer: L.svg({{ padding: 1 }}) }});
-    L.tileLayer("https://{{s}}.basemaps.cartocdn.com/light_nolabels/{{z}}/{{x}}/{{y}}{{r}}.png", {{ subdomains: "abcd", maxZoom: 20 }}).addTo(map);
+    var svg = document.getElementById(id); svg.setAttribute("viewBox", G.vb.join(" "));
+    el("use", {{ href: "#ex-bg" }}, svg);
+    var g = el("g", {{ "class": "cells" }}, svg);
     D.cells.forEach(function (rc, i) {{
-      var p = L.polygon([ll(rc[0], rc[1]), ll(rc[0], rc[1] + 1), ll(rc[0] + 1, rc[1] + 1), ll(rc[0] + 1, rc[1])], {{ color: "#aab2bb", weight: 0.6, fillColor: D.col[D.base[i]], fillOpacity: 0.93, className: "cell" }}).addTo(map);
-      p.on("mouseover", function () {{ over(i); }}); lay[m].push(p);
+      var p = el("polygon", {{ points: [pt(rc[0], rc[1]), pt(rc[0], rc[1] + 1), pt(rc[0] + 1, rc[1] + 1), pt(rc[0] + 1, rc[1])].join(" "), fill: D.col[D.base[i]] }}, g);
+      p.dataset.i = i; lay[m].push(p);
     }});
-    map.getContainer().addEventListener("mouseleave", function () {{ tip.textContent = defTip; }});
-    maps.push(map);
+    svg.addEventListener("mousemove", over); svg.addEventListener("mouseleave", function () {{ tip.textContent = defTip; }});
   }});
-  function fit() {{
-    maps.forEach(function (map) {{
-      var box = map.getContainer().parentNode, w = box.clientWidth, h = box.clientHeight, side = Math.ceil(Math.sqrt(w * w + h * h)) + 4, el0 = map.getContainer();
-      el0.style.width = side + "px"; el0.style.height = side + "px"; el0.style.left = (w - side) / 2 + "px"; el0.style.top = (h - side) / 2 + "px";
-      map.invalidateSize(false);
-      var mpp = Math.max(G.w * 1.07 / w, G.h * 1.07 / h);
-      map.setView(G.ctr, Math.log(156543.03392 * Math.cos(G.ctr[0] * Math.PI / 180) / mpp) / Math.LN2, {{ animate: false }});
-    }});
-  }}
-  fit(); var rt = null; window.addEventListener("resize", function () {{ clearTimeout(rt); rt = setTimeout(fit, 150); }});
   // scatter
   var sc = document.getElementById("ex-sc"), X0 = 46, X1 = 448, Y0 = 258, Y1 = 14;
   var cs = D.plans.map(function (p) {{ return p.f[2]; }}), cmin = Math.min.apply(null, cs), cmax = Math.max.apply(null, cs);
@@ -190,8 +209,9 @@ The optimisation with area constraints returned 15 Pareto-optimal plans. Select 
   var R = [0, 1, 2].map(function (k) {{ var a = D.plans.map(function (p) {{ return p.f[k]; }}); return [Math.min.apply(null, a), Math.max.apply(null, a)]; }});
   function show(i) {{
     sel = i; var p = D.plans[i];
-    lay[1].forEach(function (q, k) {{ var ch = p.v[k] !== D.base[k];
-      q.setStyle({{ fillColor: D.col[p.v[k]], color: ch ? "#1c2430" : "#aab2bb", weight: ch ? 1.3 : 0.6 }}); if (ch) q.bringToFront(); }});
+    var top = [];
+    lay[1].forEach(function (q, k) {{ var ch = p.v[k] !== D.base[k]; q.setAttribute("fill", D.col[p.v[k]]); q.classList.toggle("chg", ch); if (ch) top.push(q); }});
+    top.forEach(function (q) {{ q.parentNode.appendChild(q); }});
     pts.forEach(function (g, k) {{ g.classList.toggle("on", k === i); }}); sc.appendChild(pts[i]);
     chips.forEach(function (c, k) {{ c.classList.toggle("on", k === i); c.setAttribute("aria-pressed", k === i ? "true" : "false"); }});
     document.getElementById("ex-name").innerHTML = "Pareto Solution " + (i + 1) + (p.role ? ' <span>' + p.role + '</span>' : "");

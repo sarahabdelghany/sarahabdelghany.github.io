@@ -77,18 +77,11 @@
     "text": "← Research Experience"
   },
   {
-    "objectID": "research/cocities.html#the-toolbox",
-    "href": "research/cocities.html#the-toolbox",
+    "objectID": "research/cocities.html#method-overview",
+    "href": "research/cocities.html#method-overview",
     "title": "CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities",
-    "section": "The Toolbox",
-    "text": "The Toolbox\nAn ArcGIS Pro toolbox that evaluates how efficiently a city uses its land and analyses its vacant land. It combines standard geoprocessing tools with custom script tools, so that the agency’s own planners can repeat the analysis."
-  },
-  {
-    "objectID": "research/cocities.html#application",
-    "href": "research/cocities.html#application",
-    "title": "CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities",
-    "section": "Application",
-    "text": "Application\nThe toolbox was applied to three demonstration cities in Egypt, with a technical report for each delivered to GOPP."
+    "section": "Method Overview",
+    "text": "Method Overview\nThe toolbox runs inside ArcGIS Pro in four steps.\n\n  City OverviewLand-use areas and ratios summarised from the city's geodatabase.\n  Coverage And ProximityHow well residential areas are served by, and how close they are to, each type of amenity.\n  Parcel CriteriaEach vacant parcel described by its own properties and by its proximity to roads, transport and services.\n  Multi-Criteria ScoringThe criteria are weighted into one score that ranks vacant land for development."
   },
   {
     "objectID": "research/cocities.html#relation-to-the-thesis",
@@ -133,11 +126,18 @@
     "text": "The Measure Of Spatial Sustainability\nThree objectives, each built from sub-objectives with their own measurement.\nAccessibilitySub-objectives combined by mean weightingJob accessibilityAdvanced potential accessibility measureAccessibility to healthcare and educational servicesAdvanced potential accessibility measureAccessibility to commercial and religious servicesContour accessibility measureAccessibility to open spacesContour accessibility measure, walking isochroneAccessibility to transitDistance to closest facilityUrban CompactnessSub-objectives combined by mean weightingPopulation densityResidential floor area ratioDensity distributionGini coefficientPopulation clusteringGlobal Moran's indexLand-use diversityEntropy indexVertical mixNumber of uses per land unitJobs distributionGini coefficientJobs clustering and job-housing balanceMoran's index, global and local bivariateLand-use SuitabilitySuitability analysisLand unit areaArea ranges from planning regulationsDistance to infrastructureHighways, railways and high-voltage linesDistance to pollutionDistance to pollution sourcesOverallSuitability score based on planning regulations"
   },
   {
+    "objectID": "research/thesis.html#how-each-part-is-computed",
+    "href": "research/thesis.html#how-each-part-is-computed",
+    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
+    "section": "How Each Part Is Computed",
+    "text": "How Each Part Is Computed\n\n  Potential AccessibilityContour AccessibilityUrban CompactnessLand-use Suitability"
+  },
+  {
     "objectID": "research/thesis.html#optimised-plans-brownfield-case-study",
     "href": "research/thesis.html#optimised-plans-brownfield-case-study",
     "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
     "section": "Optimised Plans, Brownfield Case Study",
-    "text": "Optimised Plans, Brownfield Case Study\nThe optimisation with area constraints returned 15 Pareto-optimal plans. Select a plan to see its land-use map beside the existing one, its three objective values, and how far it departs from the area standards.\n\n  \n    \n      \n      shortlisted in the thesis other plans · circle size: compactness\n      PS1PS2PS3PS4PS5PS6PS7PS8PS9PS10PS11PS12PS13PS14PS15\n    \n    \n      \n      \n      \n    \n  \n  \n    Existing land use (model input)\n    Plan\n  \n  Point at a cell to read its land use. Cells whose use changes have a dark outline in the plan.\n  North is turned 30° to the right. Base map © OpenStreetMap contributors © CARTO.\n  Land-use legend\n  Area standards for the selected plan\n    \n\n\n\nLand use\nStandard, m²\nPlan, m²\nStatus\n\n\n\n\n\n\n  Grid of 25 m cells; 1,278 cells in 404 patches. No plan meets every area standard, so each is reported with its surplus and deficiency, the summed percentages by which land uses exceed their maximum or fall short of their minimum area. Totals follow the thesis, which assesses 15 land uses. Shortlisted plans carry the names the thesis gives them."
+    "text": "Optimised Plans, Brownfield Case Study\nThe optimisation with area constraints returned 15 Pareto-optimal plans. Select a plan to see its land-use map beside the existing one, its three objective values, and how far it departs from the area standards.\n\n\n  \n    \n      \n      shortlisted in the thesis other plans · circle size: compactness\n      PS1PS2PS3PS4PS5PS6PS7PS8PS9PS10PS11PS12PS13PS14PS15\n    \n    \n      \n      \n      \n    \n  \n  \n    Existing land use (model input)\n    Plan\n  \n  Point at a cell to read its land use. Cells whose use changes have a dark outline in the plan.\n  North is turned 30° to the right. The background is a schematic drawing, not a real base map.\n  Land-use legend\n  Area standards for the selected plan\n    \n\n\n\nLand use\nStandard, m²\nPlan, m²\nStatus\n\n\n\n\n\n\n  Grid of 25 m cells; 1,278 cells in 404 patches. No plan meets every area standard, so each is reported with its surplus and deficiency, the summed percentages by which land uses exceed their maximum or fall short of their minimum area. Totals follow the thesis, which assesses 15 land uses. Shortlisted plans carry the names the thesis gives them."
   },
   {
     "objectID": "research/thesis.html#outputs",
