@@ -2,40 +2,27 @@
 title: "Publications"
 ---
 
-# Publications and talks
+# Publications
 
-## Peer-reviewed
+
+## Peer-Reviewed Publications And Manuscripts
 
 ```{=html}
 <ul class="pubs">
-  <li>Othman, E., <strong>Abdelghany, S.</strong>, and Farghaly, T. (2025). Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt.
-    <span class="where"><em>Journal of Contemporary Urban Affairs</em>, 9(1), 227–255. <a href="https://doi.org/10.25034/ijcua.2025.v9n1-12">doi:10.25034/ijcua.2025.v9n1-12</a>. <a href="research/heritage.html">About this study</a></span></li>
-  <li>Faiad, A. A., <strong>Abdel-Ghany, S. M.</strong>, Ayachi, M., and Ahmed, S. (2023). City Scale Digital Twins for Mobility Emissions Evaluation.
-    <span class="where"><em>2023 International Wireless Communications and Mobile Computing Conference (IWCMC)</em>, 1166–1171. <a href="https://doi.org/10.1109/IWCMC58020.2023.10182944">doi:10.1109/IWCMC58020.2023.10182944</a></span></li>
-  <li><strong>Abdelghany, S. M.</strong>, Ayad, H. M., and Elcherif, I. A. (2022). Sustainable Multi-objective Optimisation in Land-use Planning based on Non-dominated Sorting Genetic Algorithm NSGA-II: A Case Study in Alexandria, Egypt.
-    <span class="where"><em>REAL CORP 2022</em>, Vienna. <a href="research/thesis.html">About this study</a></span></li>
+  <li>Othman, E., <strong>Abdelghany, S.</strong>, &amp; Farghaly, T. (2025). Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt. <em>Journal of Contemporary Urban Affairs</em>, 9(1), 227–255. <a href="https://doi.org/10.25034/ijcua.2025.v9n1-12">doi:10.25034/ijcua.2025.v9n1-12</a></li>
+  <li>Faiad, A. A., <strong>Abdel-Ghany, S. M.</strong>, Ayachi, M., &amp; Ahmed, S. (2023). City Scale Digital Twins for Mobility Emissions Evaluation. <em>2023 International Wireless Communications and Mobile Computing Conference (IWCMC)</em>, 1166–1171. <a href="https://doi.org/10.1109/IWCMC58020.2023.10182944">doi:10.1109/IWCMC58020.2023.10182944</a></li>
+  <li><strong>Abdelghany, S. M.</strong>, Ayad, H. M., &amp; Elcherif, I. A. (2022). Sustainable Multi-objective Optimisation in Land-use Planning based on Non-dominated Sorting Genetic Algorithm NSGA-II: A Case Study in Alexandria, Egypt. <em>REAL CORP 2022</em>, Vienna.</li>
+  <li>Unpublished manuscript: GIS-based Solutions for Bus Network Efficiency Optimization: A Simulation Approach, with A. A. Faiad and S. Ahmed.</li>
 </ul>
 ```
 
-## Manuscript
+## Conferences And Presentations
 
 ```{=html}
 <ul class="pubs">
-  <li>GIS-based Solutions for Bus Network Efficiency Optimization: A Simulation Approach, with A. A. Faiad and S. Ahmed.
-    <span class="where">Unpublished manuscript. <a href="research/bus.html">About this study</a></span></li>
-</ul>
-```
-
-## Talks
-
-```{=html}
-<ul class="pubs">
-  <li>Heritage access study, co-presented online at ICCAUA 2026, Istanbul. Best Presentation Award.
-    <span class="where">May 2026. <a href="https://www.youtube.com/watch?v=C0Prj9CbjI0">Recording</a></span></li>
-  <li>Multi-objective land-use optimisation for Alexandria.
-    <span class="where">IDS3GEO, 7th International Doctoral Seminar on Geodesy, Geoinformatics and Geospace, Zagreb, June 2024</span></li>
-  <li>Sustainable multi-objective optimisation in land-use planning.
-    <span class="where">REAL CORP, Vienna, November 2022</span></li>
+  <li>ICCAUA 2026, Istanbul (online), May 2026: co-presented the heritage access study. Best Presentation Award. <a href="https://www.youtube.com/watch?v=C0Prj9CbjI0">Recording</a></li>
+  <li>IDS3GEO, 7th International Doctoral Seminar on Geodesy, Geoinformatics and Geospace, Zagreb, Jun 2024: oral presentation of the MSc research.</li>
+  <li>REAL CORP 2022, Vienna, Nov 2022: paper presentation.</li>
 </ul>
 ```
 

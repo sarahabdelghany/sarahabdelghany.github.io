@@ -7,22 +7,23 @@ project:
 
 website:
   title: "Sarah Mika'il Abdelghany"
-  description: "Geospatial researcher in urban accessibility, land-use optimisation and spatial statistics."
+  description: "Urban planner and geospatial researcher in land-use and transport planning."
   navbar:
     title: "Sarah Mika'il Abdelghany"
     collapse-below: md
     right:
+      - text: About
+        href: index.qmd
       - text: Research
-        href: research/index.qmd
+        href: index.qmd#research-experience
       - text: Publications
         href: publications.qmd
       - text: Teaching
         href: teaching.qmd
-      - text: Collaborations
-        href: collaborations.qmd
+      - text: Projects
+        href: projects.qmd
   page-footer:
     left: "© 2026 Sarah Mika'il Abdelghany. All rights reserved."
-    right: "Built with Quarto"
 
 format:
   html:

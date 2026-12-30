@@ -1,32 +1,25 @@
 ---
-title: "Bus network optimisation for a university campus"
+title: "Urban Planning Researcher (Part-Time), Cortex Innovations"
 ---
 
-# Bus network optimisation for a university campus
+[← Research Experience](../index.qmd#research-experience){.back}
 
-::: lede
-A campus bus system redesigned with standard GIS solvers: where the stops should be, which route serves each, and how the result compares with the network that runs today.
+# Urban Planning Researcher (Part-Time), Cortex Innovations
+
+::: meta
+Cities-OS platform. Bus network optimisation for the KAUST campus, Saudi Arabia · Feb 2023 – present
 :::
 
-```{=html}
-<dl class="facts">
-  <div><dt>When</dt><dd>2023 to present</dd></div>
-  <div><dt>Where</dt><dd>KAUST campus, Saudi Arabia; Cortex Innovations, Cities-OS platform</dd></div>
-  <div><dt>With</dt><dd>Azza A. Faiad and Shehab Ahmed</dd></div>
-  <div><dt>Status</dt><dd>Unpublished manuscript</dd></div>
-</dl>
-```
+[Role, Methods And Tools:]{.lbl} formulation of the bus network design problem and design of the analysis workflow; network efficiency metrics (potential ridership, travel time, average shortest-path length); location-allocation for stop siting and vehicle routing with ArcGIS Pro Network Analyst; GTFS feeds; coordination of the team developing city-scale digital twin tools.
 
 ## Approach
 
-The design problem is to maximise weighted network efficiency through three aims: more potential riders, shorter travel time and a shorter average path through the network. I built GTFS feeds for the existing system from its published route maps, then linked graph-based network measures to two ArcGIS Pro solvers. Location-allocation places stops to cover the most passengers; vehicle routing then assigns stops to routes and minimises travel time.
+The design problem is to maximise weighted network efficiency through three aims: more potential riders, shorter travel time and a shorter average path through the network. GTFS feeds for the existing system were built from its published route maps, and graph-based network measures were linked to two ArcGIS Pro solvers. Location-allocation places stops to cover the most passengers; vehicle routing then assigns stops to routes and minimises travel time.
 
-## My part
+## Outputs
 
-Formulating the optimisation problem and the efficiency measures, building the GTFS feeds, and designing the workflow that links the network measures to the GIS solvers.
+- Unpublished manuscript: GIS-based Solutions for Bus Network Efficiency Optimization: A Simulation Approach, with A. A. Faiad and S. Ahmed.
 
-::: pending
-An interactive map of the existing and proposed stops and routes, with their efficiency scores, will be added here.
+::: note
+An interactive map of the existing and proposed stops and routes, with their efficiency scores, is in preparation.
 :::
-
-[Back to research](index.qmd){.back}

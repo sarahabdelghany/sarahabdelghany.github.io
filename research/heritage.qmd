@@ -1,40 +1,26 @@
 ---
-title: "Walking and public-transport access to urban heritage"
+title: "Walking And Public-Transport Access To Urban Heritage, Alexandria"
 ---
 
-# Walking and public-transport access to urban heritage
+[← Research Experience](../index.qmd#research-experience){.back}
 
-::: lede
-Alexandria has hundreds of heritage sites and a tram and bus network that passes many of them by. This study maps which sites a visitor can reach, and what it would take to reach the rest.
+# Walking And Public-Transport Access To Urban Heritage, Alexandria
+
+::: meta
+Alexandria University, UC-URBAN LAB, with E. Othman and T. Farghaly · 2025
 :::
 
-```{=html}
-<dl class="facts">
-  <div><dt>When</dt><dd>2025</dd></div>
-  <div><dt>With</dt><dd>Esraa Othman and Tarek Farghaly, Alexandria University, UC-URBAN LAB</dd></div>
-  <div><dt>Published in</dt><dd><a href="https://doi.org/10.25034/ijcua.2025.v9n1-12">Journal of Contemporary Urban Affairs, 9(1), 2025</a></dd></div>
-  <div><dt>Recognition</dt><dd>Best Presentation Award, ICCAUA 2026. <a href="https://www.youtube.com/watch?v=C0Prj9CbjI0">Watch the talk</a></dd></div>
-</dl>
-```
+[Role, Methods And Tools:]{.lbl} co-author, responsible for half of the geodatabase, the walkability index and the network analysis; walking catchments around stops and shortest walking-time routing with ArcGIS Pro Network Analyst; field audits.
 
 ## Approach
 
-We compiled a geodatabase of 294 heritage assets together with the bus and tram network, building on inventories and walking tours produced by Egyptian civil-society organisations. Each asset was scored against five national heritage-value criteria.
+A geodatabase of 294 heritage assets was compiled together with the bus and tram network, building on inventories and walking tours produced by Egyptian civil-society organisations. Each asset was scored against five national heritage-value criteria. Access was analysed for two modes: 400 m walking catchments around every bus and tram stop, and shortest walking-time routes between sites, with streets rated by a six-parameter walkability index built from field audits.
 
-Access was analysed for two modes. For public transport, we drew 400 m walking catchments, about five minutes on foot, around every bus and tram stop. For walking, we routed between sites by shortest walking time and rated streets with a six-parameter walkability index built from field audits.
+## Outputs
 
-## Findings
+- Othman, E., Abdelghany, S., & Farghaly, T. (2025). Adopting GIS to Enhance Alexandrian Urban Cultural Heritage: The Case of Alexandria, Egypt. *Journal of Contemporary Urban Affairs*, 9(1), 227–255. [doi:10.25034/ijcua.2025.v9n1-12](https://doi.org/10.25034/ijcua.2025.v9n1-12)
+- ICCAUA 2026, Istanbul (online), May 2026: co-presented. Best Presentation Award. [Recording](https://www.youtube.com/watch?v=C0Prj9CbjI0)
 
-Heritage clusters strongly in the historic downtown, but 83 high-value assets lie beyond a five-minute walk of any stop. Two bus-route extensions and one new tram stop would reduce the unserved sites to 8.5%. Existing heritage tours were re-sequenced and new ones designed so that visitors spend less time walking between sites.
-
-## My part
-
-Half of the geodatabase, the walkability index and the network analysis.
-
-## Explore
-
-::: pending
-The study has an ArcGIS dashboard and a StoryMap with the sites, routes and transport options. Public links to both will be added to this page.
+::: note
+The study has an ArcGIS dashboard and a StoryMap. Public links to both will be added here.
 :::
-
-[Back to research](index.qmd){.back}

@@ -1,0 +1,66 @@
+---
+title: "Projects"
+---
+
+# Projects And Engagement
+
+
+## Grants And Funded Projects
+
+```{=html}
+<div class="entry"><div class="head"><p class="title">MLUMSE, Erasmus+ Capacity Building In Higher Education</p><span class="date">2025 – 2026</span></div>
+  <p class="org">Modernization of Land and Urban Management Education in Southern Mediterranean. Coordinator: University of Zagreb, Faculty of Geodesy. Team member, Alexandria University. <a href="https://mlumse.eu/">Project website</a></p>
+  <ul>
+    <li>Task 2.2, Identifying land and urban development issues and stakeholder needs (led by Alexandria University): designed the online stakeholder survey on planning practice, smart cities and geospatial skills needs in Egypt, Morocco and Jordan, and produced the descriptive analysis.</li>
+    <li>Work Package 3, Curricula development: created and delivered a modernised postgraduate module on tools and methods in spatial analysis.</li>
+  </ul></div>
+<div class="entry"><div class="head"><p class="title">SEED4NA, Erasmus+ Capacity Building In Higher Education</p><span class="date">Dec 2022 – Jun 2023</span></div>
+  <p class="org">SDI and EO Education and Training for North Africa. Team member, Alexandria University. <a href="http://seed4na.eu/">Project website</a></p>
+  <ul>
+    <li>Introduced spatial data infrastructure and Earth observation content into the postgraduate curriculum: developed and delivered the raster and suitability analysis modules of the course Application of GIS and Remote Sensing.</li>
+  </ul></div>
+<div class="entry"><div class="head"><p class="title">UC-URBAN LAB, STDF Egypt (Grant 37172)</p><span class="date">Jun 2022 – present</span></div>
+  <p class="org">University Community Urban Lab for Interactive Learning and Innovative Societal Solutions. Researcher: open geospatial databases, workshops, and research under the grant (heritage access study). <a href="https://university-community-urban-lab-alexu.hub.arcgis.com/">Lab website</a></p></div>
+```
+
+## Civil And Community Engagement
+
+```{=html}
+<div class="entry"><div class="head"><p class="title">CUBID: Local Area Development Plans For Alexandria Governorate</p><span class="date">Aug 2025 – Jan 2026</span></div>
+  <p class="org">GIZ, Alexandria Governorate and Ain Shams University. Participatory planning team. <a href="https://www.giz.de/en/projects/capacity-building-trough-urban-infrastructure-development">Programme page</a></p>
+  <ul>
+    <li>Planned and facilitated stakeholder events and focus-group workshops.</li>
+    <li>Designed, administered and analysed on-site and online surveys; conducted field surveys and stakeholder needs mapping.</li>
+  </ul></div>
+<div class="entry"><div class="head"><p class="title">District Action Plans, Alexandria Strategic Master Plan 2032</p><span class="date">Sep 2023 – Sep 2026</span></div>
+  <p class="org">Alexandria Governorate</p>
+  <ul>
+    <li>Participated in senior-level consultations with agriculture and industry authorities on land ownership and land value.</li>
+    <li>Trained the planning department's GIS unit (five staff) in field data collection with ArcGIS Field Maps and supporting geodatabases.</li>
+  </ul></div>
+<div class="entry"><div class="head"><p class="title">Geospatial Database Of Alexandria's Detailed Plans, Alexandria Governorate</p><span class="date">Oct 2022 – Mar 2024</span></div>
+  <ul><li>Documented and georeferenced the detailed planning schemes of Alexandria in a unified geospatial database.</li></ul></div>
+<div class="entry"><div class="head"><p class="title">Redevelopment Of Informal Markets, With Alexandria Governorate Planning Offices</p><span class="date">Jul – Oct 2024</span></div>
+  <ul><li>Mentored a five-student team through a redevelopment proposal for an assigned market area, with stakeholder presentations.</li></ul></div>
+```
+
+## Professional Training
+
+```{=html}
+<div class="entry"><div class="head"><p class="title">GIS Track, Tech Ambassadors Training-Of-Trainers Programme</p><span class="date">Jun – Sep 2022</span></div>
+  <p class="org">Information Technology Institute (ITI), Alexandria. 108 hours.</p>
+  <ul><li>Cartography; ArcGIS geodatabases; geospatial system analysis and design; geospatial servers and cloud; ArcGIS Online, Web AppBuilder, Dashboards and StoryMaps; remote sensing with Erdas Imagine.</li></ul></div>
+<div class="entry"><div class="head"><p class="title">Urban Insights: A Space Syntax Exploration Workshop</p><span class="date">12 – 23 Mar 2024</span></div>
+  <p class="org">Urban Acupuncture project (University of Kassel, Alexandria University, Beirut Arab University), funded by DAAD and the German Federal Foreign Office. Online.</p>
+  <ul><li>Group project: assessed the traffic effects of pedestrianising Street 9 in Al-Maadi, Cairo, and compared three street-network alternatives using space syntax in QGIS.</li></ul></div>
+<div class="entry"><div class="head"><p class="title">Agent-Based Modelling Course, Geoversity</p><span class="date">In progress</span></div></div>
+```
+
+## Scholarships, Awards And Memberships
+
+- KAUST Fellowship (2026). Best Presentation Award, ICCAUA 2026. Erasmus+ mobility grant (2024). First in class of 107 and third-ranked graduation project in the Faculty of Engineering, BSc 2019.
+- IEEE Alexandria University Student Branch committees (2016–2018). Egyptian Engineers Syndicate.
+
+## Languages
+
+Arabic (native) · English (C1; IELTS 8.0, January 2026) · French (basic; second language at school)

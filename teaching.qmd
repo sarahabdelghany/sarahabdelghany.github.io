@@ -4,32 +4,30 @@ title: "Teaching"
 
 # Teaching
 
-::: lede
-I have taught at Alexandria University since 2019, first as a demonstrator and from 2024 as an assistant lecturer in the Department of Architectural Engineering. I am on study leave while at KAUST.
-:::
 
-## GIS and spatial analysis
+## Teaching And Supervision
 
-- ARC 486 Geographic Information Systems, undergraduate.
-- Tools and methods in spatial analysis, a postgraduate module within URD 711 Specialized Studies in Urban Design. I developed and delivered the module as part of the Erasmus+ project [MLUMSE](https://mlumse.eu/).
-- Raster analysis and suitability analysis, postgraduate modules within URD 718 Application of GIS and Remote Sensing. I developed and delivered them as part of the Erasmus+ project [SEED4NA](http://seed4na.eu/).
-- Student fieldwork building district-level GIS databases of Alexandria with ArcGIS Field Maps, ArcGIS Online and StoryMaps.
+```{=html}
+<div class="entry"><div class="head"><p class="title">Assistant Lecturer (Since May 2024); Demonstrator (2019 – 2024)</p><span class="date">Sep 2019 – present</span></div>
+  <p class="org">Alexandria University, Faculty of Engineering, Department of Architectural Engineering. On study leave since Aug 2026.</p>
+  <ul>
+    <li><span class="lbl">GIS And Spatial Analysis:</span> ARC 486 Geographic Information Systems (undergraduate). Developed and delivered the postgraduate modules on tools and methods in spatial analysis (URD 711) and on raster and suitability analysis (URD 718).</li>
+    <li>Supervised student fieldwork building district-level GIS databases of Alexandria with ArcGIS Field Maps, ArcGIS Online and StoryMaps.</li>
+    <li><span class="lbl">Urban Planning And Design:</span> ARC 353 Urban Design; ARC 236 History of City and Site Planning; ARC 337 History of Urban Planning and Housing; architectural design studios with regular lecturing.</li>
+    <li><span class="lbl">Supervision:</span> approximately ten execution-design graduation projects per year over six years; five urban planning graduation projects in one academic year.</li>
+  </ul></div>
+```
 
-## Urban planning and design
+## Public Lectures And Workshops
 
-- ARC 353 Urban Design.
-- ARC 236 History of City and Site Planning.
-- ARC 337 History of Urban Planning and Housing.
-- Architectural design studios for second and third year, and ARC 224 Execution Design for graduation projects.
-
-## Supervision
-
-About ten execution-design graduation projects a year over six years, and five urban planning graduation projects in one academic year.
-
-## Workshops organised
-
-- Integrating Mobile LiDAR and 360° Imaging, with Assoc. Prof. Loris Redovniković, University of Zagreb, Faculty of Geodesy. April 2026.
-- Participatory Knowledge and Inclusion in Envisioning the Built Space. April 2025.
-- Reimagining Alexandria's Waterfront: Urban Design Tools and Methods. August 2024.
-- Navigation Systems in Cities: A Workshop for Young City Changers. September 2023.
-- Noise Mapping and Crowdsourcing for Cities: The Case of Alexandria and Zagreb. March 2023.
+```{=html}
+<div class="entry"><div class="head"><p class="title">Integrating Mobile LiDAR And 360° Imaging (Organiser)</p><span class="date">14 – 15 Apr 2026</span></div>
+  <p class="org">With Assoc. Prof. Loris Redovniković, University of Zagreb, Faculty of Geodesy.</p></div>
+<div class="entry"><div class="head"><p class="title">IASTE 2025 International Conference, Alexandria (Organiser And Host)</p><span class="date">May 2025</span></div></div>
+<div class="entry"><div class="head"><p class="title">Participatory Knowledge And Inclusion In Envisioning The Built Space (Organiser And Lecturer)</p><span class="date">Apr 2025</span></div></div>
+<div class="entry"><div class="head"><p class="title">Reimagining Alexandria's Waterfront: Urban Design Tools And Methods (Organiser And Lecturer)</p><span class="date">Aug 2024</span></div></div>
+<div class="entry"><div class="head"><p class="title">Navigation Systems In Cities: A Workshop For Young City Changers (Organiser And Lecturer)</p><span class="date">Sep 2023</span></div></div>
+<div class="entry"><div class="head"><p class="title">Alexandria–Paris Academic Exchange (Mentor)</p><span class="date">Mar – Sep 2023</span></div>
+  <p class="org">Guided a joint Egyptian and French student team (two ENSA Paris schools) through a heritage adaptive-reuse project.</p></div>
+<div class="entry"><div class="head"><p class="title">Noise Mapping And Crowdsourcing For Cities: Alexandria And Zagreb (Organiser And Lecturer)</p><span class="date">Mar 2023</span></div></div>
+```

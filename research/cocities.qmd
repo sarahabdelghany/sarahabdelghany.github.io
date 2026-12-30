@@ -1,36 +1,25 @@
 ---
-title: "From thesis to practice: a land-use efficiency tool for national planning"
+title: "CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities"
 ---
 
-# From thesis to practice: a land-use efficiency tool for national planning
+[← Research Experience](../index.qmd#research-experience){.back}
 
-::: lede
-CO-CITIES took part of my thesis out of the university and into a national planning agency, as a tool its planners can run themselves.
+# CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities
+
+::: meta
+UNDP and the General Organization for Physical Planning (GOPP). Implementing partner team · Aug 2025 – Jul 2026
 :::
 
-```{=html}
-<dl class="facts">
-  <div><dt>When</dt><dd>August 2025 to July 2026</dd></div>
-  <div><dt>Programme</dt><dd>CO-CITIES: Improving Interurban Synergies between Existing and New Egyptian Cities</dd></div>
-  <div><dt>Partners</dt><dd>UNDP and the General Organization for Physical Planning (GOPP)</dd></div>
-  <div><dt>My role</dt><dd>Implementing partner team: tool development and city reports</dd></div>
-</dl>
-```
+[Role, Methods And Tools:]{.lbl} developer of a land-use efficiency toolbox built on the thesis method and author of the technical reports; land-use efficiency evaluation and vacant-land analysis for three demonstration cities; ArcGIS Pro geoprocessing and custom script tools.
 
-## What I built
+## The Toolbox
 
-An ArcGIS Pro toolbox that evaluates how efficiently a city uses its land and analyses its vacant land. It combines standard geoprocessing tools with custom script tools, so that an analysis that once took a specialist can be repeated by the agency's own staff.
+An ArcGIS Pro toolbox that evaluates how efficiently a city uses its land and analyses its vacant land. It combines standard geoprocessing tools with custom script tools, so that the agency's own planners can repeat the analysis.
 
-## Where it was used
+## Application
 
-The toolbox was applied to three demonstration cities in Egypt. For each, I wrote the report delivered to GOPP.
+The toolbox was applied to three demonstration cities in Egypt, with a technical report for each delivered to GOPP.
 
-## How it follows from the thesis
+## Relation To The Thesis
 
-The thesis showed that planning standards can be turned into measures and computed on real city data. This project carries that step into practice: the measures run inside the software a planning agency already uses.
-
-::: pending
-More detail will follow here: the three cities, the indicators the toolbox computes, and example outputs.
-:::
-
-[Back to research](index.qmd){.back}
+The [MSc thesis](thesis.qmd) showed that planning standards can be turned into measures and computed on real city data. This project carries that step into practice: the measures run inside the software a planning agency already uses.
