@@ -1,43 +1,49 @@
 # Builds index.qmd: hero, the research profile drawn as paths that join, and the research list.
 import json
-X=[110,300,490,680,870]; Y=200; R=26
+# Version 2: a playful little street network that grows district by district
+PL=[(120,385),(300,265),(500,375),(690,245),(880,345)]        # the five roundabouts
 VERB=["Plan","Measure","Optimise","Infer","Simulate"]
-FIELD=[["Urban planning","practice"],["Urban analytics","and GIS"],["Parametrisation and","decision support"],["Data-driven","statistical modelling"],["Simulation",""]]
+FIELD=["Urban planning practice","Urban analytics and GIS","Parametrisation and decision support","Data-driven statistical modelling","Simulation"]
 TEXT=["The basis: urban planning theories and concepts, practised as an urban planner in consultancy offices and in planning work for Alexandria Governorate.",
       "The base that extends to everything after it: spatial analysis, geodatabases and field surveying, used in research, training and practice.",
       "Planning rules turned into parameters: evidence-based models that support decisions. The MSc thesis, and the entry into transport planning.",
       "Data-driven approaches and statistical modelling, applied to urban planning challenges.",
       "Builds on all four: current doctoral research on simulating how people travel."]
-SAT=[["Consultancy offices","Alexandria Governorate plans"],
-     ["Workshops","Vocational GIS training","CUBID","Field surveying","UC-URBAN LAB"],
-     ["MSc thesis","Transport planning"],
-     ["Bayesian spatial modelling"],
-     ["Doctoral research"]]
-ICON=[  # clean line icons, drawn around (0,0)
- '<rect x="-11" y="-11" width="22" height="22"/><path d="M-3,-11 V11 M-3,1 H11 M-11,-3 H-3"/>',
- '<circle r="8"/><circle r="1.6" class="dot"/><path d="M0,-13 V-8 M0,8 V13 M-13,0 H-8 M8,0 H13"/>',
- '<path d="M-12,-7 H12 M-12,0 H12 M-12,7 H12"/><circle cx="-5" cy="-7" r="2.6" class="knob"/><circle cx="5" cy="0" r="2.6" class="knob"/><circle cx="-1" cy="7" r="2.6" class="knob"/>',
- '<path d="M-13,9 H13"/><path d="M-13,7 C-6,7 -5,-10 0,-10 C5,-10 6,7 13,7"/>',
- '<circle cx="-9" cy="6" r="2.6" class="knob"/><circle cx="0" cy="-6" r="2.6" class="knob"/><circle cx="9" cy="4" r="2.6" class="knob"/><path d="M-7,4 L-2,-4 M2,-4 L7,2"/>']
-svg=[]
-# links: each stage is joined to every earlier one; neighbours by the base line, the rest by arcs
-for j in range(5):
-    for i in range(j):
-        if j-i==1: d=f"M{X[i]+R},{Y} H{X[j]-R}"
-        else:
-            rx=(X[j]-X[i])/2; ry=rx*0.45
-            d=f"M{X[i]},{Y-R} A{rx:.0f},{ry:.0f} 0 0 1 {X[j]},{Y-R}"
-        svg.append(f'<path class="lk f{i} t{j}" pathLength="1" style="--k:{j}" d="{d}"/>')
-for k in range(5):
-    n=len(SAT[k]); y0=Y+92
-    svg.append(f'<g class="br b{k}" style="--k:{k}"><path class="stem" d="M{X[k]},{Y+R} V{Y+40} M{X[k]},{y0-14} V{y0+(n-1)*22}"/>'+''.join(f'<circle class="sat" cx="{X[k]}" cy="{y0+m*22}" r="4"/><text class="satl" x="{X[k]+11}" y="{y0+m*22+4}">{t}</text>' for m,t in enumerate(SAT[k]))+'</g>')
-    svg.append(f'<g class="hub h{k}" style="--k:{k}"><circle cx="{X[k]}" cy="{Y}" r="{R}"/><g class="ico" transform="translate({X[k]},{Y})">{ICON[k]}</g>'
-               f'<text class="verb" x="{X[k]}" y="{Y+50}" text-anchor="middle">{VERB[k]}</text>'
-               f'<text class="field" x="{X[k]}" y="{Y+66}" text-anchor="middle">{FIELD[k][0]}</text><text class="field" x="{X[k]}" y="{Y+80}" text-anchor="middle">{FIELD[k][1]}</text></g>')
-    svg.append(f'<rect class="hit" data-k="{k}" x="{X[k]-90}" y="{Y-40}" width="180" height="{130+len(SAT[k])*22+20}" tabindex="0" role="button" aria-label="{VERB[k]}: {" ".join(FIELD[k]).strip()}"/>')
-svg.append(f'<g class="key"><path class="kg" d="M30,392 h22"/><text x="58" y="396">feeds into</text><path class="kd" d="M132,392 h22"/><text x="160" y="396">builds on</text></g>')
-FIG='<svg class="net-fig" id="pf" data-on="4" viewBox="0 0 1000 410" role="group" aria-label="A network of five stages; each new stage is linked to all the earlier ones">'+''.join(svg)+'</svg>'
-NOTES=''.join(f'<div class="note n{k}" id="pf-n{k}" style="left:{X[k]/10:.1f}%"><p><b>{VERB[k]}</b> {TEXT[k]}</p></div>' for k in range(5))
+SAT=[["Consultancy offices","Alexandria Governorate plans"],["Workshops","Vocational GIS training","CUBID","Field surveying","UC-URBAN LAB"],["MSc thesis","Transport planning"],["Bayesian spatial modelling"],["Doctoral research"]]
+ROADS=[  # (from, to, path)
+ (-1,0,"M30,427 C70,415 95,400 120,385"),(0,1,"M120,385 C160,355 215,280 300,265"),(1,2,"M300,265 C385,250 420,355 500,375"),
+ (2,3,"M500,375 C580,395 610,260 690,245"),(3,4,"M690,245 C770,230 810,325 880,345 C920,355 955,351 985,345"),
+ (0,2,"M120,385 C200,485 420,485 500,375"),(1,3,"M300,265 C380,145 610,135 690,245"),(2,4,"M500,375 C590,485 800,475 880,345")]
+LANES=[(0,"M120,385 C98,376 82,372 58,374"),(1,"M300,265 C262,252 232,222 196,168"),(2,"M500,375 C520,352 540,338 562,326"),(3,"M690,245 L752,212"),(4,"M880,345 L930,392")]
+HOUSES=[[(84,362),(50,366)],[(262,226),(236,246),(226,196),(200,214),(186,160)],[(552,314),(578,318)],[(768,204)],[(946,402)]]
+TREES=[(60,300),(205,330),(410,250),(620,330),(610,490),(782,300),(945,250),(385,492),(822,478),(44,488),(705,402),(258,448),(432,150),(560,160),(845,180)]
+LM=[  # landmark caricatures, drawn upward from their base point
+ '<rect x="-30" y="-40" width="60" height="40" class="w"/><path d="M-35,-40 L0,-60 L35,-40 Z" class="g2"/><rect x="-6" y="-17" width="12" height="17" class="g3"/><rect x="-24" y="-31" width="10" height="10" class="g1"/><rect x="14" y="-31" width="10" height="10" class="g1"/><path d="M32,0 L32,-54 L68,0 Z" class="y"/><path d="M38,-7 L38,-30 L53,-7 Z" class="w"/>',
+ '<rect x="-16" y="-7" width="32" height="7" class="g2"/><rect x="-9" y="-72" width="18" height="65" class="w"/><path d="M-9,-17 h7 M-9,-27 h4 M-9,-37 h7 M-9,-47 h4 M-9,-57 h7 M-9,-67 h4" class="n"/><path d="M0,-70 c-15,-17 -13,-38 0,-38 c13,0 15,21 0,38 z" class="y"/><circle cx="0" cy="-94" r="4.5" class="w"/>',
+ '<rect x="-34" y="-44" width="68" height="44" rx="4" class="w"/><rect x="-39" y="-53" width="78" height="9" rx="2" class="g2"/><path d="M-24,-34 H24 M-24,-23 H24 M-24,-12 H24" class="n"/><circle cx="-10" cy="-34" r="4.5" class="y"/><circle cx="12" cy="-23" r="4.5" class="y"/><circle cx="-2" cy="-12" r="4.5" class="y"/><path d="M22,-53 V-70" class="n"/><circle cx="22" cy="-73" r="3.5" class="g3"/>',
+ '<path d="M-48,0 C-23,0 -19,-64 0,-64 C19,-64 23,0 48,0 Z" class="g1"/><circle cx="-14" cy="-17" r="2.8" class="g3"/><circle cx="-5" cy="-34" r="2.8" class="g3"/><circle cx="7" cy="-22" r="2.8" class="g3"/><circle cx="15" cy="-9" r="2.8" class="g3"/><circle cx="1" cy="-48" r="2.8" class="g3"/><path d="M0,-64 V-88" class="n"/><path d="M0,-88 L18,-81 L0,-74 Z" class="y"/>',
+ '<path d="M-27,0 V-34 M27,0 V-34" class="n"/><path d="M-40,-34 Q0,-66 40,-34 Z" class="g2"/><rect x="-33" y="-5" width="66" height="5" class="w"/><circle cx="0" cy="-42" r="7.5" class="w"/><path d="M0,-42 V-47 M0,-42 H4" class="n"/><circle cx="-13" cy="-21" r="4" class="y"/><path d="M-13,-17 V-6" class="n"/><circle cx="4" cy="-23" r="4" class="y"/><path d="M4,-19 V-6" class="n"/><circle cx="17" cy="-20" r="4" class="y"/><path d="M17,-16 V-6" class="n"/>']
+svg=['<g class="trees">'+''.join(f'<g class="tree" style="--k:{i%5}"><path d="M{x},{y} v-9" class="n"/><circle cx="{x}" cy="{y-15}" r="{8+(i%3)}" /></g>' for i,(x,y) in enumerate(TREES))+'</g>']
+for layer in ("c","s","d"):
+    svg.append(f'<g class="rd rd-{layer}">'+''.join(f'<path class="{"f%d "%a if a>=0 else ""}t{b}" pathLength="1" style="--k:{b}" d="{d}"/>' for a,b,d in ROADS)+'</g>')
+svg.append('<g class="lanes">'+''.join(f'<path style="--k:{k}" d="{d}"/>' for k,d in LANES)+'</g>')
+for k,(x,y) in enumerate(PL):
+    hs=''.join(f'<path class="house" d="M{hx-7},{hy} v-9 l7,-7 l7,7 v9 z"/>' for hx,hy in HOUSES[k])
+    svg.append(f'<g class="dist d{k}" style="--k:{k}"><g class="houses">{hs}</g><circle class="rb" cx="{x}" cy="{y}" r="23"/><circle class="isl" cx="{x}" cy="{y}" r="9"/>'
+               f'<g class="lm" transform="translate({x},{y-31})"><g class="lmi">{LM[k]}</g></g>'
+               f'<text class="verb" x="{x}" y="{y+47}" text-anchor="middle">{VERB[k]}</text><text class="field" x="{x}" y="{y+62}" text-anchor="middle">{FIELD[k]}</text></g>')
+bus='<g class="veh"><rect x="-11" y="-6.5" width="22" height="13" rx="3.5" class="y"/><path d="M-6,-6.5 V6.5 M1,-6.5 V6.5" class="n"/></g>'
+main="M30,427 C70,415 95,400 120,385 C160,355 215,280 300,265 C385,250 420,355 500,375 C580,395 610,260 690,245 C770,230 810,325 880,345 C920,355 955,351 985,345"
+svg.append(f'<g class="traffic">{bus.replace("<g class=\"veh\">","<g class=\"veh\"><animateMotion path=\""+main+"\" dur=\"24s\" rotate=\"auto\" repeatCount=\"indefinite\"/>")}'
+           f'<g class="veh small"><animateMotion path="M690,245 C610,135 380,145 300,265" dur="15s" rotate="auto" repeatCount="indefinite"/><rect x="-8" y="-5" width="16" height="10" rx="3" class="g2"/></g>'
+           f'<g class="veh small"><animateMotion path="M120,385 C200,485 420,485 500,375 C590,485 800,475 880,345" dur="19s" rotate="auto" repeatCount="indefinite"/><rect x="-8" y="-5" width="16" height="10" rx="3" class="w"/></g>'
+           +''.join(f'<circle class="walker" r="3"><animateMotion path="M880,345 m-16,0 a16,16 0 1,1 32,0 a16,16 0 1,1 -32,0" dur="{d}s" begin="-{b}s" repeatCount="indefinite"/></circle>' for d,b in ((6,0),(6,2),(6,4)))+'</g>')
+for k,(x,y) in enumerate(PL):
+    svg.append(f'<circle class="hit" data-k="{k}" cx="{x}" cy="{y-20}" r="78" tabindex="0" role="button" aria-label="{VERB[k]}: {FIELD[k]}"/>')
+FIG='<svg class="town" id="pf" data-on="4" viewBox="0 0 1000 530" role="group" aria-label="A small street network that grows district by district: plan, measure, optimise, infer and simulate">'+''.join(svg)+'</svg>'
+TIP=[(120,268),(322,176),(500,258),(690,120),(880,418)]
+CLS=['',' side','','',' below']
+NOTES=''.join(f'<div class="bub n{k}{CLS[k]}" style="left:{TIP[k][0]/10:.1f}%;top:{TIP[k][1]/5.3:.1f}%"><p class="bt">{VERB[k]} · {FIELD[k]}</p><p class="bx">{TEXT[k]}</p><p class="bc">'+''.join(f'<span>{c}</span>' for c in SAT[k])+'</p></div>' for k in range(5))
 
 def item(href, title, date, desc):
     return f'<article class="item"><div class="head"><p class="title"><a href="{href}">{title}</a></p><span class="date">{date}</span></div><p class="desc">{desc}</p></article>'
@@ -73,7 +79,7 @@ pagetitle: "Sarah Mika'il Abdelghany"
 
 <section class="journey" aria-labelledby="research-profile">
   <h2 id="research-profile">Research Profile</h2>
-  <div class="pf-wrap"><div class="pf-in">{FIG}{NOTES}</div></div>
+  <div class="pf-wrap"><div class="pf-in"><div class="pf-stage">{FIG}{NOTES}</div></div></div>
 </section>
 
 <section aria-labelledby="research">

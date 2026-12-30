@@ -96,6 +96,57 @@ main > h2:first-child, .main-col > h2:first-child { margin-top: 0; }
 .pf-in[data-on="0"] .n0 { transform: translate(-22%, -100%); } .pf-in[data-on="4"] .n4 { transform: translate(-78%, -100%); }
 @media (prefers-reduced-motion: reduce) { .net-fig *, .pf-in .note { animation: none !important; transition: none !important; } }
 
+// Home: the research profile, version 2: a little street network that grows
+.town { display: block; width: 100%; height: auto; }
+.town * { stroke-linecap: round; stroke-linejoin: round; }
+.town .rd path { fill: none; stroke-dasharray: 1; stroke-dashoffset: 1; animation: pf-draw 0.9s ease forwards; animation-delay: calc(var(--k) * 1.7s); }
+.town .rd-c path { stroke: #1c2430; stroke-width: 17; }
+.town .rd-s path { stroke: #eef0f2; stroke-width: 13; transition: stroke 0.35s ease; }
+.town .rd-d path { stroke: #fff; stroke-width: 1.6; stroke-dasharray: 0.012 0.016; stroke-dashoffset: 0; opacity: 0; animation: pf-in 0.4s ease forwards; animation-delay: calc(var(--k) * 1.7s + 0.8s); }
+.town .lanes path { fill: none; stroke: #c2c9d1; stroke-width: 5; opacity: 0; animation: pf-in 0.4s ease forwards; animation-delay: calc(var(--k) * 1.7s + 0.9s); }
+.town .dist, .town .tree { opacity: 0; animation: pf-in 0.4s ease forwards; animation-delay: calc(var(--k) * 1.7s + 0.5s); }
+.town .lmi { transform-box: fill-box; transform-origin: 50% 100%; animation: town-pop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both; animation-delay: calc(var(--k) * 1.7s + 0.55s); }
+.town .dist .lmi { animation-delay: inherit; }
+@keyframes town-pop { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes town-wig { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-5deg); } 60% { transform: rotate(4deg); } 85% { transform: rotate(-2deg); } }
+.town.drawn .rd path { animation: none; stroke-dashoffset: 0; } .town.drawn .rd-d path, .town.drawn .lanes path, .town.drawn .dist, .town.drawn .tree { animation: none; opacity: 1; }
+.town.drawn .rd-d path { stroke-dasharray: 0.012 0.016; }
+.town .lm *, .town .house, .town .rb, .town .isl, .town .tree circle, .town .veh rect { stroke: #1c2430; stroke-width: 1.8; }
+.town .w { fill: #fff; } .town .g1 { fill: #e3efe8; } .town .g2 { fill: #a9cdb9; } .town .g3 { fill: #1f6b4f; } .town .y { fill: #f4c95d; } .town .n { fill: none; }
+.town .house { fill: #fff; stroke-width: 1.5; }
+.town .rb { fill: #eef0f2; stroke-width: 2; } .town .isl { fill: #a9cdb9; transition: fill 0.3s ease; }
+.town .tree circle { fill: #d6e9de; stroke-width: 1.4; } .town .tree .n { stroke: #1c2430; stroke-width: 1.4; }
+.town .verb { font-family: var(--serif); font-size: 20px; font-weight: 600; fill: #1c2430; paint-order: stroke; stroke: #fff; stroke-width: 5px; transition: fill 0.3s ease; }
+.town .field { font-family: var(--sans); font-size: 11.5px; fill: #566170; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.town .veh .n { stroke: #1c2430; stroke-width: 1.2; } .town .walker { fill: #1f6b4f; stroke: #fff; stroke-width: 1; }
+.town .traffic { opacity: 0; animation: pf-in 0.6s ease forwards; animation-delay: 8.6s; } .town.drawn .traffic { animation: none; opacity: 1; }
+.town .hit { fill: transparent; cursor: pointer; outline: none; }
+.town .hit:focus-visible { stroke: #1f6b4f; stroke-width: 2; stroke-dasharray: 5 4; }
+// selected district: its landmark wiggles, the roads it feeds turn green, the roads it builds on turn dark
+.town.drawn[data-on="0"] .d0 .lmi, .town.drawn[data-on="1"] .d1 .lmi, .town.drawn[data-on="2"] .d2 .lmi, .town.drawn[data-on="3"] .d3 .lmi, .town.drawn[data-on="4"] .d4 .lmi { animation: town-wig 0.7s ease; }
+.town[data-on="0"] .d0 .isl, .town[data-on="1"] .d1 .isl, .town[data-on="2"] .d2 .isl, .town[data-on="3"] .d3 .isl, .town[data-on="4"] .d4 .isl { fill: #f4c95d; }
+.town[data-on="0"] .d0 .verb, .town[data-on="1"] .d1 .verb, .town[data-on="2"] .d2 .verb, .town[data-on="3"] .d3 .verb, .town[data-on="4"] .d4 .verb { fill: #1f6b4f; }
+.town[data-on="0"] .rd-s .f0, .town[data-on="1"] .rd-s .f1, .town[data-on="2"] .rd-s .f2, .town[data-on="3"] .rd-s .f3 { stroke: #8fc4a8; }
+.town[data-on="1"] .rd-s .t1, .town[data-on="2"] .rd-s .t2, .town[data-on="3"] .rd-s .t3, .town[data-on="4"] .rd-s .t4 { stroke: #c2c9d1; }
+// speech bubbles
+.pf-stage .bub { position: absolute; width: 16.5rem; transform: translate(-50%, -100%) scale(0.92); transform-origin: 50% 100%; background: #fff; border: 2px solid #1c2430; border-radius: 14px; box-shadow: 4px 4px 0 rgba(28, 36, 48, 0.12); padding: 0.5rem 0.75rem 0.55rem; opacity: 0; visibility: hidden; transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), visibility 0.25s; pointer-events: none; z-index: 3; }
+.pf-stage .bub::after { content: ""; position: absolute; left: 50%; bottom: -9px; width: 14px; height: 14px; margin-left: -7px; background: #fff; border-right: 2px solid #1c2430; border-bottom: 2px solid #1c2430; transform: rotate(45deg); }
+.pf-stage .bub p { margin: 0; }
+.pf-stage .bub .bt { font-size: 0.8rem; font-weight: 700; color: var(--accent); }
+.pf-stage .bub .bx { font-family: var(--serif); font-size: 0.97rem; line-height: 1.36; margin: 0.1rem 0 0.35rem; }
+.pf-stage .bub .bc span { display: inline-block; font-size: 0.74rem; border: 1px solid #1c2430; border-radius: 999px; padding: 0 0.45rem; margin: 0 0.25rem 0.2rem 0; line-height: 1.55; background: #fdf3d3; }
+.pf-stage .bub.n0 { transform: translate(-25%, -100%) scale(0.92); transform-origin: 25% 100%; } .pf-stage .bub.n0::after { left: 25%; }
+.pf-stage .bub.n4 { transform: translate(-78%, 0) scale(0.92); transform-origin: 78% 0; } .pf-stage .bub.n4::after { left: 78%; bottom: auto; top: -9px; border: 0; border-left: 2px solid #1c2430; border-top: 2px solid #1c2430; }
+.pf-stage[data-on="0"] .bub.n0, .pf-stage[data-on="1"] .bub.n1, .pf-stage[data-on="2"] .bub.n2, .pf-stage[data-on="3"] .bub.n3, .pf-stage[data-on="4"] .bub.n4 { opacity: 1; visibility: visible; }
+.pf-stage[data-on="2"] .bub.n2, .pf-stage[data-on="3"] .bub.n3 { transform: translate(-50%, -100%) scale(1); }
+.pf-stage .bub.n1 { transform: translate(14px, -50%) scale(0.92); transform-origin: 0 50%; } .pf-stage .bub.n1::after { left: -9px; bottom: auto; top: 50%; margin: -7px 0 0; border: 0; border-left: 2px solid #1c2430; border-bottom: 2px solid #1c2430; }
+.pf-stage[data-on="1"] .bub.n1 { transform: translate(14px, -50%) scale(1); }
+.pf-stage[data-on="0"] .bub.n0 { transform: translate(-25%, -100%) scale(1); } .pf-stage[data-on="4"] .bub.n4 { transform: translate(-78%, 0) scale(1); }
+@media (prefers-reduced-motion: reduce) { .town *, .pf-stage .bub { animation: none !important; transition: none !important; } }
+
+.pf-stage { position: relative; }
+.pf-in:has(.town) { padding: 1.6rem 0 2rem; }
+
 // Home: research list
 .work-list .item { padding: 0.55rem 0; border-bottom: 1px solid var(--rule); }
 .work-list .item:last-child { border-bottom: 0; }
