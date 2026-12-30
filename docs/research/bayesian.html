@@ -37,7 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-012ffd1880cdad065adf8ae41c612b89.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-69902a8650fcada9c70a849c2f8d04fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -157,7 +157,12 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Code:</strong> <a href="https://github.com/sarahabdelghany/bayesian-spatial-models/tree/main/chicago-street-assaults">chicago-street-assaults</a></li>
 <li><strong>Interactive dashboard:</strong> coefficients, spatial effects and expected assaults with their uncertainty. It is large and takes a few seconds to load. <a href="../dashboards/chicago-street-assaults.html">Open in a full window</a></li>
 </ul>
-<iframe class="embed" src="../dashboards/chicago-street-assaults.html" title="Interactive dashboard: land use and street assaults in Chicago" loading="lazy"></iframe>
+<div class="dash" id="dash"><iframe src="../dashboards/chicago-street-assaults.html" title="Interactive dashboard: land use and street assaults in Chicago" loading="lazy"></iframe></div>
+<script>
+(function () { var d = document.getElementById("dash"), f = d.querySelector("iframe");
+  function fit() { f.style.transform = "scale(" + d.clientWidth / 1440 + ")"; }
+  fit(); window.addEventListener("resize", fit); })();
+</script>
 </section>
 <section id="job-accessibility-and-commuting-chicago" class="level2">
 <h2 data-anchor-id="job-accessibility-and-commuting-chicago">Job Accessibility And Commuting, Chicago</h2>

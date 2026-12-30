@@ -28,7 +28,12 @@ KAUST · Aug – Dec 2026 · Three self-designed studies within the doctoral cou
 - **Interactive dashboard:** coefficients, spatial effects and expected assaults with their uncertainty. It is large and takes a few seconds to load. [Open in a full window](../dashboards/chicago-street-assaults.html)
 
 ```{=html}
-<iframe class="embed" src="../dashboards/chicago-street-assaults.html" title="Interactive dashboard: land use and street assaults in Chicago" loading="lazy"></iframe>
+<div class="dash" id="dash"><iframe src="../dashboards/chicago-street-assaults.html" title="Interactive dashboard: land use and street assaults in Chicago" loading="lazy"></iframe></div>
+<script>
+(function () { var d = document.getElementById("dash"), f = d.querySelector("iframe");
+  function fit() { f.style.transform = "scale(" + d.clientWidth / 1440 + ")"; }
+  fit(); window.addEventListener("resize", fit); })();
+</script>
 ```
 
 ## Job Accessibility And Commuting, Chicago
