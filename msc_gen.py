@@ -35,8 +35,30 @@ for k,g in enumerate(plans):
         elif x<mn: pc=(mn-x)/mn*100; dn+=pc; st="deficiency"
         rows.append([code,x,st,round(pc,2)])
     P.append(dict(v=vec,f=fit[k],s=round(s,2),d=round(dn,2),ch=sum(1 for x,y in zip(bvec,vec) if x!=y),std=rows,role=ROLE.get(k+1,"")))
+import math
+def utm2ll(E,N,zone=36):
+    a=6378137.0; f=1/298.257223563; k0=0.9996; e2=f*(2-f); ep2=e2/(1-e2)
+    x=E-500000.0; M=N/k0
+    mu=M/(a*(1-e2/4-3*e2**2/64-5*e2**3/256)); e1=(1-math.sqrt(1-e2))/(1+math.sqrt(1-e2))
+    p1=mu+(3*e1/2-27*e1**3/32)*math.sin(2*mu)+(21*e1**2/16-55*e1**4/32)*math.sin(4*mu)+(151*e1**3/96)*math.sin(6*mu)+(1097*e1**4/512)*math.sin(8*mu)
+    C1=ep2*math.cos(p1)**2; T1=math.tan(p1)**2; N1=a/math.sqrt(1-e2*math.sin(p1)**2); R1=a*(1-e2)/(1-e2*math.sin(p1)**2)**1.5; Dd=x/(N1*k0)
+    lat=p1-(N1*math.tan(p1)/R1)*(Dd**2/2-(5+3*T1+10*C1-4*C1**2-9*ep2)*Dd**4/24+(61+90*T1+298*C1+45*T1**2-252*ep2-3*C1**2)*Dd**6/720)
+    lon=(Dd-(1+2*T1+C1)*Dd**3/6+(5-2*C1+28*T1-3*C1**2+8*ep2+24*T1**2)*Dd**5/120)/math.cos(p1)
+    return [round(math.degrees(lat),7), round((zone*6-183)+math.degrees(lon),7)]
+XLL,YLL,CS,NR,NC=209321.8887,3458957.748,25.0,53,66
+TH=math.radians(30)   # the map is turned 30 degrees clockwise so the study area lies horizontally
+cx0,cy0=XLL+NC*CS/2,YLL+NR*CS/2
+sx=[];sy=[]
+for r,c in cells:
+    for dc,dr in ((0,0),(1,0),(0,1),(1,1)):
+        dx=XLL+(c+dc)*CS-cx0; dy=YLL+(NR-(r+dr))*CS-cy0
+        sx.append(dx*math.cos(TH)+dy*math.sin(TH)); sy.append(-dx*math.sin(TH)+dy*math.cos(TH))
+csx,csy=(min(sx)+max(sx))/2,(min(sy)+max(sy))/2
+ctr=utm2ll(cx0+csx*math.cos(TH)-csy*math.sin(TH), cy0+csx*math.sin(TH)+csy*math.cos(TH))
+GEO=dict(nw=utm2ll(XLL,YLL+NR*CS),ne=utm2ll(XLL+NC*CS,YLL+NR*CS),sw=utm2ll(XLL,YLL),se=utm2ll(XLL+NC*CS,YLL),nr=NR,nc=NC,ctr=ctr,w=round(max(sx)-min(sx)),h=round(max(sy)-min(sy)),rot=30)
+print("rotated extent m:",GEO["w"],GEO["h"],"centre",ctr)
 used=sorted(set(bvec)|{v for p in P for v in p["v"]})
-DATA=dict(cells=cells,base=bvec,plans=P,names={k:NAMES[k] for k in used},col={k:COL[k] for k in used},std={k:list(v) for k,v in STD.items()},
+DATA=dict(geo=GEO,cells=cells,base=bvec,plans=P,names={k:NAMES[k] for k in used},col={k:COL[k] for k in used},std={k:list(v) for k,v in STD.items()},
           groups=[[n,[c for c in cs if c in used]] for n,cs in GROUPS])
 chips=''.join(f'<button class="chip{" key" if (i+1) in ROLE else ""}" data-i="{i}" aria-pressed="false">PS{i+1}</button>' for i in range(15))
 
@@ -98,36 +120,50 @@ The optimisation with area constraints returned 15 Pareto-optimal plans. Select 
     </div>
   </div>
   <div class="ex-maps">
-    <figure><figcaption>Existing land use (model input)</figcaption><svg id="ex-m0" viewBox="0 0 66 53" role="img" aria-label="Existing land-use map"></svg></figure>
-    <figure><figcaption id="ex-cap">Plan</figcaption><svg id="ex-m1" viewBox="0 0 66 53" role="img" aria-label="Land-use map of the selected plan; changed cells are outlined"></svg></figure>
+    <figure><figcaption>Existing land use (model input)</figcaption><div class="mapbox" role="img" aria-label="Existing land-use map"><div class="maprot" id="ex-m0"></div><span class="north" aria-hidden="true"></span></div></figure>
+    <figure><figcaption id="ex-cap">Plan</figcaption><div class="mapbox" role="img" aria-label="Land-use map of the selected plan; changed cells have a dark outline"><div class="maprot" id="ex-m1"></div><span class="north" aria-hidden="true"></span></div></figure>
   </div>
-  <p class="ex-hint" id="ex-tip">Point at a cell to read its land use. Cells whose use changes are outlined in the plan.</p>
+  <p class="ex-hint" id="ex-tip">Point at a cell to read its land use. Cells whose use changes have a dark outline in the plan.</p>
+  <p class="ex-attr">North is turned 30° to the right. Base map © OpenStreetMap contributors © CARTO.</p>
   <details class="ex-more"><summary>Land-use legend</summary><div class="ex-legend" id="ex-legend"></div></details>
   <details class="ex-more"><summary>Area standards for the selected plan</summary>
     <table class="b-table ex-std"><thead><tr><th scope="col">Land use</th><th scope="col">Standard, m²</th><th scope="col">Plan, m²</th><th scope="col">Status</th></tr></thead><tbody id="ex-std"></tbody></table></details>
   <p class="ex-note">Grid of 25 m cells; 1,278 cells in 404 patches. No plan meets every area standard, so each is reported with its surplus and deficiency, the summed percentages by which land uses exceed their maximum or fall short of their minimum area. Totals follow the thesis, which assesses 15 land uses. Shortlisted plans carry the names the thesis gives them.</p>
 </div>
+<link rel="stylesheet" href="../assets/leaflet/leaflet.css">
+<script src="../assets/leaflet/leaflet.js"></script>
 <script>
 (function () {{
   var D = {json.dumps(DATA,separators=(",",":"))};
   var NS = "http://www.w3.org/2000/svg", sel = 2;
   function el(n, a, p) {{ var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }}
   function fmt(x) {{ return Math.round(x).toLocaleString("en-GB"); }}
-  // maps
-  var m0 = document.getElementById("ex-m0"), m1 = document.getElementById("ex-m1"), r1 = [], tip = document.getElementById("ex-tip");
-  var defTip = tip.textContent;
-  D.cells.forEach(function (rc, i) {{
-    var a = {{ x: rc[1], y: rc[0], width: 1.02, height: 1.02 }};
-    var p = el("rect", a, m0); p.setAttribute("fill", D.col[D.base[i]]); p.dataset.i = i;
-    var q = el("rect", a, m1); q.dataset.i = i; r1.push(q);
+  // maps: two fixed Leaflet views, turned 30 degrees, with one polygon per 25 m cell
+  var G = D.geo, tip = document.getElementById("ex-tip"), defTip = tip.textContent, maps = [], lay = [[], []];
+  function ll(r, c) {{ var u = c / G.nc, v = r / G.nr;
+    return [(1 - v) * ((1 - u) * G.nw[0] + u * G.ne[0]) + v * ((1 - u) * G.sw[0] + u * G.se[0]), (1 - v) * ((1 - u) * G.nw[1] + u * G.ne[1]) + v * ((1 - u) * G.sw[1] + u * G.se[1])]; }}
+  function over(i) {{ var b = D.base[i], n = D.plans[sel].v[i];
+    tip.textContent = b === n ? "Unchanged: " + D.names[b] : "Existing: " + D.names[b] + "  →  Plan: " + D.names[n]; }}
+  ["ex-m0", "ex-m1"].forEach(function (id, m) {{
+    var map = L.map(id, {{ zoomControl: false, attributionControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false, zoomSnap: 0, renderer: L.svg({{ padding: 1 }}) }});
+    L.tileLayer("https://{{s}}.basemaps.cartocdn.com/light_nolabels/{{z}}/{{x}}/{{y}}{{r}}.png", {{ subdomains: "abcd", maxZoom: 20 }}).addTo(map);
+    D.cells.forEach(function (rc, i) {{
+      var p = L.polygon([ll(rc[0], rc[1]), ll(rc[0], rc[1] + 1), ll(rc[0] + 1, rc[1] + 1), ll(rc[0] + 1, rc[1])], {{ color: "#aab2bb", weight: 0.6, fillColor: D.col[D.base[i]], fillOpacity: 0.93, className: "cell" }}).addTo(map);
+      p.on("mouseover", function () {{ over(i); }}); lay[m].push(p);
+    }});
+    map.getContainer().addEventListener("mouseleave", function () {{ tip.textContent = defTip; }});
+    maps.push(map);
   }});
-  var marks = el("g", {{ "class": "chg" }}, m1);
-  function over(e) {{
-    var i = e.target.dataset && e.target.dataset.i; if (i === undefined) return;
-    var b = D.base[i], n = D.plans[sel].v[i];
-    tip.textContent = b === n ? "Unchanged: " + D.names[b] : "Existing: " + D.names[b] + "  →  Plan: " + D.names[n];
+  function fit() {{
+    maps.forEach(function (map) {{
+      var box = map.getContainer().parentNode, w = box.clientWidth, h = box.clientHeight, side = Math.ceil(Math.sqrt(w * w + h * h)) + 4, el0 = map.getContainer();
+      el0.style.width = side + "px"; el0.style.height = side + "px"; el0.style.left = (w - side) / 2 + "px"; el0.style.top = (h - side) / 2 + "px";
+      map.invalidateSize(false);
+      var mpp = Math.max(G.w * 1.07 / w, G.h * 1.07 / h);
+      map.setView(G.ctr, Math.log(156543.03392 * Math.cos(G.ctr[0] * Math.PI / 180) / mpp) / Math.LN2, {{ animate: false }});
+    }});
   }}
-  [m0, m1].forEach(function (m) {{ m.addEventListener("mousemove", over); m.addEventListener("mouseleave", function () {{ tip.textContent = defTip; }}); }});
+  fit(); var rt = null; window.addEventListener("resize", function () {{ clearTimeout(rt); rt = setTimeout(fit, 150); }});
   // scatter
   var sc = document.getElementById("ex-sc"), X0 = 46, X1 = 448, Y0 = 258, Y1 = 14;
   var cs = D.plans.map(function (p) {{ return p.f[2]; }}), cmin = Math.min.apply(null, cs), cmax = Math.max.apply(null, cs);
@@ -154,9 +190,8 @@ The optimisation with area constraints returned 15 Pareto-optimal plans. Select 
   var R = [0, 1, 2].map(function (k) {{ var a = D.plans.map(function (p) {{ return p.f[k]; }}); return [Math.min.apply(null, a), Math.max.apply(null, a)]; }});
   function show(i) {{
     sel = i; var p = D.plans[i];
-    r1.forEach(function (q, k) {{ q.setAttribute("fill", D.col[p.v[k]]); }});
-    while (marks.firstChild) marks.removeChild(marks.firstChild);
-    D.cells.forEach(function (rc, k) {{ if (p.v[k] !== D.base[k]) el("rect", {{ x: rc[1] + 0.08, y: rc[0] + 0.08, width: 0.86, height: 0.86 }}, marks); }});
+    lay[1].forEach(function (q, k) {{ var ch = p.v[k] !== D.base[k];
+      q.setStyle({{ fillColor: D.col[p.v[k]], color: ch ? "#1c2430" : "#aab2bb", weight: ch ? 1.3 : 0.6 }}); if (ch) q.bringToFront(); }});
     pts.forEach(function (g, k) {{ g.classList.toggle("on", k === i); }}); sc.appendChild(pts[i]);
     chips.forEach(function (c, k) {{ c.classList.toggle("on", k === i); c.setAttribute("aria-pressed", k === i ? "true" : "false"); }});
     document.getElementById("ex-name").innerHTML = "Pareto Solution " + (i + 1) + (p.role ? ' <span>' + p.role + '</span>' : "");
