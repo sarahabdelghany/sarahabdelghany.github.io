@@ -13,6 +13,7 @@ title: "Teaching"
   <ul>
     <li><span class="lbl">GIS And Spatial Analysis:</span> ARC 486 Geographic Information Systems (undergraduate). Developed and delivered the postgraduate modules on tools and methods in spatial analysis (URD 711) and on raster and suitability analysis (URD 718).</li>
     <li>Supervised student fieldwork building district-level GIS databases of Alexandria with ArcGIS Field Maps, ArcGIS Online and StoryMaps.</li>
+    <li>Course workshop designed and delivered: <a href="https://www.instagram.com/p/DRPNve9iFpU/">Instagram post</a>.</li>
     <li><span class="lbl">Urban Planning And Design:</span> ARC 353 Urban Design; ARC 236 History of City and Site Planning; ARC 337 History of Urban Planning and Housing; architectural design studios with regular lecturing.</li>
     <li><span class="lbl">Supervision:</span> approximately ten execution-design graduation projects per year over six years; five urban planning graduation projects in one academic year.</li>
   </ul></div>
@@ -21,13 +22,5 @@ title: "Teaching"
 ## Public Lectures And Workshops
 
 ```{=html}
-<div class="entry"><div class="head"><p class="title">Integrating Mobile LiDAR And 360° Imaging (Organiser)</p><span class="date">14 – 15 Apr 2026</span></div>
-  <p class="org">With Assoc. Prof. Loris Redovniković, University of Zagreb, Faculty of Geodesy.</p></div>
-<div class="entry"><div class="head"><p class="title">IASTE 2025 International Conference, Alexandria (Organiser And Host)</p><span class="date">May 2025</span></div></div>
-<div class="entry"><div class="head"><p class="title">Participatory Knowledge And Inclusion In Envisioning The Built Space (Organiser And Lecturer)</p><span class="date">Apr 2025</span></div></div>
-<div class="entry"><div class="head"><p class="title">Reimagining Alexandria's Waterfront: Urban Design Tools And Methods (Organiser And Lecturer)</p><span class="date">Aug 2024</span></div></div>
-<div class="entry"><div class="head"><p class="title">Navigation Systems In Cities: A Workshop For Young City Changers (Organiser And Lecturer)</p><span class="date">Sep 2023</span></div></div>
-<div class="entry"><div class="head"><p class="title">Alexandria–Paris Academic Exchange (Mentor)</p><span class="date">Mar – Sep 2023</span></div>
-  <p class="org">Guided a joint Egyptian and French student team (two ENSA Paris schools) through a heritage adaptive-reuse project.</p></div>
-<div class="entry"><div class="head"><p class="title">Noise Mapping And Crowdsourcing For Cities: Alexandria And Zagreb (Organiser And Lecturer)</p><span class="date">Mar 2023</span></div></div>
+<div class="cards"><article class="card"><p class="when">14 – 15 Apr 2026 · Organiser</p><p class="title">Integrating Mobile LiDAR And 360° Imaging</p><p class="org">With Assoc. Prof. Loris Redovniković, University of Zagreb, Faculty of Geodesy.</p></article><article class="card"><p class="when">May 2025 · Organiser And Host</p><p class="title">IASTE 2025 International Conference, Alexandria</p><p class="org">International Association for the Study of Traditional Environments.</p></article><article class="card"><p class="when">Apr 2025 · Organiser And Lecturer</p><p class="title">Participatory Knowledge And Inclusion In Envisioning The Built Space</p><p class="org">With the University of Zagreb, Faculty of Architecture.</p></article><article class="card"><p class="when">Aug 2024 · Organiser And Lecturer</p><p class="title">Reimagining Alexandria's Waterfront: Urban Design Tools And Methods</p><p class="org">UC-URBAN LAB urban design summer workshop.</p><p class="links"><a href="https://arcg.is/19CqS13">Workshop page</a><a href="https://lnkd.in/p/eAHmjt27">LinkedIn post</a></p></article><article class="card"><p class="when">Sep 2023 · Organiser And Lecturer</p><p class="title">Navigation Systems In Cities: A Workshop For Young City Changers</p><p class="org">With the University of Zagreb.</p></article><article class="card"><p class="when">Mar – Sep 2023 · Mentor</p><p class="title">Alexandria–Paris Academic Exchange</p><p class="org">Guided a joint Egyptian and French student team (two ENSA Paris schools) through a heritage adaptive-reuse project.</p></article><article class="card"><p class="when">Mar 2023 · Organiser And Lecturer</p><p class="title">Noise Mapping And Crowdsourcing For Cities: Alexandria And Zagreb</p><p class="org">With the University of Zagreb.</p></article></div>
 ```
