@@ -126,18 +126,25 @@
     "text": "Contribution\n\nA comprehensive measure of spatial sustainability. The New Urban Agenda names spatial sustainability as a fourth pillar of sustainability. The thesis defines a single measure for it that combines accessibility, urban compactness and land-use suitability, and that is computed from the existing data of a city.\nPlanning rules as model constraints. Official planning standards, bylaws and national policy are translated into quantitative metrics and into constraints on the optimisation: which land uses may change into which, and the smallest and largest area each class may take.\nReal maps. The model works on the parcels of two neighbourhoods in Alexandria, one brownfield and one greenfield, and the chain from GIS layers to optimised plans runs as one automated workflow."
   },
   {
+    "objectID": "research/thesis.html#the-measure-of-spatial-sustainability",
+    "href": "research/thesis.html#the-measure-of-spatial-sustainability",
+    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
+    "section": "The Measure Of Spatial Sustainability",
+    "text": "The Measure Of Spatial Sustainability\nThree objectives, each built from sub-objectives with their own measurement.\nAccessibilitySub-objectives combined by mean weightingJob accessibilityAdvanced potential accessibility measureAccessibility to healthcare and educational servicesAdvanced potential accessibility measureAccessibility to commercial and religious servicesContour accessibility measureAccessibility to open spacesContour accessibility measure, walking isochroneAccessibility to transitDistance to closest facilityUrban CompactnessSub-objectives combined by mean weightingPopulation densityResidential floor area ratioDensity distributionGini coefficientPopulation clusteringGlobal Moran's indexLand-use diversityEntropy indexVertical mixNumber of uses per land unitJobs distributionGini coefficientJobs clustering and job-housing balanceMoran's index, global and local bivariateLand-use SuitabilitySuitability analysisLand unit areaArea ranges from planning regulationsDistance to infrastructureHighways, railways and high-voltage linesDistance to pollutionDistance to pollution sourcesOverallSuitability score based on planning regulations"
+  },
+  {
+    "objectID": "research/thesis.html#optimised-plans-brownfield-case-study",
+    "href": "research/thesis.html#optimised-plans-brownfield-case-study",
+    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
+    "section": "Optimised Plans, Brownfield Case Study",
+    "text": "Optimised Plans, Brownfield Case Study\nThe optimisation with area constraints returned 15 Pareto-optimal plans. Select a plan to see its land-use map beside the existing one, its three objective values, and how far it departs from the area standards.\n\n  \n    \n      \n      shortlisted in the thesis other plans · circle size: compactness\n      PS1PS2PS3PS4PS5PS6PS7PS8PS9PS10PS11PS12PS13PS14PS15\n    \n    \n      \n      \n      \n    \n  \n  \n    Existing land use (model input)\n    Plan\n  \n  Point at a cell to read its land use. Cells whose use changes are outlined in the plan.\n  Land-use legend\n  Area standards for the selected plan\n    \n\n\n\nLand use\nStandard, m²\nPlan, m²\nStatus\n\n\n\n\n\n\n  Grid of 25 m cells; 1,278 cells in 404 patches. No plan meets every area standard, so each is reported with its surplus and deficiency, the summed percentages by which land uses exceed their maximum or fall short of their minimum area. Totals follow the thesis, which assesses 15 land uses. Shortlisted plans carry the names the thesis gives them."
+  },
+  {
     "objectID": "research/thesis.html#outputs",
     "href": "research/thesis.html#outputs",
     "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
     "section": "Outputs",
     "text": "Outputs\n\nAbdelghany, S. M., Ayad, H. M., & Elcherif, I. A. (2022). Sustainable Multi-objective Optimisation in Land-use Planning based on Non-dominated Sorting Genetic Algorithm NSGA-II: A Case Study in Alexandria, Egypt. REAL CORP 2022, Vienna.\nOral presentation of the MSc research, IDS3GEO, 7th International Doctoral Seminar on Geodesy, Geoinformatics and Geospace, Zagreb, June 2024.\nApplied in practice in CO-CITIES, a UNDP project with the General Organization for Physical Planning."
-  },
-  {
-    "objectID": "research/thesis.html#interactive-results",
-    "href": "research/thesis.html#interactive-results",
-    "title": "MSc Thesis: Adopting Land-use Optimisation Models to achieve Spatial Sustainability",
-    "section": "Interactive Results",
-    "text": "Interactive Results\n\nAn interactive explorer of the optimised plans of the brownfield case study is in preparation."
   },
   {
     "objectID": "research/thesis.html#code-and-credits",

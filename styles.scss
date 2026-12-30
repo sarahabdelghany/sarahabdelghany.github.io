@@ -198,3 +198,64 @@ main li { margin: 0 0 0.15rem; }
 .pop-in p { margin: 0 0 0.4rem; }
 .pop-in p:last-child { margin: 0; }
 @media (max-width: 640px) { .pop-in { position: static; width: auto; margin-top: 0.35rem; box-shadow: none; } .pop { display: block; margin-top: 0.2rem; } }
+
+// Thesis page: the measure
+.fw { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem; margin: 0.5rem 0 0.4rem; }
+.fw-col { border: 1px solid var(--rule); border-top: 3px solid var(--accent); padding: 0.55rem 0.75rem 0.6rem; }
+.fw-col p { margin: 0; }
+.fw-obj { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; }
+.fw-how { font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 0.4rem !important; }
+.fw-col ul { list-style: none; margin: 0; padding: 0; }
+.fw-col li { padding: 0.28rem 0; border-top: 1px solid var(--rule); line-height: 1.3; margin: 0; }
+.fw-sub { display: block; font-weight: 600; font-size: 0.9rem; }
+.fw-m { display: block; font-size: 0.82rem; color: var(--ink-soft); }
+@media (max-width: 760px) { .fw { grid-template-columns: 1fr; } }
+
+// Thesis page: explorer of the optimised plans
+.ex { border: 1px solid var(--rule); padding: 0.8rem 0.9rem; margin: 0.6rem 0 1rem; }
+.ex-top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+#ex-sc { display: block; width: 100%; height: auto; }
+#ex-sc .grid { stroke: #e6e9ed; stroke-width: 1; }
+#ex-sc .tick { font-size: 10.5px; fill: #566170; font-family: var(--sans); }
+#ex-sc .axis { font-size: 11px; fill: #1c2430; font-family: var(--sans); font-weight: 600; }
+#ex-sc .pt { cursor: pointer; }
+#ex-sc .pt circle { fill: #fff; stroke: #1c2430; stroke-width: 1.3; }
+#ex-sc .pt.key circle { fill: #9cc8b0; stroke: #1f6b4f; }
+#ex-sc .pt.on circle { fill: #1f6b4f; stroke: #fff; stroke-width: 2; }
+#ex-sc .pt .lab { font-size: 11px; font-family: var(--sans); font-weight: 700; fill: #1c2430; paint-order: stroke; stroke: #fff; stroke-width: 3px; display: none; }
+#ex-sc .pt.on .lab { display: block; }
+.ex-key { font-size: 0.78rem; color: var(--ink-soft); margin: 0.1rem 0 0.4rem; }
+.ex-key span { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; margin: 0 0.3rem 0 0.6rem; vertical-align: -0.03em; }
+.ex-key .k1 { background: #9cc8b0; border: 1px solid #1f6b4f; margin-left: 0; }
+.ex-key .k2 { background: #fff; border: 1px solid #1c2430; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.chip { all: unset; box-sizing: border-box; cursor: pointer; font-size: 0.78rem; padding: 0.05rem 0.4rem; border: 1px solid var(--rule); font-variant-numeric: tabular-nums; }
+.chip.key { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.chip.on { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ex-name { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin: 0 0 0.4rem !important; line-height: 1.2; }
+.ex-name span { display: inline-block; font-family: var(--sans); font-size: 0.78rem; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); padding: 0 0.4rem; margin-left: 0.4rem; vertical-align: 0.2em; }
+.ex-vals { margin: 0; }
+.ex-vals div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.6rem; padding: 0.25rem 0; border-top: 1px solid var(--rule); align-items: center; }
+.ex-vals dt { font-weight: 400; color: var(--ink-soft); font-size: 0.88rem; }
+.ex-vals dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: 0.6rem; }
+.ex-vals .bar { flex: 1; height: 6px; background: #eef0f2; max-width: 9rem; }
+.ex-vals .bar span { display: block; height: 100%; background: var(--accent); }
+.ex-chg { font-size: 0.88rem; color: var(--ink-soft); margin: 0.45rem 0 0 !important; }
+.ex-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 0.8rem; }
+.ex-maps figure { margin: 0; }
+.ex-maps figcaption { font-size: 0.86rem; font-weight: 700; margin-bottom: 0.25rem; }
+.ex-maps svg { display: block; width: 100%; height: auto; background: #fafbfb; border: 1px solid var(--rule); shape-rendering: crispEdges; }
+.ex-maps .chg rect { fill: none; stroke: #1c2430; stroke-width: 0.14; }
+.ex-hint { font-size: 0.86rem; margin: 0.4rem 0 0.5rem !important; min-height: 1.4em; }
+.ex-more { border-top: 1px solid var(--rule); padding: 0.35rem 0; }
+.ex-more summary { cursor: pointer; font-weight: 700; font-size: 0.9rem; color: var(--accent); }
+.ex-legend { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem 1.2rem; margin-top: 0.5rem; font-size: 0.8rem; }
+.ex-legend .lg p { font-weight: 700; margin: 0 0 0.1rem; }
+.ex-legend .lg span { display: block; line-height: 1.5; }
+.ex-legend i { display: inline-block; width: 0.75rem; height: 0.75rem; margin-right: 0.4rem; border: 1px solid rgba(28, 36, 48, 0.25); vertical-align: -0.08em; }
+.ex-std tbody tr { cursor: default; }
+.ex-std tr.surplus td:last-child, .ex-std tr.deficiency td:last-child { font-weight: 700; color: #9a3412; }
+.ex-std tr.within td:last-child { color: var(--ink-soft); }
+.ex-note { font-size: 0.8rem; color: var(--ink-soft); margin: 0.5rem 0 0 !important; border-top: 1px solid var(--rule); padding-top: 0.5rem; }
+@media (max-width: 760px) { .ex-top, .ex-maps { grid-template-columns: 1fr; } .ex-legend { grid-template-columns: 1fr; } }
