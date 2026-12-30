@@ -4,10 +4,10 @@
 # connectors along real streets to the stages that share the keyword; line weight = number of stages sharing it.
 import json, math, random
 D=json.load(open("profile_net.json")); random.seed(5)
-X0,Y0,X1,Y1=D["band"]; ST=D["stages"]; H=688
+X0,Y0,X1,Y1=D["band"]; ST=D["stages"]; H=702
 VERB=["Plan","Measure","Optimise","Infer","Simulate"]
 FIELD=["Urban planning practice","Urban analytics and GIS","Parametrisation and decision support","Data-driven statistical modelling","Simulation"]
-TEXT=["The basis: urban planning theories and concepts, practised as an urban planner in consultancy offices and in planning work for Alexandria Governorate.",
+TEXT=["The basis: urban planning theories and concepts, practised as an urban planner in consultancy offices and in planning work for Alexandria Governorate. <a href=\"https://www.linkedin.com/in/sarah-mika-il-abdelghany-82b780157/overlay/Position/2584627798/treasury/?profileId=ACoAACWq0KMB_BSb6kHEIjN9Mf0kHP4C6QoYqbE\" target=\"_blank\" rel=\"noopener\">Urban planning portfolio</a>",
       "The base that extends to everything after it, practised in workshops, vocational GIS training, CUBID, field surveying and UC-URBAN LAB.",
       "Planning rules turned into parameters: evidence-based models that support decisions. The MSc thesis, and the entry into transport planning.",
       "Data-driven approaches and statistical modelling, applied to urban planning challenges.",

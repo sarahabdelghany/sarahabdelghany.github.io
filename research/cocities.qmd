@@ -6,8 +6,12 @@ title: "CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities
 
 # CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities
 
+```{=html}
+<p class="orgs"><span><b>UNDP</b> United Nations Development Programme</span><span><b>GOPP</b> General Organization for Physical Planning, Egypt</span></p>
+```
+
 ::: meta
-UNDP and the General Organization for Physical Planning (GOPP). Implementing partner team · Aug 2025 – Jul 2026
+A project of UNDP and GOPP. Implementing partner team · Aug 2025 – Jul 2026
 :::
 
 [Role, Methods And Tools:]{.lbl} developer of a land-use efficiency toolbox built on the thesis method and author of the technical reports; land-use efficiency evaluation and vacant-land analysis for three demonstration cities; ArcGIS Pro geoprocessing and custom script tools.

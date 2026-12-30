@@ -222,6 +222,8 @@ main > h2:first-child, .main-col > h2:first-child { margin-top: 0; }
   .citymap[data-on="#{$k}"] .l#{$k} { stroke: #1f6b4f; }
 }
 .pf-in:has(.citymap) { padding: 0.2rem 0 0.4rem; }
+.pf-stage .nt a { color: var(--accent); font-family: var(--sans); font-size: 0.82rem; font-weight: 600; white-space: nowrap; }
+@for $k from 0 through 4 { .pf-stage[data-on="#{$k}"] .nt.n#{$k} { pointer-events: auto; } }
 @media (prefers-reduced-motion: reduce) { .citymap *, .pf-stage .nt { animation: none !important; transition: none !important; } .citymap .st, .citymap .lead, .citymap .key, .citymap .attr, .citymap .fab .plz { opacity: 1; } .citymap .fab path, .citymap .spine { stroke-dashoffset: 0; } }
 
 // Home: research list
@@ -399,3 +401,8 @@ main li { margin: 0 0 0.15rem; }
 .flow.strip .fbox b { display: block; margin-bottom: 0.15rem; }
 .flow.strip { align-items: stretch; } .flow.strip .fcol { justify-content: stretch; } .flow.strip .fbox { height: 100%; }
 @media (max-width: 760px) { .flow { grid-auto-flow: row; gap: 1.5rem; } .fcol:not(:last-child)::after { right: auto; left: 50%; top: auto; bottom: -1.05rem; transform: rotate(135deg); } }
+
+// CO-CITIES: organisations
+.orgs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.2rem 0 0.5rem; }
+.orgs span { border: 1px solid #1c2430; padding: 0.22rem 0.6rem; font-size: 0.86rem; background: #fff; }
+.orgs b { color: var(--accent); margin-right: 0.35rem; letter-spacing: 0.02em; }
