@@ -2,7 +2,7 @@
 title: "Bayesian Spatial Modelling Of Urban Systems"
 ---
 
-[← Research Experience](../index.qmd#research-experience){.back}
+[← Research Experience](../index.qmd#research){.back}
 
 # Bayesian Spatial Modelling Of Urban Systems
 

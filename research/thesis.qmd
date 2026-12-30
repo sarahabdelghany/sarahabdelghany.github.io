@@ -2,7 +2,7 @@
 title: "MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning"
 ---
 
-[← Research Experience](../index.qmd#research-experience){.back}
+[← Research Experience](../index.qmd#research){.back}
 
 # MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning
 

@@ -4,70 +4,90 @@ pagetitle: "Sarah Mika'il Abdelghany"
 ---
 
 ```{=html}
-<div class="home">
-<div class="profile">
-  <img src="assets/portrait.jpg" alt="Sarah Mika'il Abdelghany">
-  <p class="name">Sarah Mika'il Abdelghany</p>
-  <p class="post">PhD Student, Environmental Science And Engineering<span>King Abdullah University of Science and Technology (KAUST)</span></p>
-  <p class="post">Assistant Lecturer (On Study Leave)<span>Alexandria University, Faculty of Engineering</span></p>
-  <ul>
-    <li><a href="mailto:sarah.abdelghany@kaust.edu.sa">sarah.abdelghany@kaust.edu.sa</a></li>
-    <li><a href="https://scholar.google.com/citations?hl=en&user=HlzPQDEAAAAJ">Google Scholar</a></li>
-    <li><a href="https://orcid.org/0000-0003-1304-6860">ORCID 0000-0003-1304-6860</a></li>
-    <li><a href="https://www.linkedin.com/in/sarah-mika-il-abdelghany-82b780157/">LinkedIn</a></li>
-    <li><a href="https://github.com/sarahabdelghany">GitHub</a></li>
-  </ul>
-</div>
-<div class="main-col">
+<section class="hero">
+  <img src="assets/portrait.jpg" alt="Sarah Mika'il Abdelghany" width="640" height="800">
+  <div>
+    <h1>Sarah Mika'il Abdelghany</h1>
+    <p class="post">PhD Student, Environmental Science And Engineering, King Abdullah University of Science and Technology (KAUST)</p>
+    <p class="post">Assistant Lecturer (On Study Leave), Alexandria University, Faculty of Engineering</p>
+    <p class="lead">Urban planner and geospatial researcher in land-use and transport planning, developing decision-support models that bring computational methods into standard planning practice, so that plans rest on measurable evidence and are prepared and evaluated more efficiently.</p>
+    <ul class="links">
+      <li><a href="mailto:sarah.abdelghany@kaust.edu.sa">Email</a></li>
+      <li><a href="https://scholar.google.com/citations?hl=en&user=HlzPQDEAAAAJ">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0003-1304-6860">ORCID</a></li>
+      <li><a href="https://www.linkedin.com/in/sarah-mika-il-abdelghany-82b780157/">LinkedIn</a></li>
+      <li><a href="https://github.com/sarahabdelghany">GitHub</a></li>
+    </ul>
+  </div>
+</section>
 
-<h2 id="research-profile">Research Profile</h2>
-<p>Urban planner and geospatial researcher in land-use and transport planning, developing decision-support models that bring computational methods into standard planning practice, so that plans rest on measurable evidence and are prepared and evaluated more efficiently. The research draws on spatial and network analysis to measure accessibility and urban form, on multi-objective optimisation to generate and compare planning alternatives, and on spatial statistics to relate urban form to travel outcomes. These methods are applied with skills in problem formulation, in translating planning standards and regulations into model constraints, and in designing GIS-based analysis workflows, developed through planning practice and seven years of university teaching. Current doctoral research extends this static modelling toward urban simulation, in particular agent-based models of travel behaviour for cities where mobility data are scarce.</p>
+<section class="journey" aria-labelledby="research-profile">
+  <h2 id="research-profile">Research Profile</h2>
+  <p class="sub">One neighbourhood, read five ways: how the scope of the research developed.</p>
+  <div class="stages" role="tablist" aria-label="Stages of the research scope"><button class="stage" role="tab" id="stage-0" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-i="0"><svg viewBox="0 0 200 140" aria-hidden="true" focusable="false"><g class="bl"><rect x="3" y="27" width="44" height="20" class="b3"/><rect x="53" y="30" width="44" height="17" class="b0"/><rect x="103" y="23" width="44" height="24" class="b1"/><polygon points="153,21 193,21 193,33 167,46 153,46" class="b0"/><rect x="3" y="53" width="44" height="24" class="b0"/><rect x="53" y="53" width="44" height="24" class="b2"/><polygon points="103,53 157,53 103,79" class="b0"/><polygon points="3,83 47,83 47,106 3,128" class="b3"/><polygon points="53,83 95,83 53,104" class="b0"/><polygon points="103,86 147,64 147,102 103,102" class="b1"/><polygon points="153,61 197,39 197,102 153,102" class="b0"/><polygon points="60,108 97,108 97,134 16,134" class="b2"/><rect x="103" y="108" width="44" height="26" class="b0"/><rect x="153" y="108" width="44" height="26" class="b0"/></g><g class="st"><path d="M0,22 C40,8 80,30 120,16 S180,10 200,20"/><path class="av" d="M10,128 L190,38"/><path d="M50,24 L50,108"/><path d="M100,22 L100,132"/><path d="M150,18 L150,132"/><path d="M0,50 L166,50"/><path d="M0,80 L106,80"/><path d="M56,105 L200,105"/></g></svg><span class="verb">Plan</span><span class="field">Urban planning and design</span></button><button class="stage" role="tab" id="stage-1" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-i="1"><svg viewBox="0 0 200 140" aria-hidden="true" focusable="false"><g class="st"><path d="M0,22 C40,8 80,30 120,16 S180,10 200,20"/><path class="av" d="M10,128 L190,38"/><path d="M50,24 L50,108"/><path d="M100,22 L100,132"/><path d="M150,18 L150,132"/><path d="M0,50 L166,50"/><path d="M0,80 L106,80"/><path d="M56,105 L200,105"/></g><circle class="ring" cx="50" cy="50" r="24"><animate attributeName="r" values="12;26;12" dur="4s" begin="0s" repeatCount="indefinite"/></circle><circle class="ring in" cx="50" cy="50" r="11"/><circle class="ring" cx="100" cy="83" r="24"><animate attributeName="r" values="12;26;12" dur="4s" begin="1.3s" repeatCount="indefinite"/></circle><circle class="ring in" cx="100" cy="83" r="11"/><circle class="ring" cx="150" cy="58" r="24"><animate attributeName="r" values="12;26;12" dur="4s" begin="2.6s" repeatCount="indefinite"/></circle><circle class="ring in" cx="150" cy="58" r="11"/><path class="route" d="M50,50 L100,50 L100,83 L150,58"/><circle class="stop" cx="50" cy="50" r="3.2"/><circle class="stop" cx="100" cy="83" r="3.2"/><circle class="stop" cx="150" cy="58" r="3.2"/></svg><span class="verb">Measure</span><span class="field">Spatial and network analysis</span></button><button class="stage" role="tab" id="stage-2" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-i="2"><svg viewBox="0 0 200 140" aria-hidden="true" focusable="false"><g class="bl"><rect x="3" y="27" width="44" height="20" class="b3"/><rect x="53" y="30" width="44" height="17" class="b0"/><rect x="103" y="23" width="44" height="24" class="b1"/><polygon points="153,21 193,21 193,33 167,46 153,46" class="b0"/><rect x="3" y="53" width="44" height="24" class="b0"/><polygon points="103,53 157,53 103,79" class="b0"/><polygon points="53,83 95,83 53,104" class="b0"/><polygon points="153,61 197,39 197,102 153,102" class="b0"/><polygon points="60,108 97,108 97,134 16,134" class="b2"/><rect x="153" y="108" width="44" height="26" class="b0"/><rect x="53" y="53" width="44" height="24" class="b0"><animate attributeName="fill" values="#a9cdb9;#a9cdb9;#eef0f2;#eef0f2;#a9cdb9" keyTimes="0;0.4;0.5;0.9;1" dur="5s" begin="0s" repeatCount="indefinite"/></rect><polygon points="103,86 147,64 147,102 103,102" class="b0"><animate attributeName="fill" values="#e3efe8;#e3efe8;#a9cdb9;#a9cdb9;#e3efe8" keyTimes="0;0.4;0.5;0.9;1" dur="5s" begin="1.2s" repeatCount="indefinite"/></polygon><polygon points="3,83 47,83 47,106 3,128" class="b0"><animate attributeName="fill" values="#eef0f2;#eef0f2;#e3efe8;#e3efe8;#eef0f2" keyTimes="0;0.4;0.5;0.9;1" dur="5s" begin="2.4s" repeatCount="indefinite"/></polygon><rect x="103" y="108" width="44" height="26" class="b0"><animate attributeName="fill" values="#eef0f2;#eef0f2;#a9cdb9;#a9cdb9;#eef0f2" keyTimes="0;0.4;0.5;0.9;1" dur="5s" begin="3.4s" repeatCount="indefinite"/></rect></g><g class="st"><path d="M0,22 C40,8 80,30 120,16 S180,10 200,20"/><path class="av" d="M10,128 L190,38"/><path d="M50,24 L50,108"/><path d="M100,22 L100,132"/><path d="M150,18 L150,132"/><path d="M0,50 L166,50"/><path d="M0,80 L106,80"/><path d="M56,105 L200,105"/></g></svg><span class="verb">Optimise</span><span class="field">Multi-objective optimisation</span></button><button class="stage" role="tab" id="stage-3" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-i="3"><svg viewBox="0 0 200 140" aria-hidden="true" focusable="false"><g transform="rotate(-24 100 72)"><ellipse class="unc" cx="100" cy="72" rx="86" ry="50"><animate attributeName="rx" values="80;90;80" dur="5s" repeatCount="indefinite"/><animate attributeName="ry" values="46;54;46" dur="5s" repeatCount="indefinite"/></ellipse><ellipse class="f1" cx="100" cy="72" rx="70" ry="38"/><ellipse class="f2" cx="104" cy="72" rx="46" ry="24"/><ellipse class="f3" cx="108" cy="72" rx="22" ry="11"/></g><g class="st"><path d="M0,22 C40,8 80,30 120,16 S180,10 200,20"/><path class="av" d="M10,128 L190,38"/><path d="M50,24 L50,108"/><path d="M100,22 L100,132"/><path d="M150,18 L150,132"/><path d="M0,50 L166,50"/><path d="M0,80 L106,80"/><path d="M56,105 L200,105"/></g></svg><span class="verb">Infer</span><span class="field">Bayesian spatial statistics</span></button><button class="stage" role="tab" id="stage-4" aria-controls="stage-panel" aria-selected="false" tabindex="-1" data-i="4"><svg viewBox="0 0 200 140" aria-hidden="true" focusable="false"><g class="st"><path d="M0,22 C40,8 80,30 120,16 S180,10 200,20"/><path class="av" d="M10,128 L190,38"/><path d="M50,24 L50,108"/><path d="M100,22 L100,132"/><path d="M150,18 L150,132"/><path d="M0,50 L166,50"/><path d="M0,80 L106,80"/><path d="M56,105 L200,105"/></g><circle class="a1" r="3"><animateMotion path="M10,128 L190,38" dur="9s" begin="0s" repeatCount="indefinite"/></circle><circle class="a2" r="3"><animateMotion path="M190,38 L10,128" dur="11s" begin="-4s" repeatCount="indefinite"/></circle><circle class="a1" r="3"><animateMotion path="M0,50 L166,50" dur="8s" begin="-2s" repeatCount="indefinite"/></circle><circle class="a2" r="3"><animateMotion path="M50,24 L50,108" dur="6s" begin="-1s" repeatCount="indefinite"/></circle><circle class="a1" r="3"><animateMotion path="M200,105 L56,105" dur="7s" begin="-3s" repeatCount="indefinite"/></circle><circle class="a1" r="3"><animateMotion path="M150,132 L150,18" dur="8s" begin="-5s" repeatCount="indefinite"/></circle><circle class="a2" r="3"><animateMotion path="M100,22 L100,132" dur="9s" begin="-6s" repeatCount="indefinite"/></circle><circle class="a1" r="3"><animateMotion path="M10,128 L190,38" dur="9s" begin="-5s" repeatCount="indefinite"/></circle></svg><span class="verb">Simulate</span><span class="field">Agent-based simulation</span></button></div>
+  <div class="panel" id="stage-panel" role="tabpanel" aria-live="polite">
+    <p class="step" id="stage-step"></p>
+    <p class="text" id="stage-text"></p>
+    <p class="work" id="stage-work"></p>
+  </div>
+</section>
 
-<h2 id="education">Education</h2>
-<div class="entry"><div class="head"><p class="title">PhD Student, Environmental Science And Engineering</p><span class="date">Aug 2026 – present</span></div>
-  <p class="org">King Abdullah University of Science and Technology (KAUST), Saudi Arabia</p>
-  <p>KAUST Fellowship. Coursework: Spatial Data Science with R.</p></div>
-<div class="entry"><div class="head"><p class="title">Visiting Graduate Student (Erasmus+), Geodesy And Geoinformatics</p><span class="date">Feb – Jun 2024</span></div>
-  <p class="org">University of Zagreb, Faculty of Geodesy, Croatia</p>
-  <p>Geoinformation Systems, Spatial Data Analysis, Close Range Photogrammetry (18 ECTS).</p></div>
-<div class="entry"><div class="head"><p class="title">MSc In Architectural Engineering</p><span class="date">Mar 2021 – Feb 2024</span></div>
-  <p class="org">Alexandria University, Faculty of Engineering, Egypt</p>
-  <p>Specialisation in urban planning. Thesis: “Adopting Land-use Optimisation Models to achieve Spatial Sustainability”. Supervisors: Prof. Hany M. Ayad, Dr. Ingy ElCherif.</p></div>
-<div class="entry"><div class="head"><p class="title">BSc In Architectural Engineering (Urban Design Section)</p><span class="date">Oct 2014 – Jul 2019</span></div>
-  <p class="org">Alexandria University, Faculty of Engineering, Egypt</p>
-  <p>Excellent with Honours; ranked 1st of 107.</p></div>
+<section aria-labelledby="research">
+  <h2 id="research">Research Experience</h2>
+  <div class="work-list">
+    <article class="item" data-stage="2"><div class="head"><p class="title"><a href="research/thesis.html">MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning</a></p><span class="date">2021 – 2024</span></div>
+      <p class="desc"><span class="tag">Optimise</span>A decision-support model that writes planning standards as constraints and searches real city maps for better land-use plans. Alexandria University.</p></article>
+    <article class="item" data-stage="2"><div class="head"><p class="title"><a href="research/cocities.html">CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities</a></p><span class="date">Aug 2025 – Jul 2026</span></div>
+      <p class="desc"><span class="tag">Optimise</span>Part of the thesis method rebuilt as a land-use efficiency toolbox in ArcGIS Pro and applied to three cities. UNDP and the General Organization for Physical Planning.</p></article>
+    <article class="item" data-stage="3"><div class="head"><p class="title"><a href="research/bayesian.html">Bayesian Spatial Modelling Of Urban Systems</a></p><span class="date">Aug – Dec 2026</span></div>
+      <p class="desc"><span class="tag">Infer</span>Three self-designed studies: nocturnal urban heat in Zurich, land use and street violence in Chicago, job accessibility and commuting in Chicago. KAUST. <a href="research/bayesian.html#dashboard">Interactive dashboard</a> · <a href="https://github.com/sarahabdelghany/bayesian-spatial-models">Code</a></p></article>
+    <article class="item" data-stage="1"><div class="head"><p class="title"><a href="research/heritage.html">Walking And Public-Transport Access To Urban Heritage, Alexandria</a></p><span class="date">2025</span></div>
+      <p class="desc"><span class="tag">Measure</span>Walking catchments and shortest walking-time routes between heritage sites and transit stops, with a walkability index from field audits. Alexandria University, UC-URBAN LAB. <a href="https://doi.org/10.25034/ijcua.2025.v9n1-12">Article</a></p></article>
+    <article class="item" data-stage="1"><div class="head"><p class="title"><a href="research/bus.html">Urban Planning Researcher (Part-Time), Cortex Innovations</a></p><span class="date">Feb 2023 – present</span></div>
+      <p class="desc"><span class="tag">Measure</span>Bus network optimisation for the KAUST campus: network efficiency metrics, stop siting and vehicle routing with GIS solvers.</p></article>
+  </div>
+</section>
 
-<h2 id="research-experience">Research Experience</h2>
-<div class="entry"><div class="head"><p class="title"><a href="research/thesis.html">MSc Thesis: Measuring And Optimising Spatial Sustainability In Land-Use Planning</a></p><span class="date">2021 – 2024</span></div>
-  <p class="org">Alexandria University</p>
-  <p><span class="lbl">Role, Methods And Tools:</span> sole researcher, responsible for the conceptual framework, model formulation and experiment design; composite indicator of spatial sustainability (accessibility, urban compactness, land-use suitability); planning standards and bylaws expressed as optimisation constraints; multi-objective evolutionary optimisation (NSGA-II, CoMOLA) on real city maps, with sensitivity analysis; ArcGIS Pro; implementation with a software engineer.</p>
-  <p class="links"><a href="research/thesis.html">Details</a></p></div>
-<div class="entry"><div class="head"><p class="title"><a href="research/cocities.html">CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities</a></p><span class="date">Aug 2025 – Jul 2026</span></div>
-  <p class="org">UNDP and the General Organization for Physical Planning (GOPP). Implementing partner team.</p>
-  <p><span class="lbl">Role, Methods And Tools:</span> developer of a land-use efficiency toolbox built on the thesis method and author of the technical reports; land-use efficiency evaluation and vacant-land analysis for three demonstration cities; ArcGIS Pro geoprocessing and custom script tools.</p>
-  <p class="links"><a href="research/cocities.html">Details</a></p></div>
-<div class="entry"><div class="head"><p class="title"><a href="research/bayesian.html">Bayesian Spatial Modelling Of Urban Systems</a></p><span class="date">Aug – Dec 2026</span></div>
-  <p class="org">KAUST. Three self-designed studies within the doctoral course Spatial Data Science with R: nocturnal urban heat (Zurich), land use and street violence (Chicago), job accessibility and commuting (Chicago).</p>
-  <p><span class="lbl">Role, Methods And Tools:</span> independent design of each study, from research question to validation; network travel-time matrices and cumulative-opportunity accessibility; Bayesian hierarchical models for areal, point-pattern and geostatistical data; spatial block cross-validation; R, with OpenStreetMap, census, incident and sensor data.</p>
-  <p class="links"><a href="research/bayesian.html">Details</a><a href="research/bayesian.html#dashboard">Interactive Dashboard</a><a href="https://github.com/sarahabdelghany/bayesian-spatial-models">Code</a></p></div>
-<div class="entry"><div class="head"><p class="title"><a href="research/heritage.html">Walking And Public-Transport Access To Urban Heritage, Alexandria</a></p><span class="date">2025</span></div>
-  <p class="org">Alexandria University, UC-URBAN LAB, with E. Othman and T. Farghaly.</p>
-  <p><span class="lbl">Role, Methods And Tools:</span> co-author, responsible for half of the geodatabase, the walkability index and the network analysis; walking catchments around stops and shortest walking-time routing with ArcGIS Pro Network Analyst; field audits.</p>
-  <p class="links"><a href="research/heritage.html">Details</a><a href="https://doi.org/10.25034/ijcua.2025.v9n1-12">Article</a><a href="https://www.youtube.com/watch?v=C0Prj9CbjI0">Conference Talk</a></p></div>
-<div class="entry"><div class="head"><p class="title"><a href="research/bus.html">Urban Planning Researcher (Part-Time), Cortex Innovations</a></p><span class="date">Feb 2023 – present</span></div>
-  <p class="org">Cities-OS platform. Bus network optimisation for the KAUST campus, Saudi Arabia</p>
-  <p><span class="lbl">Role, Methods And Tools:</span> formulation of the bus network design problem and design of the analysis workflow; network efficiency metrics (potential ridership, travel time, average shortest-path length); location-allocation for stop siting and vehicle routing with ArcGIS Pro Network Analyst; GTFS feeds; coordination of the team developing city-scale digital twin tools.</p>
-  <p class="links"><a href="research/bus.html">Details</a></p></div>
-
-<h2 id="technical-skills">Technical Skills</h2>
-<ul>
-  <li><span class="lbl">GIS, Network And Accessibility Analysis (Advanced):</span> accessibility modelling (network travel times, cumulative opportunities, catchments, walkability indices); ArcGIS Pro Network Analyst (shortest path, location-allocation, vehicle routing); geodatabase design; ArcGIS Online, Dashboards, Field Maps, StoryMaps; QGIS.</li>
-  <li><span class="lbl">Spatial Optimisation (Intermediate):</span> multi-objective evolutionary optimisation (NSGA-II, CoMOLA); objective and constraint formulation.</li>
-  <li><span class="lbl">Spatial Statistics (Intermediate):</span> Bayesian hierarchical models for areal, point-pattern and geostatistical data; spatial cross-validation.</li>
-  <li><span class="lbl">Urban Form, 3D And Imagery:</span> space syntax (depthmapX, QGIS), CityEngine, ArcGIS Urban (intermediate); Erdas Imagine, Agisoft Metashape, Google Earth Engine (basic).</li>
-  <li><span class="lbl">Programming:</span> R (intermediate), Python (beginner). Analyses are designed, run, tested and interpreted independently; scripts are written with AI assistance or with a developer.</li>
-</ul>
-
-</div>
-</div>
+<script>
+(function () {
+  var S = [
+    { step: "Plan · Urban planning and design", text: "Training in architecture and urban planning: how neighbourhoods are laid out, and the standards a plan is expected to meet. It left one question open: how can a planner show that a plan performs as intended?", work: '<a href="cv.html#education">Education</a> · <a href="teaching.html">Teaching in urban planning and design</a>' },
+    { step: "Measure · Spatial and network analysis", text: "The first answer is measurement. Accessibility, walkability and network efficiency are computed in GIS on real street and transit networks, so that a plan can be scored.", work: '<a href="research/heritage.html">Access to urban heritage, Alexandria</a> · <a href="research/bus.html">Bus network optimisation</a>' },
+    { step: "Optimise · Multi-objective optimisation", text: "Once a plan can be scored, alternatives can be searched. Planning standards and bylaws become objectives and constraints, and an evolutionary algorithm generates and compares land-use plans on real city maps.", work: '<a href="research/thesis.html">MSc thesis</a> · <a href="research/cocities.html">CO-CITIES</a>' },
+    { step: "Infer · Bayesian spatial statistics", text: "Measures and optimised plans describe a city at one moment. Bayesian spatial models relate urban form to outcomes such as heat, street violence and commuting, and state how certain each estimate is.", work: '<a href="research/bayesian.html">Bayesian spatial modelling of urban systems</a>' },
+    { step: "Simulate · Agent-based simulation", text: "Current doctoral research moves from static models to simulation: agent-based models of individual travel, and how reliable they can be in cities where mobility data are scarce.", work: "Doctoral research at KAUST, since 2026" }
+  ];
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".stage"));
+  var items = document.querySelectorAll(".work-list .item");
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var timer = null;
+  function show(i) {
+    tabs.forEach(function (t, k) {
+      var on = k === i, svg = t.querySelector("svg");
+      t.classList.toggle("on", on); t.classList.toggle("done", k < i);
+      t.setAttribute("aria-selected", on ? "true" : "false"); t.tabIndex = on ? 0 : -1;
+      if (svg.pauseAnimations) { if (on && !still) svg.unpauseAnimations(); else svg.pauseAnimations(); }
+    });
+    document.getElementById("stage-step").textContent = S[i].step;
+    document.getElementById("stage-text").textContent = S[i].text;
+    document.getElementById("stage-work").innerHTML = S[i].work;
+    document.getElementById("stage-panel").setAttribute("aria-labelledby", "stage-" + i);
+    items.forEach(function (el) { el.classList.toggle("lit", +el.dataset.stage === i); });
+  }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  tabs.forEach(function (t, k) {
+    t.addEventListener("click", function () { stop(); show(k); });
+    t.addEventListener("mouseenter", function () { stop(); show(k); });
+    t.addEventListener("keydown", function (e) {
+      var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!d) return;
+      e.preventDefault(); stop();
+      var n = (k + d + tabs.length) % tabs.length; show(n); tabs[n].focus();
+    });
+  });
+  if (still) { show(4); return; }
+  var i = 0; show(0);
+  timer = setInterval(function () { i += 1; show(i); if (i >= 4) stop(); }, 2600);
+})();
+</script>
 ```

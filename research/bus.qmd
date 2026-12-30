@@ -2,7 +2,7 @@
 title: "Urban Planning Researcher (Part-Time), Cortex Innovations"
 ---
 
-[← Research Experience](../index.qmd#research-experience){.back}
+[← Research Experience](../index.qmd#research){.back}
 
 # Urban Planning Researcher (Part-Time), Cortex Innovations
 

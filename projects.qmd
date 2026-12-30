@@ -55,12 +55,3 @@ title: "Projects"
   <ul><li>Group project: assessed the traffic effects of pedestrianising Street 9 in Al-Maadi, Cairo, and compared three street-network alternatives using space syntax in QGIS.</li></ul></div>
 <div class="entry"><div class="head"><p class="title">Agent-Based Modelling Course, Geoversity</p><span class="date">In progress</span></div></div>
 ```
-
-## Scholarships, Awards And Memberships
-
-- KAUST Fellowship (2026). Best Presentation Award, ICCAUA 2026. Erasmus+ mobility grant (2024). First in class of 107 and third-ranked graduation project in the Faculty of Engineering, BSc 2019.
-- IEEE Alexandria University Student Branch committees (2016–2018). Egyptian Engineers Syndicate.
-
-## Languages
-
-Arabic (native) · English (C1; IELTS 8.0, January 2026) · French (basic; second language at school)

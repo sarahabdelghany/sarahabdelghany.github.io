@@ -2,7 +2,7 @@
 title: "CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities"
 ---
 
-[← Research Experience](../index.qmd#research-experience){.back}
+[← Research Experience](../index.qmd#research){.back}
 
 # CO-CITIES: Interurban Synergies Between Existing And New Egyptian Cities
 

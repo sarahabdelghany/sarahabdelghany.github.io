@@ -1,0 +1,39 @@
+---
+title: "CV"
+---
+
+# Curriculum Vitae
+
+```{=html}
+<h2 id="education">Education</h2>
+<div class="entry"><div class="head"><p class="title">PhD Student, Environmental Science And Engineering</p><span class="date">Aug 2026 – present</span></div>
+  <p class="org">King Abdullah University of Science and Technology (KAUST), Saudi Arabia</p>
+  <p>KAUST Fellowship. Coursework: Spatial Data Science with R.</p></div>
+<div class="entry"><div class="head"><p class="title">Visiting Graduate Student (Erasmus+), Geodesy And Geoinformatics</p><span class="date">Feb – Jun 2024</span></div>
+  <p class="org">University of Zagreb, Faculty of Geodesy, Croatia</p>
+  <p>Geoinformation Systems, Spatial Data Analysis, Close Range Photogrammetry (18 ECTS).</p></div>
+<div class="entry"><div class="head"><p class="title">MSc In Architectural Engineering</p><span class="date">Mar 2021 – Feb 2024</span></div>
+  <p class="org">Alexandria University, Faculty of Engineering, Egypt</p>
+  <p>Specialisation in urban planning. Thesis: “Adopting Land-use Optimisation Models to achieve Spatial Sustainability”. Supervisors: Prof. Hany M. Ayad, Dr. Ingy ElCherif.</p></div>
+<div class="entry"><div class="head"><p class="title">BSc In Architectural Engineering (Urban Design Section)</p><span class="date">Oct 2014 – Jul 2019</span></div>
+  <p class="org">Alexandria University, Faculty of Engineering, Egypt</p>
+  <p>Excellent with Honours; ranked 1st of 107.</p></div>
+
+<h2 id="technical-skills">Technical Skills</h2>
+<ul>
+  <li><span class="lbl">GIS, Network And Accessibility Analysis (Advanced):</span> accessibility modelling (network travel times, cumulative opportunities, catchments, walkability indices); ArcGIS Pro Network Analyst (shortest path, location-allocation, vehicle routing); geodatabase design; ArcGIS Online, Dashboards, Field Maps, StoryMaps; QGIS.</li>
+  <li><span class="lbl">Spatial Optimisation (Intermediate):</span> multi-objective evolutionary optimisation (NSGA-II, CoMOLA); objective and constraint formulation.</li>
+  <li><span class="lbl">Spatial Statistics (Intermediate):</span> Bayesian hierarchical models for areal, point-pattern and geostatistical data; spatial cross-validation.</li>
+  <li><span class="lbl">Urban Form, 3D And Imagery:</span> space syntax (depthmapX, QGIS), CityEngine, ArcGIS Urban (intermediate); Erdas Imagine, Agisoft Metashape, Google Earth Engine (basic).</li>
+  <li><span class="lbl">Programming:</span> R (intermediate), Python (beginner). Analyses are designed, run, tested and interpreted independently; scripts are written with AI assistance or with a developer.</li>
+</ul>
+```
+
+## Scholarships, Awards And Memberships
+
+- KAUST Fellowship (2026). Best Presentation Award, ICCAUA 2026. Erasmus+ mobility grant (2024). First in class of 107 and third-ranked graduation project in the Faculty of Engineering, BSc 2019.
+- IEEE Alexandria University Student Branch committees (2016–2018). Egyptian Engineers Syndicate.
+
+## Languages
+
+Arabic (native) · English (C1; IELTS 8.0, January 2026) · French (basic; second language at school)

@@ -15,15 +15,18 @@ website:
       - text: About
         href: index.qmd
       - text: Research
-        href: index.qmd#research-experience
+        href: index.qmd#research
       - text: Publications
         href: publications.qmd
       - text: Teaching
         href: teaching.qmd
       - text: Projects
         href: projects.qmd
+      - text: CV
+        href: cv.qmd
   page-footer:
     left: "© 2026 Sarah Mika'il Abdelghany. All rights reserved."
+    right: "Portrait: Shams Photography"
 
 format:
   html:
