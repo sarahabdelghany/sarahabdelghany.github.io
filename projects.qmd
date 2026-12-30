@@ -4,54 +4,58 @@ title: "Projects"
 
 # Projects And Engagement
 
-
 ## Grants And Funded Projects
 
 ```{=html}
-<div class="entry"><div class="head"><p class="title">MLUMSE, Erasmus+ Capacity Building In Higher Education</p><span class="date">2025 – 2026</span></div>
-  <p class="org">Modernization of Land and Urban Management Education in Southern Mediterranean. Coordinator: University of Zagreb, Faculty of Geodesy. Team member, Alexandria University. <a href="https://mlumse.eu/">Project website</a></p>
-  <ul>
-    <li>Task 2.2, Identifying land and urban development issues and stakeholder needs (led by Alexandria University): designed the online stakeholder survey on planning practice, smart cities and geospatial skills needs in Egypt, Morocco and Jordan, and produced the descriptive analysis.</li>
-    <li>Work Package 3, Curricula development: created and delivered a modernised postgraduate module on tools and methods in spatial analysis.</li>
-  </ul></div>
-<div class="entry"><div class="head"><p class="title">SEED4NA, Erasmus+ Capacity Building In Higher Education</p><span class="date">Dec 2022 – Jun 2023</span></div>
-  <p class="org">SDI and EO Education and Training for North Africa. Team member, Alexandria University. <a href="http://seed4na.eu/">Project website</a></p>
-  <ul>
-    <li>Introduced spatial data infrastructure and Earth observation content into the postgraduate curriculum: developed and delivered the raster and suitability analysis modules of the course Application of GIS and Remote Sensing.</li>
-  </ul></div>
-<div class="entry"><div class="head"><p class="title">UC-URBAN LAB, STDF Egypt (Grant 37172)</p><span class="date">Jun 2022 – present</span></div>
-  <p class="org">University Community Urban Lab for Interactive Learning and Innovative Societal Solutions. Researcher: open geospatial databases, workshops, and research under the grant (heritage access study). <a href="https://university-community-urban-lab-alexu.hub.arcgis.com/">Lab website</a></p></div>
+<div class="cards"><article class="card"><p class="when">2025 – 2026 · Erasmus+ Capacity Building In Higher Education</p><p class="title">MLUMSE: Modernization of Land and Urban Management Education in Southern Mediterranean</p><p class="org">Coordinator: University of Zagreb, Faculty of Geodesy. Partner institution: Alexandria University.</p><p class="links"><a href="https://mlumse.eu/">Project website</a></p></article><article class="card"><p class="when">Dec 2022 – Jun 2023 · Erasmus+ Capacity Building In Higher Education</p><p class="title">SEED4NA: SDI and EO Education and Training for North Africa</p><p class="org">Partner institution: Alexandria University.</p><p class="links"><a href="http://seed4na.eu/">Project website</a></p></article><article class="card"><p class="when">Jun 2022 – present · STDF Egypt (Grant 37172)</p><p class="title">UC-URBAN LAB: University Community Urban Lab for Interactive Learning and Innovative Societal Solutions</p><p class="org">Alexandria University.</p><p class="links"><a href="https://university-community-urban-lab-alexu.hub.arcgis.com/">Lab website</a></p></article></div>
 ```
 
 ## Civil And Community Engagement
 
 ```{=html}
-<div class="entry"><div class="head"><p class="title">CUBID: Local Area Development Plans For Alexandria Governorate</p><span class="date">Aug 2025 – Jan 2026</span></div>
-  <p class="org">GIZ, Alexandria Governorate and Ain Shams University. Participatory planning team. <a href="https://www.giz.de/en/projects/capacity-building-trough-urban-infrastructure-development">Programme page</a></p>
-  <ul>
-    <li>Planned and facilitated stakeholder events and focus-group workshops.</li>
-    <li>Designed, administered and analysed on-site and online surveys; conducted field surveys and stakeholder needs mapping.</li>
-  </ul></div>
-<div class="entry"><div class="head"><p class="title">District Action Plans, Alexandria Strategic Master Plan 2032</p><span class="date">Sep 2023 – Sep 2026</span></div>
-  <p class="org">Alexandria Governorate</p>
-  <ul>
-    <li>Participated in senior-level consultations with agriculture and industry authorities on land ownership and land value.</li>
-    <li>Trained the planning department's GIS unit (five staff) in field data collection with ArcGIS Field Maps and supporting geodatabases.</li>
-  </ul></div>
-<div class="entry"><div class="head"><p class="title">Geospatial Database Of Alexandria's Detailed Plans, Alexandria Governorate</p><span class="date">Oct 2022 – Mar 2024</span></div>
-  <ul><li>Documented and georeferenced the detailed planning schemes of Alexandria in a unified geospatial database.</li></ul></div>
-<div class="entry"><div class="head"><p class="title">Redevelopment Of Informal Markets, With Alexandria Governorate Planning Offices</p><span class="date">Jul – Oct 2024</span></div>
-  <ul><li>Mentored a five-student team through a redevelopment proposal for an assigned market area, with stakeholder presentations.</li></ul></div>
+<div class="cards two"><article class="card"><p class="when">Aug 2025 – Jan 2026</p><p class="title">CUBID: Local Area Development Plans For Alexandria Governorate</p><p class="org">GIZ, Alexandria Governorate and Ain Shams University.</p><p class="links"><a href="https://www.giz.de/en/projects/capacity-building-trough-urban-infrastructure-development">Programme page</a></p></article><article class="card"><p class="when">Sep 2023 – Sep 2026</p><p class="title">District Action Plans, Alexandria Strategic Master Plan 2032</p><p class="org">Alexandria Governorate.</p></article><article class="card"><p class="when">Oct 2022 – Mar 2024</p><p class="title">Geospatial Database Of Alexandria's Detailed Plans</p><p class="org">Alexandria Governorate.</p></article><article class="card"><p class="when">Jul – Oct 2024</p><p class="title">Redevelopment Of Informal Markets</p><p class="org">Alexandria Governorate Planning Offices.</p></article></div>
 ```
 
 ## Professional Training
 
 ```{=html}
-<div class="entry"><div class="head"><p class="title">GIS Track, Tech Ambassadors Training-Of-Trainers Programme</p><span class="date">Jun – Sep 2022</span></div>
-  <p class="org">Information Technology Institute (ITI), Alexandria. 108 hours.</p>
-  <ul><li>Cartography; ArcGIS geodatabases; geospatial system analysis and design; geospatial servers and cloud; ArcGIS Online, Web AppBuilder, Dashboards and StoryMaps; remote sensing with Erdas Imagine.</li></ul></div>
-<div class="entry"><div class="head"><p class="title">Urban Insights: A Space Syntax Exploration Workshop</p><span class="date">12 – 23 Mar 2024</span></div>
-  <p class="org">Urban Acupuncture project (University of Kassel, Alexandria University, Beirut Arab University), funded by DAAD and the German Federal Foreign Office. Online.</p>
-  <ul><li>Group project: assessed the traffic effects of pedestrianising Street 9 in Al-Maadi, Cairo, and compared three street-network alternatives using space syntax in QGIS.</li></ul></div>
-<div class="entry"><div class="head"><p class="title">Agent-Based Modelling Course, Geoversity</p><span class="date">In progress</span></div></div>
+<div class="cards two"><article class="card"><p class="when">Jun – Sep 2022 · 108 hours</p><p class="title">GIS Track, Tech Ambassadors Training-Of-Trainers Programme</p><p class="org">Information Technology Institute (ITI), Alexandria.</p></article><article class="card"><p class="when">12 – 23 Mar 2024 · Online</p><p class="title">Urban Insights: A Space Syntax Exploration Workshop</p><p class="org">Urban Acupuncture project (University of Kassel, Alexandria University, Beirut Arab University), funded by DAAD and the German Federal Foreign Office.</p><p class="links"><a href="#space-syntax-board">Group project board</a></p></article></div>
+<details class="board" id="space-syntax-board">
+<summary>Group project board: Street 9, Al-Maadi, Cairo</summary>
+<div class="b-in">
+  <div class="b-text">
+    <p><span class="lbl">Question:</span> Street No. 9 in Al-Maadi was temporarily pedestrianised, and traffic moved to neighbouring streets such as Street No. 10. Which changes to the street network would relieve Street No. 10 if Street No. 9 stayed closed to vehicles?</p>
+    <p><span class="lbl">Method:</span> space syntax analysis of the vehicular street network in QGIS, using normalised angular choice (NACH) and integration (NAIN), for the existing network, the pedestrianised scenario and three alternatives.</p>
+    <p><span class="lbl">Reading:</span> in each alternative more streets gain importance in the network, which the group read as movement spread over more routes and less load on Canal Street and Street No. 10.</p>
+    <table class="b-table"><thead><tr><th scope="col">Network</th><th scope="col">Mean choice</th><th scope="col">Mean NACH</th><th scope="col">Mean NAIN</th></tr></thead><tbody><tr data-i="0"><th scope="row">Existing</th><td>104,283.56</td><td>0.99</td><td>1.24</td></tr><tr data-i="1"><th scope="row">Street 9 Pedestrianised</th><td>89,811.13</td><td>0.98</td><td>1.19</td></tr><tr data-i="2"><th scope="row">Alternative 1</th><td>104,490.54</td><td>0.99</td><td>1.25</td></tr><tr data-i="3"><th scope="row">Alternative 2</th><td>100,532.04</td><td>0.98</td><td>1.21</td></tr><tr data-i="4"><th scope="row">Alternative 3</th><td>100,765.55</td><td>0.98</td><td>1.22</td></tr></tbody></table>
+  </div>
+  <div class="b-view" id="ss-view" role="tabpanel">
+    <div class="b-tabs" role="tablist" aria-label="Street network"><button class="b-tab" role="tab" id="ss-tab-0" aria-controls="ss-view" aria-selected="true" tabindex="0">Existing</button><button class="b-tab" role="tab" id="ss-tab-1" aria-controls="ss-view" aria-selected="false" tabindex="-1">Street 9 Pedestrianised</button><button class="b-tab" role="tab" id="ss-tab-2" aria-controls="ss-view" aria-selected="false" tabindex="-1">Alternative 1</button><button class="b-tab" role="tab" id="ss-tab-3" aria-controls="ss-view" aria-selected="false" tabindex="-1">Alternative 2</button><button class="b-tab" role="tab" id="ss-tab-4" aria-controls="ss-view" aria-selected="false" tabindex="-1">Alternative 3</button></div>
+    <img id="ss-img" src="assets/space-syntax/existing.jpg" alt="Normalised angular choice map of the street network" width="760" height="721" loading="lazy">
+    <p class="b-cap" id="ss-cap">Existing network. Street No. 9 stands out in the choice analysis as a main thoroughfare.</p>
+  </div>
+  <p class="b-credit">Group 5: Abdelrahman Eltemamy, Sarah Abdelghany, Karim Fahmy, Suzanne Ghadanfar, Dalia Salem. Urban Insights: A Space Syntax Exploration Workshop, 12 – 23 March 2024. Maps from the group report; base map © OpenStreetMap contributors.</p>
+</div>
+</details>
+<script>
+(function () {
+  var S = [{"img": "assets/space-syntax/existing.jpg", "cap": "Existing network. Street No. 9 stands out in the choice analysis as a main thoroughfare."}, {"img": "assets/space-syntax/street9-closed.jpg", "cap": "Street No. 9 removed from the vehicular network. Canal Street, which leads to Street No. 10, gains prominence."}, {"img": "assets/space-syntax/alternative-1.jpg", "cap": "East side: a crossing between Street No. 250 and Street No. 85."}, {"img": "assets/space-syntax/alternative-2.jpg", "cap": "West side: Street No. 85 extended to the Nile Corniche, and Street No. 7 prolonged to meet it."}, {"img": "assets/space-syntax/alternative-3.jpg", "cap": "Combined: the east-side crossing together with the west-side extensions."}];
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".b-tab")), rows = document.querySelectorAll(".b-table tbody tr");
+  function show(i) {
+    document.getElementById("ss-img").src = S[i].img; document.getElementById("ss-cap").textContent = S[i].cap;
+    tabs.forEach(function (t, k) { t.setAttribute("aria-selected", k === i ? "true" : "false"); t.tabIndex = k === i ? 0 : -1; });
+    rows.forEach(function (r, k) { r.classList.toggle("on", k === i); });
+  }
+  tabs.forEach(function (t, k) {
+    t.addEventListener("click", function () { show(k); });
+    t.addEventListener("keydown", function (e) {
+      var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return;
+      e.preventDefault(); var n = (k + d + tabs.length) % tabs.length; show(n); tabs[n].focus();
+    });
+  });
+  rows.forEach(function (r, k) { r.addEventListener("click", function () { show(k); }); });
+  document.querySelectorAll('a[href="#space-syntax-board"]').forEach(function (a) { a.addEventListener("click", function () { document.getElementById("space-syntax-board").open = true; }); });
+  show(0);
+})();
+</script>
 ```
