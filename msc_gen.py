@@ -59,26 +59,9 @@ GEO=dict(nw=utm2ll(XLL,YLL+NR*CS),ne=utm2ll(XLL+NC*CS,YLL+NR*CS),sw=utm2ll(XLL,Y
 print("rotated extent m:",GEO["w"],GEO["h"],"centre",ctr)
 import random
 random.seed(11)
-PAD=110; VX0=csx-GEO["w"]/2-PAD; VY0=-csy-GEO["h"]/2-PAD; VW=GEO["w"]+2*PAD; VH=GEO["h"]+2*PAD
+PAD=60; VX0=csx-GEO["w"]/2-PAD; VY0=-csy-GEO["h"]/2-PAD; VW=GEO["w"]+2*PAD; VH=GEO["h"]+2*PAD
 GEO["vb"]=[round(VX0),round(VY0),round(VW),round(VH)]
-def coast(x): return VY0+0.13*VH+26*math.sin((x-VX0)/VW*5.2)+14*math.sin((x-VX0)/VW*11+1)
-cpts=[(VX0+VW*t/40, coast(VX0+VW*t/40)) for t in range(41)]
-cpath="M"+" L".join(f"{x:.0f},{y:.0f}" for x,y in cpts)
-bgp=[f'<rect x="{VX0:.0f}" y="{VY0:.0f}" width="{VW:.0f}" height="{VH:.0f}" fill="#f5f6f7"/>']
-y=VY0+0.13*VH-50
-while y<VY0+VH:
-    hgt=random.uniform(70,105); x=VX0-random.uniform(0,60)
-    while x<VX0+VW:
-        wid=random.uniform(90,170)
-        if y+6>coast(x+wid/2)+16: bgp.append(f'<rect x="{x+7:.0f}" y="{y+7:.0f}" width="{wid-14:.0f}" height="{hgt-14:.0f}" rx="5" fill="{random.choice(["#eceef1","#eceef1","#e7eaed","#eff1f3"])}"/>')
-        x+=wid
-    y+=hgt
-bgp.append(f'<path d="{cpath} L{VX0+VW:.0f},{VY0:.0f} L{VX0:.0f},{VY0:.0f} Z" fill="#e3ecf0"/>')
-bgp.append(f'<path d="{cpath}" fill="none" stroke="#ffffff" stroke-width="16"/><path d="{cpath}" fill="none" stroke="#b9c3cc" stroke-width="1.6"/>')
-for wx,wy in ((0.12,0.045),(0.38,0.07),(0.63,0.035),(0.86,0.075)):
-    bgp.append(f'<path d="M{VX0+VW*wx:.0f},{VY0+VH*wy:.0f} q22,-10 44,0 t44,0" fill="none" stroke="#c4d2da" stroke-width="2"/>')
-ty0,ty1=VY0+VH*0.74,VY0+VH*0.52
-bgp.append(f'<path d="M{VX0:.0f},{ty0:.0f} C{VX0+VW*0.3:.0f},{ty0-10:.0f} {VX0+VW*0.6:.0f},{ty1+60:.0f} {VX0+VW:.0f},{ty1:.0f}" fill="none" stroke="#ffffff" stroke-width="13"/><path d="M{VX0:.0f},{ty0:.0f} C{VX0+VW*0.3:.0f},{ty0-10:.0f} {VX0+VW*0.6:.0f},{ty1+60:.0f} {VX0+VW:.0f},{ty1:.0f}" fill="none" stroke="#9aa3ad" stroke-width="2.2" stroke-dasharray="14 8"/>')
+bgp=[f'<rect x="{VX0:.0f}" y="{VY0:.0f}" width="{VW:.0f}" height="{VH:.0f}" rx="10" fill="#f1f3f5"/>']      # plain backdrop, no base map
 BG='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="ex-bg">'+''.join(bgp)+'</g></defs></svg>'
 used=sorted(set(bvec)|{v for p in P for v in p["v"]})
 DATA=dict(geo=GEO,cells=cells,base=bvec,plans=P,names={k:NAMES[k] for k in used},col={k:COL[k] for k in used},std={k:list(v) for k,v in STD.items()},
@@ -155,7 +138,7 @@ The optimisation with area constraints returned 15 Pareto-optimal plans. Select 
     <figure><figcaption id="ex-cap">Plan</figcaption><div class="mapbox"><svg id="ex-m1" role="img" aria-label="Land-use map of the selected plan; changed cells have a dark outline"></svg><span class="north" aria-hidden="true"></span></div></figure>
   </div>
   <p class="ex-hint" id="ex-tip">Point at a cell to read its land use. Cells whose use changes have a dark outline in the plan.</p>
-  <p class="ex-attr">North is turned 30° to the right. The background is a schematic drawing, not a real base map.</p>
+  <p class="ex-attr">North is turned 30° to the right.</p>
   <details class="ex-more"><summary>Land-use legend</summary><div class="ex-legend" id="ex-legend"></div></details>
   <details class="ex-more"><summary>Area standards for the selected plan</summary>
     <table class="b-table ex-std"><thead><tr><th scope="col">Land use</th><th scope="col">Standard, m²</th><th scope="col">Plan, m²</th><th scope="col">Status</th></tr></thead><tbody id="ex-std"></tbody></table></details>
@@ -167,7 +150,7 @@ The optimisation with area constraints returned 15 Pareto-optimal plans. Select 
   var NS = "http://www.w3.org/2000/svg", sel = 2;
   function el(n, a, p) {{ var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }}
   function fmt(x) {{ return Math.round(x).toLocaleString("en-GB"); }}
-  // maps: SVG, turned 30 degrees clockwise, over a schematic background
+  // maps: SVG, turned 30 degrees clockwise, on a plain backdrop
   var G = D.geo, th = G.rot * Math.PI / 180, tip = document.getElementById("ex-tip"), defTip = tip.textContent, lay = [[], []];
   function pt(r, c) {{ var dx = (c - G.nc / 2) * 25, dy = (G.nr / 2 - r) * 25;
     return (dx * Math.cos(th) + dy * Math.sin(th)).toFixed(1) + "," + (dx * Math.sin(th) - dy * Math.cos(th)).toFixed(1); }}
