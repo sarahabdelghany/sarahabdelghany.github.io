@@ -1,4 +1,5 @@
-# Research profile, version 4: the stages sit on the real street network of central Alexandria (OpenStreetMap).
+# Research profile, version 5: the stages sit on a line diagram abstracted from the street network of central Alexandria (OpenStreetMap):
+# only the long continuous lines are kept and simplified.
 # The map grows outward from the five stage junctions. Selecting a stage grows its keyword streets as dashed
 # connectors along real streets to the stages that share the keyword; line weight = number of stages sharing it.
 import json, math, random
@@ -19,10 +20,8 @@ def dashed(pts, dash, gap):          # a dashed line that can be revealed from i
     L=plen(pts); n=math.ceil(L/(dash+gap))+1
     return " ".join([f"{dash} {gap}"]*n)+f" 0 {math.ceil(L)+20}", n*(dash+gap)
 
-# base map: streets grouped by class and by the moment the growth reaches them
-bk={}
-for e in D["edges"]: bk.setdefault((e["c"],round(e["t"],1)),[]).append(P(e["pts"]))
-fab=''.join(f'<path class="c{c}" style="--t:{t}s" d="{"".join(ps)}"/>' for (c,t),ps in sorted(bk.items(), key=lambda kv:(-kv[0][0],kv[0][1])))
+# base map: every line draws itself from the end the growth reaches first
+fab=''.join(f'<path class="c{e["c"]}" pathLength="1" style="--t:{e["t"]}s;--d:{max(0.25,min(1.4,plen(e["pts"])/90)):.2f}s" d="{P(e["pts"])}"/>' for e in sorted(D["edges"], key=lambda e:-e["c"]))
 da,off=dashed(D["spine"],5,4)
 spine=f'<path class="spine" style="stroke-dasharray:{da};--o:{off}" d="{P(D["spine"])}"/>'
 
@@ -66,12 +65,12 @@ for a in D["agents"]:
 key=('<g class="key" transform="translate(20,18)"><text x="0" y="4">Dashed streets are keywords. Width: number of stages sharing the keyword</text>'
      +''.join(f'<path d="M{372+i*44},0 h20" style="stroke-width:{W[n]}"/><text x="{372+i*44+25}" y="4">{n}</text>' for i,n in enumerate((1,2,3,4)))
      +'<path class="kf" d="M566,0 h20"/><text x="591" y="4">leads on to later stages</text><path class="kb" d="M722,0 h20"/><text x="747" y="4">comes from earlier stages</text></g>')
-FIG=(f'<svg class="citymap" id="pf" data-on="-1" viewBox="0 0 1000 {H}" role="group" aria-label="The street network of central Alexandria with five stages placed on it: plan, measure, optimise, infer and simulate. Keywords are dashed streets that link the stages sharing them.">'
+FIG=(f'<svg class="citymap" id="pf" data-on="-1" viewBox="0 0 1000 {H}" role="group" aria-label="A line diagram abstracted from the streets of central Alexandria, with five stages placed on it: plan, measure, optimise, infer and simulate. Keywords are dashed streets that link the stages sharing them.">'
      f'<defs><filter id="pfb" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="9"/></filter>'
      f'<mask id="pfm" maskUnits="userSpaceOnUse" x="0" y="{Y0-20}" width="1000" height="{Y1-Y0+40}"><rect x="{X0+16}" y="{Y0+14}" width="{X1-X0-32}" height="{Y1-Y0-28}" fill="#fff" filter="url(#pfb)"/></mask>{"".join(defs)}</defs>'
      f'<g class="fab" mask="url(#pfm)">{fab}</g>{"".join(lead)}{spine}<g class="agents">{"".join(ag)}</g>'
      +''.join(groups)+''.join(nodes)+key
-     +f'<text class="attr" x="980" y="{H-8}" text-anchor="end">Street network: central Alexandria. Map data © OpenStreetMap contributors</text>'+''.join(hits)+'</svg>')
+     +f'<text class="attr" x="980" y="{H-8}" text-anchor="end">Abstracted from the street network of central Alexandria. Map data © OpenStreetMap contributors</text>'+''.join(hits)+'</svg>')
 def note(k):
     pos=f'bottom:{(H-(Y0-54))/H*100:.1f}%' if UP[k] else f'top:{(Y1+60)/H*100:.1f}%'
     return f'<p class="nt n{k}" style="left:{ST[k][0]/10:.1f}%;{pos}">{TEXT[k]}</p>'

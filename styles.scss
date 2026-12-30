@@ -186,8 +186,8 @@ main > h2:first-child, .main-col > h2:first-child { margin-top: 0; }
 // Home: the research profile, version 4: the real street network of central Alexandria
 .citymap { display: block; width: 100%; height: auto; }
 .citymap path { fill: none; stroke-linejoin: round; }
-.citymap .fab path { stroke: #d3d8de; stroke-width: 0.7; stroke-linecap: round; opacity: 0; animation: pf-in 0.7s ease forwards; animation-delay: var(--t); }
-.citymap .fab .c1 { stroke: #bcc3cb; stroke-width: 0.9; } .citymap .fab .c0 { stroke: #a3acb6; stroke-width: 1.3; }
+.citymap .fab path { stroke: #c9cfd6; stroke-width: 0.9; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: pf-draw var(--d) ease-out forwards; animation-delay: var(--t); }
+.citymap .fab .c1 { stroke: #b4bcc5; stroke-width: 1.1; } .citymap .fab .c0 { stroke: #98a2ad; stroke-width: 1.5; }
 .citymap .spine { stroke: #1c2430; stroke-width: 1.7; stroke-dashoffset: var(--o); animation: pf-off 2.2s ease-in-out 4.9s forwards; }
 @keyframes pf-off { to { stroke-dashoffset: 0; } }
 .citymap .lead { stroke: #8b95a1; stroke-width: 0.9; stroke-dasharray: 2 3; opacity: 0; animation: pf-in 0.5s ease 0.3s forwards; transition: stroke 0.3s ease; }
@@ -221,7 +221,7 @@ main > h2:first-child, .main-col > h2:first-child { margin-top: 0; }
   .citymap[data-on="#{$k}"] .l#{$k} { stroke: #1f6b4f; }
 }
 .pf-in:has(.citymap) { padding: 0.2rem 0 0.4rem; }
-@media (prefers-reduced-motion: reduce) { .citymap *, .pf-stage .nt { animation: none !important; transition: none !important; } .citymap .fab path, .citymap .st, .citymap .lead, .citymap .key, .citymap .attr { opacity: 1; } .citymap .spine { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .citymap *, .pf-stage .nt { animation: none !important; transition: none !important; } .citymap .st, .citymap .lead, .citymap .key, .citymap .attr { opacity: 1; } .citymap .fab path, .citymap .spine { stroke-dashoffset: 0; } }
 
 // Home: research list
 .work-list .item { padding: 0.55rem 0; border-bottom: 1px solid var(--rule); }

@@ -5,6 +5,7 @@ import networkx as nx
 random.seed(11)
 d = json.load(open("alex_ways.json")); nodes = d["nodes"]; ways = d["ways"]
 la0, lo0, TH = 31.200, 29.905, math.radians(24)
+RESLEN, NEAR, DEAD, TOL, LINK = 95, 5, 16, 2.2, 40      # abstraction: shortest minor line kept, merge distance of twin lines, shortest stub, simplification
 X0, X1, Y0, Y1, S, LEFT, TOP = -1750, 1450, -580, 490, 0.3, 20, 168
 def xy(n):
     la, lo = nodes[n]; x = (lo - lo0) * math.cos(math.radians(la0)) * 111320; y = (la - la0) * 110540
@@ -52,6 +53,84 @@ while changed:
             (_, b, k, dd), = list(G.edges(n, keys=True, data=True))
             if plen(dd["pts"]) < 9: G.remove_node(n); changed = True
 G = G.subgraph(max(nx.connected_components(G), key=len)).copy()
+# 2b. abstraction: keep only the long continuous lines of the plan (the sense of the network, not every street)
+def merge2(G):
+    changed = True
+    while changed:
+        changed = False
+        for n in list(G.nodes):
+            if n in G and G.degree(n) == 2:
+                es = list(G.edges(n, keys=True, data=True))
+                if len(es) == 2 and es[0][1] != n and es[1][1] != n and es[0][1] != es[1][1]:
+                    (_, a, k1, d1), (_, b, k2, d2) = es
+                    p1 = d1["pts"] if d1["pts"][-1] == P[n] else d1["pts"][::-1]
+                    p2 = d2["pts"] if d2["pts"][0] == P[n] else d2["pts"][::-1]
+                    G.remove_node(n); G.add_edge(a, b, pts=p1 + p2[1:], c=min(d1["c"], d2["c"])); changed = True
+        for n in list(G.nodes):
+            if n in G and G.degree(n) == 1:
+                (_, b, k, dd), = list(G.edges(n, keys=True, data=True))
+                if plen(dd["pts"]) < DEAD: G.remove_node(n); changed = True
+    return G
+def leave(pts):
+    acc = 0
+    for a, b in zip(pts, pts[1:]):
+        acc += math.hypot(b[0] - a[0], b[1] - a[1])
+        if acc >= 8: return math.atan2(b[1] - pts[0][1], b[0] - pts[0][0])
+    return math.atan2(pts[-1][1] - pts[0][1], pts[-1][0] - pts[0][0])
+EL = list(G.edges(keys=True, data=True)); par = list(range(len(EL)))
+def find(i):
+    while par[i] != i: par[i] = par[par[i]]; i = par[i]
+    return i
+inc = {}
+for i, (u, v, k, dd) in enumerate(EL):
+    pu = dd["pts"] if dd["pts"][0] == P[u] else dd["pts"][::-1]
+    inc.setdefault(u, []).append((i, leave(pu))); inc.setdefault(v, []).append((i, leave(pu[::-1])))
+for n, lst in inc.items():
+    prs = sorted((abs(math.pi - abs((a1 - a2 + math.pi) % (2 * math.pi) - math.pi)), i, j) for x, (i, a1) in enumerate(lst) for (j, a2) in lst[x + 1:] if i != j)
+    done = set()
+    for dfl, i, j in prs:
+        if dfl > math.radians(26): break
+        if i in done or j in done: continue
+        done |= {i, j}; par[find(i)] = find(j)
+strokes = {}
+for i in range(len(EL)): strokes.setdefault(find(i), []).append(i)
+info = []
+for sid, mem in strokes.items():
+    L = sum(plen(EL[i][3]["pts"]) for i in mem); Lmaj = sum(plen(EL[i][3]["pts"]) for i in mem if EL[i][3]["c"] < 2)
+    cls = min(EL[i][3]["c"] for i in mem) if Lmaj > 0.5 * L else 2
+    info.append((L, cls, mem))
+KEEPLEN = {0: 45, 1: 80, 2: RESLEN}
+grid = set(); kept = []
+for L, cls, mem in sorted(info, key=lambda t: (t[1] > 1, -t[0])):
+    if L < KEEPLEN[cls]: continue
+    sm = []
+    for i in mem:
+        pts = EL[i][3]["pts"]
+        for a, b in zip(pts, pts[1:]):
+            d = math.hypot(b[0] - a[0], b[1] - a[1]); sm += [(a[0] + (b[0] - a[0]) * t / max(1, int(d / 4)), a[1] + (b[1] - a[1]) * t / max(1, int(d / 4))) for t in range(max(1, int(d / 4)))]
+    near = sum(1 for x, y in sm if any((int(x / NEAR) + dx, int(y / NEAR) + dy) in grid for dx in (-1, 0, 1) for dy in (-1, 0, 1)))
+    if sm and near / len(sm) > 0.6: continue
+    kept += mem
+    for x, y in sm: grid.add((int(x / NEAR), int(y / NEAR)))
+on = {n for i in kept for n in EL[i][:2]}; ks = set(kept)          # short links between kept lines come back, so the plan stays connected
+K = nx.Graph()
+for i in kept: K.add_edge(EL[i][0], EL[i][1], L=plen(EL[i][3]["pts"]))
+for L, i in sorted((plen(dd["pts"]), i) for i, (u, v, k, dd) in enumerate(EL) if i not in ks and u in on and v in on and u != v):
+    if L >= LINK: break
+    u, v = EL[i][:2]
+    try: far = nx.shortest_path_length(K, u, v, weight="L") > 8 * L + 40
+    except nx.NetworkXNoPath: far = True
+    if far: kept.append(i); K.add_edge(u, v, L=L)
+G2 = nx.MultiGraph()
+for i in kept:
+    u, v, k, dd = EL[i]; G2.add_edge(u, v, pts=dd["pts"], c=dd["c"])
+G = merge2(G2); G = G.subgraph(max(nx.connected_components(G), key=len)).copy()
+def dp(pts, tol):
+    if len(pts) < 3: return pts
+    a, b = pts[0], pts[-1]; ch = math.hypot(b[0] - a[0], b[1] - a[1]) or 1e-9
+    dmax, im = max((abs((b[0] - a[0]) * (a[1] - p[1]) - (a[0] - p[0]) * (b[1] - a[1])) / ch, i) for i, p in enumerate(pts[1:-1], 1))
+    return [a, b] if dmax <= tol else dp(pts[:im + 1], tol)[:-1] + dp(pts[im:], tol)
+for u, v, k, dd in G.edges(keys=True, data=True): dd["pts"] = dp(dd["pts"], TOL)
 # simple graph for routing (keep the shorter of parallel edges), edge ids
 E = []; R = nx.Graph()
 for u, v, k, dd in G.edges(keys=True, data=True):
@@ -89,7 +168,7 @@ def turn(prev, cur, nxt):
     h1 = HEAD.setdefault((prev, cur), head(prev, cur))[1]; h2 = HEAD.setdefault((cur, nxt), head(cur, nxt))[0]
     a = abs((h2 - h1 + math.pi) % (2 * math.pi) - math.pi)
     return 0 if a < 0.35 else 14 + 22 * a
-SHARE = 1.4
+SHARE = 2.2
 def route(a, b, own=()):
     best = {(a, None): 0}; pq = [(0, a, None)]; back = {}
     while pq:
@@ -166,9 +245,9 @@ for k in range(5):
     side = lambda q: H0 if stage.index(q) % 2 else H1
     def clear(sm, gap):
         if any(math.hypot(q[0] - s[0], q[1] - s[1]) < gap for q in placed for s in sm): return False
-        if any(math.hypot(P[s2][0] - s[0], P[s2][1] - s[1]) < 25 for s2 in stage for s in sm): return False
+        if any(math.hypot(P[s2][0] - s[0], P[s2][1] - s[1]) < (25 if gap > 7 else 17) for s2 in stage for s in sm): return False
         if any(abs(P[s2][0] - s[0]) < 7 and min(P[s2][1], side(s2)) - 4 <= s[1] <= max(P[s2][1], side(s2)) + 4 for s2 in stage for s in sm): return False
-        return all(inside(s, -9) for s in sm)
+        return all(inside(s, -9 if gap > 7 else -2) for s in sm)
     for name in sorted(names, key=lambda nm: -len(dict(KW)[nm])):
         mine = [p for p in parts if p[0] == name]; tw = len(name) * 6.2; need = tw + 8; cands = []
         for _, n, dr, path in mine:
@@ -195,9 +274,13 @@ for k in range(5):
                         cands.append((1 if not bz else 3, sd + pen, {"t": "tag", "p": [round(tx, 1), round(q[1] + dy, 1)], "a": anc, "d": [round(q[0], 1), round(q[1], 1)]}, sm))
                 cum += L
         best = None
-        for gap in (13, 9):
+        for gap in (13, 9, 6):
             ok = [c for c in cands if clear(c[3], gap)]
             if ok: best = min(ok, key=lambda c: (c[0], c[1])); break
+        if not best:                     # last resort: the tag that keeps furthest from the labels and stages already there
+            tags = [c for c in cands if c[2]["t"] == "tag" and all(LEFT + 4 <= q[0] <= W - 4 for q in c[3])]
+            far = lambda c: min([math.hypot(q[0] - p[0], q[1] - p[1]) for q in c[3] for p in placed + [P[n] for n in stage]] or [99])
+            if tags: best = max(tags, key=far)
         if best: placed += best[3]; labels[name] = best[2]
         else: print("no label place:", k, name)
     states.append({"parts": [{"name": nm, "n": n, "dir": dr, "pts": [[round(x, 1), round(y, 1)] for x, y in path_pts(path)]} for nm, n, dr, path in parts], "labels": labels})
